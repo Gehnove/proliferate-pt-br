@@ -53,7 +53,7 @@ function text(e, name) {
   // o inglês original fica guardado no elemento: a tradução automática chega depois e refaz as linhas
   const raw = e._ptb ||= { lines: linesOf(e) };
   const one = plain(raw.lines.join(' ')).trim();
-  if (FIXED[one]) { e.textContent = FIXED[one]; return {}; }
+  if (FIXED[one]) { if (e.textContent !== FIXED[one]) e.textContent = FIXED[one]; return {}; }
   const c = cardOf(name), en = raw.lines.filter(l => l.trim());
   const keys = c?.[5] ? c[5].split(' ') : [], pt = c ? c[3].split('\n').filter(Boolean) : [], mine = en.map(l => H(plain(l), name));
   let auto = 0, left = 0, body;
@@ -124,9 +124,11 @@ function balloon(box) {
 function all() { document.querySelectorAll('.tw-preview, .tw-pin').forEach(balloon); }
 
 // logo depois que o app escreve o balão e antes de ele aparecer na tela
-new MutationObserver(ms => {
+const seer = new MutationObserver(ms => {
   const boxes = new Set();
   for (const m of ms) { const e = m.target.nodeType === 1 ? m.target : m.target.parentElement, b = e?.closest('.tw-preview, .tw-pin'); if (b) boxes.add(b); }
-  boxes.forEach(balloon);
-}).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden'] });
+  boxes.forEach(b => { try { balloon(b); } catch (e) { console.warn('ptbr:', e); } });
+  seer.takeRecords();      // o que nós mesmos escrevemos não chama esta função de novo (senão a página pode travar)
+});
+seer.observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden'] });
 document.addEventListener('ptbr-auto', all);

@@ -765,7 +765,7 @@ Back to the question: *|Voltar à pergunta: *
 Answer above|Responda acima
 Look at the battlefield (the question stays open)|Olhar o campo de batalha (a pergunta continua aberta)
 No legal targets|Nenhum alvo válido
-Click a target|Clique em um alvo
+Click a target|Clique em um alvo (carta ou jogador)
 Click a source|Clique em uma fonte
 Done choosing targets|Terminei de escolher alvos
 None: no targets|Nenhum: sem alvos
@@ -1176,3 +1176,7 @@ activates|ativa
 Attach * to *.|Anexar * a *.
 To pay|A pagar
 For *|Para *
+Start practice|Iniciar treino
+Practice dummy|Boneco de treino
+No AI rivals in practice|Sem rivais da IA no treino
+One dummy seat that keeps its hand, never casts, never blocks or attacks, and starts at # life so you can count your damage. At the table, the Practice tools add any card, draw, set life, untap, add mana, give extra turns, mulligan, peek and reset. Practice games never count in your win–loss records.|Um boneco que não joga, não bloqueia e não ataca, com # de vida para você contar o dano. Na mesa, as ferramentas de treino adicionam cartas, compram, mudam a vida, desviram, geram mana, dão turnos extras e reiniciam. O treino nunca conta no seu histórico.
