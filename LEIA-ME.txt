@@ -1,0 +1,16 @@
+﻿Cartas em português para o Proliferate 0.3.8 (Windows, versão ZIP)
+
+1. Extraia o ZIP do Proliferate em uma pasta comum, como C:\Proliferate.
+2. Coloque esta pasta da tradução dentro dela, junto do Proliferate.exe.
+3. Dê dois cliques em Instalar.bat e reabra o Proliferate.
+
+Como funciona
+- Carta com imagem em português no Scryfall: aparece em português.
+- As outras: ficam em inglês e a tradução aparece ao passar o mouse.
+- Menus, mesa, botões e avisos aparecem em português. Para corrigir um texto, edite ptbr\interface.txt (inglês|português) e rode Instalar.bat.
+- Texto sem tradução pronta: o tradutor do Edge/Chrome traduz no próprio PC. No primeiro uso ele baixa um pacote de idioma.
+
+Se o Proliferate se atualizar e a tradução sumir, rode Instalar.bat de novo.
+Para tirar, rode Remover.bat.
+
+Complemento não oficial. Textos das cartas: projeto Forge (GPL-3.0). Este complemento também é GPL-3.0-or-later.
