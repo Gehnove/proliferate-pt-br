@@ -71,12 +71,14 @@ Deu certo se o menu da esquerda mostrar **Início, Jogar, Jogar com amigos**.
 ## Atualizar ou remover
 
 - **O jogo atualizou e voltou para o inglês:** rode o `Instalar.bat` de novo.
-- **Saiu uma versão nova da tradução:** baixe, troque a pasta e rode o `Instalar.bat`.
+- **Saiu uma versão nova da tradução:** feche o jogo, baixe, troque a pasta e rode o `Instalar.bat`. Não precisa remover antes.
 - **Voltar ao inglês:** feche o jogo e rode o `Remover.bat`.
 
 ## Limitações
 
-- Cerca de 67% das cartas estão completas em português, 14% em parte, e 19% ainda não têm tradução. Muitas dessas são recentes.
+- Cerca de 66% das cartas estão completas em português, 18% em parte, e 16% ainda não têm tradução. Muitas dessas são recentes: várias coleções a partir de 2024 não foram impressas em português.
+- Cada linha é conferida com o texto atual em inglês (números, símbolos, habilidades e termos de regra). A linha que não bate fica em inglês, para não mostrar uma regra errada.
+- Em caso de dúvida, vale o texto oficial em inglês.
 - Algumas telas de ajuda, linhas do registro e perguntas montadas com o texto da carta ainda aparecem em inglês.
 - Amigos que entram na partida pelo navegador não veem a tradução.
 
@@ -93,12 +95,12 @@ Edite `ptbr/interface.txt`. Cada linha tem o inglês, uma barra `|` e o portugu�
 | `ptbr/imagens.js` | Troca da imagem pela versão em português |
 | `ptbr/interface.js`, `interface.txt` | Menus, botões e avisos |
 | `ptbr/cartas.json`, `tipos.json` | Nomes, tipos e textos das cartas |
-| `ferramentas/gerar-cartas.py` | Gera os dois arquivos acima |
+| `ferramentas/gerar-cartas.py`, `frases.tsv` | Gera os dois arquivos acima; frases traduzidas à mão |
 
 ## Créditos e licença
 
 - [Proliferate](https://github.com/cmiles7888/Proliferate) (GPL-3.0-or-later).
-- Textos das cartas em português: [Forge](https://github.com/Card-Forge/forge) (GPL-3.0), arquivo `cardnames-pt-BR.txt`, com adaptações.
+- Textos das cartas em português: [Forge](https://github.com/Card-Forge/forge) (GPL-3.0), arquivo `cardnames-pt-BR.txt`, com adaptações. As mensagens do motor de regras também partem da tradução do Forge.
 - Imagens: carregadas do [Scryfall](https://scryfall.com) pelo próprio jogo. Nenhuma imagem é distribuída aqui.
 - Feito com ajuda do Claude, da Anthropic.
 

@@ -1,0 +1,210 @@
+station|Station
+start your engines!|Start your engines!
+doctor's companion|Doctor's companion
+job select|Job select
+double team|Double team
+hidden agenda|Hidden agenda
+living metal|Living metal
+phasing|Phasing
+banding|Banding
+assist|Assist
+increment|Increment
+storied|Storied
+tiered|Tiered
+paradigm|Paradigm
+learn.|Aprenda.
+gift a card|Gift a card
+gift a tapped fish|Gift a tapped Fish
+gift a food|Gift a Food
+partner—friends forever|Parceiro — Friends forever
+partner—character select|Parceiro — Character select
+partner—survivors|Parceiro — Survivors
+plainscycling {2}|Reciclar planície {2}
+islandcycling {2}|Reciclar ilha {2}
+swampcycling {2}|Reciclar pântano {2}
+mountaincycling {2}|Reciclar montanha {2}
+forestcycling {2}|Reciclar floresta {2}
+affinity for creatures|Afinidade por criaturas
+offspring {2}|Offspring {2}
+warp {2}|Warp {2}
+freerunning {2}|Freerunning {2}
+specialize {2}|Specialize {2}
+plot {2}|Plot {2}
+impending 4—{2}|Impending 4 — {2}
+harmonize {2}|Harmonize {2}
+mobilize 2|Mobilize 2
+mobilize 1|Mobilize 1
+firebending 2|Firebending 2
+firebending 1|Firebending 1
+teamwork 2|Teamwork 2
+fading 2|Fading 2
+starting intensity 2|Starting intensity 2
+starting intensity 1|Starting intensity 1
+starting intensity 0|Starting intensity 0
+~ enters tapped.|~ entra no campo de batalha virado.
+~ enters prepared.|~ entra no campo de batalha preparado.
+~ doesn't untap during your untap step.|~ não desvira durante sua etapa de desvirar.
+when ~ enters, you gain 2 life.|Quando ~ entrar no campo de batalha, você ganha 2 pontos de vida.
+when ~ enters, you gain 1 life.|Quando ~ entrar no campo de batalha, você ganha 1 ponto de vida.
+when ~ enters, choose one —|Quando ~ entrar no campo de batalha, escolha um —
+when ~ enters untapped, choose one —|Quando ~ entrar no campo de batalha desvirado, escolha um —
+when ~ enters, draw a card, then discard a card.|Quando ~ entrar no campo de batalha, compre um card e depois descarte um card.
+when ~ enters, draw a card.|Quando ~ entrar no campo de batalha, compre um card.
+when ~ dies, draw a card.|Quando ~ morrer, compre um card.
+{t}: draw a card, then discard a card.|{T}: Compre um card e depois descarte um card.
+{2}, {t}: draw a card, then discard a card.|{2}, {T}: Compre um card e depois descarte um card.
+{t}, discard a card: draw a card.|{T}, descarte um card: Compre um card.
+{2}, {t}, discard a card: draw a card.|{2}, {T}, descarte um card: Compre um card.
+draw a card, then discard a card.|Compre um card e depois descarte um card.
+discard a card, then draw a card.|Descarte um card e depois compre um card.
+{4}, {t}, sacrifice ~: draw a card.|{4}, {T}, sacrifique ~: Compre um card.
+{2}, {t}, sacrifice ~: you gain 3 life.|{2}, {T}, sacrifique ~: Você ganha 3 pontos de vida.
+cast this spell only during the declare attackers step and only if you've been attacked this step.|Conjure esta mágica somente durante a etapa de declaração de atacantes e somente se você tiver sido atacado nesta etapa.
+cast this spell only during combat before blockers are declared.|Conjure esta mágica somente durante o combate, antes de os bloqueadores serem declarados.
+cast this spell only during combat after blockers are declared.|Conjure esta mágica somente durante o combate, depois de os bloqueadores serem declarados.
+cast this spell only during the declare blockers step.|Conjure esta mágica somente durante a etapa de declaração de bloqueadores.
+draft ~ face up.|Escolha ~ com a face para cima no draft.
+~ enters tapped unless a player has 13 or less life.|~ entra no campo de batalha virado, a menos que um jogador tenha 13 ou menos pontos de vida.
+~ enters tapped unless you control a planeswalker.|~ entra no campo de batalha virado, a menos que você controle um planeswalker.
+~ enters tapped unless you control a mount or vehicle.|~ entra no campo de batalha virado, a menos que você controle uma Montaria ou um Veículo.
+~ enters tapped unless you control a basic land.|~ entra no campo de batalha virado, a menos que você controle um terreno básico.
+~ enters tapped unless you control two or more basic lands.|~ entra no campo de batalha virado, a menos que você controle dois ou mais terrenos básicos.
+~ enters tapped unless you control two or more other lands.|~ entra no campo de batalha virado, a menos que você controle dois ou mais outros terrenos.
+~ enters tapped unless your opponents control eight or more lands.|~ entra no campo de batalha virado, a menos que seus oponentes controlem oito ou mais terrenos.
+~ enters tapped. as it enters, choose a color.|~ entra no campo de batalha virado. Conforme ele entra, escolha uma cor.
+if you were the starting player, ~ enters tapped.|Se você foi o jogador inicial, ~ entra no campo de batalha virado.
+at the beginning of your upkeep, you may put a verse counter on ~.|No início de sua manutenção, você pode colocar um marcador de verso em ~.
+at the beginning of your upkeep, surveil 2.|No início de sua manutenção, use vigiar 2.
+at the beginning of your upkeep, surveil 1.|No início de sua manutenção, use vigiar 1.
+when ~ enters, surveil 2.|Quando ~ entrar no campo de batalha, use vigiar 2.
+when ~ enters, surveil 1.|Quando ~ entrar no campo de batalha, use vigiar 1.
+when ~ enters, scry 2.|Quando ~ entrar no campo de batalha, use vidência 2.
+when ~ enters, scry 1.|Quando ~ entrar no campo de batalha, use vidência 1.
+when ~ enters, learn.|Quando ~ entrar no campo de batalha, aprenda.
+whenever ~ attacks, surveil 1.|Toda vez que ~ ataca, use vigiar 1.
+whenever ~ attacks, surveil 2.|Toda vez que ~ ataca, use vigiar 2.
+whenever you cast a noncreature spell, surveil 1.|Toda vez que você conjura uma mágica que não seja de criatura, use vigiar 1.
+{4}, {t}: surveil 1.|{4}, {T}: Use vigiar 1.
+surveil 2, then draw two cards. you lose 2 life.|Use vigiar 2 e depois compre dois cards. Você perde 2 pontos de vida.
+surveil 2.|Use vigiar 2.
+surveil 1.|Use vigiar 1.
+scry 2.|Use vidência 2.
+scry 1.|Use vidência 1.
+proliferate.|Prolifere.
+remove ~ from your deck before playing if you're not playing for ante.|Remova ~ do seu deck antes de jogar se você não estiver jogando com aposta.
+when ~ enters, attach it to target creature you control.|Quando ~ entrar no campo de batalha, anexe-o à criatura alvo que você controla.
+~ enters with two -1/-1 counters on it.|~ entra no campo de batalha com dois marcadores -1/-1.
+~ enters with three -1/-1 counters on it.|~ entra no campo de batalha com três marcadores -1/-1.
+~ enters with a -1/-1 counter on it.|~ entra no campo de batalha com um marcador -1/-1.
+~ enters with a +1/+1 counter on it.|~ entra no campo de batalha com um marcador +1/+1.
+~ enters with two +1/+1 counters on it.|~ entra no campo de batalha com dois marcadores +1/+1.
+~ enters with three +1/+1 counters on it.|~ entra no campo de batalha com três marcadores +1/+1.
+~ enters with x +1/+1 counters on it.|~ entra no campo de batalha com X marcadores +1/+1.
+target opponent reveals their hand. you choose a nonland card from it. that player discards that card.|O oponente alvo revela a própria mão. Você escolhe um card que não seja terreno dela. Aquele jogador descarta aquele card.
+target player reveals their hand. you choose a nonland card from it. that player discards that card.|O jogador alvo revela a própria mão. Você escolhe um card que não seja terreno dela. Aquele jogador descarta aquele card.
+when ~ enters, draw a card at the beginning of the next turn's upkeep.|Quando ~ entrar no campo de batalha, compre um card no início da manutenção do próximo turno.
+draw a card at the beginning of the next turn's upkeep.|Compre um card no início da manutenção do próximo turno.
+~ can't block.|~ não pode bloquear.
+~ can't be blocked.|~ não pode ser bloqueado.
+~ can't attack.|~ não pode atacar.
+when ~ enters, put a +1/+1 counter on target creature.|Quando ~ entrar no campo de batalha, coloque um marcador +1/+1 na criatura alvo.
+when ~ enters, put a +1/+1 counter on target creature you control.|Quando ~ entrar no campo de batalha, coloque um marcador +1/+1 na criatura alvo que você controla.
+when ~ enters, you may discard a card. if you do, draw a card.|Quando ~ entrar no campo de batalha, você pode descartar um card. Se fizer isso, compre um card.
+whenever ~ attacks, you may discard a card. if you do, draw a card.|Toda vez que ~ ataca, você pode descartar um card. Se fizer isso, compre um card.
+when ~ enters, it connives.|Quando ~ entrar no campo de batalha, ele acoberta.
+during your turn, ~ has first strike.|Durante seu turno, ~ tem iniciativa.
+at the beginning of your upkeep, exile the top card of your library. you may play that card this turn.|No início de sua manutenção, exile o card do topo de seu grimório. Você pode jogar aquele card neste turno.
+when ~ enters, exile the top card of your library. until the end of your next turn, you may play that card.|Quando ~ entrar no campo de batalha, exile o card do topo de seu grimório. Até o final do seu próximo turno, você pode jogar aquele card.
+exile the top card of your library. you may play that card this turn.|Exile o card do topo de seu grimório. Você pode jogar aquele card neste turno.
+exile the top two cards of your library. until the end of your next turn, you may play those cards.|Exile os dois cards do topo de seu grimório. Até o final do seu próximo turno, você pode jogar aqueles cards.
+when ~ enters, create a blood token.|Quando ~ entrar no campo de batalha, crie uma ficha de Sangue.
+when ~ enters, create a treasure token.|Quando ~ entrar no campo de batalha, crie uma ficha de Tesouro.
+when ~ enters, create a tapped treasure token.|Quando ~ entrar no campo de batalha, crie uma ficha de Tesouro virada.
+when ~ enters, create a food token.|Quando ~ entrar no campo de batalha, crie uma ficha de Comida.
+when ~ enters, create a map token.|Quando ~ entrar no campo de batalha, crie uma ficha de Mapa.
+when ~ enters, create a clue token.|Quando ~ entrar no campo de batalha, crie uma ficha de Pista.
+when ~ enters, create a lander token.|Quando ~ entrar no campo de batalha, crie uma ficha de Lander.
+when ~ dies, create a treasure token.|Quando ~ morrer, crie uma ficha de Tesouro.
+create a treasure token.|Crie uma ficha de Tesouro.
+create a food token.|Crie uma ficha de Comida.
+create a map token.|Crie uma ficha de Mapa.
+create two treasure tokens.|Crie duas fichas de Tesouro.
+choose one. if you control a commander as you cast this spell, you may choose both instead.|Escolha um. Se você controlar um comandante conforme conjura esta mágica, em vez disso, você pode escolher ambos.
+target creature you control deals damage equal to its power to target creature an opponent controls.|A criatura alvo que você controla causa dano igual ao próprio poder à criatura alvo que um oponente controla.
+target creature you control deals damage equal to its power to target creature you don't control.|A criatura alvo que você controla causa dano igual ao próprio poder à criatura alvo que você não controla.
+~ must be blocked if able.|~ deve ser bloqueado se possível.
+whenever ~ deals combat damage to a player, you may draw a card. if you do, discard a card.|Toda vez que ~ causa dano de combate a um jogador, você pode comprar um card. Se fizer isso, descarte um card.
+whenever ~ deals combat damage to a player, draw a card, then discard a card.|Toda vez que ~ causa dano de combate a um jogador, compre um card e depois descarte um card.
+whenever ~ deals combat damage to a player, draw a card.|Toda vez que ~ causa dano de combate a um jogador, compre um card.
+when ~ enters, clash with an opponent. if you win, put a +1/+1 counter on ~.|Quando ~ entrar no campo de batalha, confronte com um oponente. Se você vencer, coloque um marcador +1/+1 em ~.
+when ~ enters, tap target creature an opponent controls and put a stun counter on it.|Quando ~ entrar no campo de batalha, vire a criatura alvo que um oponente controla e coloque um marcador de atordoamento nela.
+when ~ enters, tap enchanted creature.|Quando ~ entrar no campo de batalha, vire a criatura encantada.
+when ~ enters, tap enchanted permanent.|Quando ~ entrar no campo de batalha, vire a permanente encantada.
+when ~ enters, enchanted creature gains first strike until end of turn.|Quando ~ entrar no campo de batalha, a criatura encantada ganha iniciativa até o final do turno.
+if you control a plains, you may tap an untapped creature you control rather than pay this spell's mana cost.|Se você controlar uma Planície, você pode virar uma criatura desvirada que você controla em vez de pagar o custo de mana desta mágica.
+at the beginning of your upkeep, if ~ is tapped, put a storage counter on it.|No início de sua manutenção, se ~ estiver virado, coloque um marcador de estocagem nele.
+{t}: put a storage counter on ~.|{T}: Coloque um marcador de estocagem em ~.
+when a dragon you control enters, return ~ to its owner's hand.|Quando um Dragão que você controla entrar no campo de batalha, devolva ~ à mão de seu dono.
+at the beginning of the end step, if there are two or more ki counters on ~, you may flip it.|No início da etapa final, se houver dois ou mais marcadores de ki em ~, você pode invertê-lo.
+when ~ enters, you may search your library for a basic land card, reveal it, then shuffle and put that card on top.|Quando ~ entrar no campo de batalha, você pode procurar em seu grimório por um card de terreno básico, revelá-lo e depois embaralhar e colocar aquele card no topo.
+when ~ enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.|Quando ~ entrar no campo de batalha, você pode procurar em seu grimório por um card de terreno básico, revelá-lo, colocá-lo em sua mão e depois embaralhar.
+when ~ leaves the battlefield, return the exiled card to its owner's hand.|Quando ~ deixar o campo de batalha, devolva o card exilado à mão de seu dono.
+when a creature with mana value 6 or greater enters, you may return ~ from your graveyard to the battlefield attached to that creature.|Quando uma criatura com valor de mana igual ou superior a 6 entrar no campo de batalha, você pode devolver ~ de seu cemitério ao campo de batalha anexada àquela criatura.
+when ~ dies, if it was a creature, return it to the battlefield under its owner's control. it's an enchantment.|Quando ~ morrer, se era uma criatura, devolva-o ao campo de batalha sob o controle de seu dono. Ele é um encantamento.
+max speed — {3}, exile this card from your graveyard: draw a card.|Max speed — {3}, exile este card de seu cemitério: Compre um card.
+~ enters tapped with two depletion counters on it.|~ entra no campo de batalha virado com dois marcadores de esgotamento.
+~ doesn't untap during your untap step if it has a depletion counter on it.|~ não desvira durante sua etapa de desvirar se tiver um marcador de esgotamento.
+at the beginning of your upkeep, remove a depletion counter from ~.|No início de sua manutenção, remova um marcador de esgotamento de ~.
+{2}: level 2|{2}: Nível 2
+{2}: level 3|{2}: Nível 3
+put a +1/+1 counter on target creature. you gain 1 life.|Coloque um marcador +1/+1 na criatura alvo. Você ganha 1 ponto de vida.
+put a +1/+1 counter on target creature you control.|Coloque um marcador +1/+1 na criatura alvo que você controla.
+put a +1/+1 counter on each creature you control.|Coloque um marcador +1/+1 em cada criatura que você controla.
+whenever you attack, put a +1/+1 counter on target attacking creature.|Toda vez que você ataca, coloque um marcador +1/+1 na criatura atacante alvo.
+whenever you draw your second card each turn, put a +1/+1 counter on ~.|Toda vez que você compra seu segundo card em cada turno, coloque um marcador +1/+1 em ~.
+whenever you gain life, put a +1/+1 counter on ~.|Toda vez que você ganha pontos de vida, coloque um marcador +1/+1 em ~.
+whenever you cast a noncreature spell, put a +1/+1 counter on ~.|Toda vez que você conjura uma mágica que não seja de criatura, coloque um marcador +1/+1 em ~.
+landfall — whenever a land you control enters, put a +1/+1 counter on ~.|Aterragem — Toda vez que um terreno que você controla entra no campo de batalha, coloque um marcador +1/+1 em ~.
+whenever a land you control enters, target player mills three cards.|Toda vez que um terreno que você controla entra no campo de batalha, o jogador alvo coloca os três cards do topo do próprio grimório no próprio cemitério.
+when ~ enters, mill three cards.|Quando ~ entrar no campo de batalha, coloque os três cards do topo de seu grimório em seu cemitério.
+when ~ enters, mill two cards.|Quando ~ entrar no campo de batalha, coloque os dois cards do topo de seu grimório em seu cemitério.
+mill three cards.|Coloque os três cards do topo de seu grimório em seu cemitério.
+when ~ enters, each opponent discards a card.|Quando ~ entrar no campo de batalha, cada oponente descarta um card.
+as an additional cost to cast this spell, you may behold a dragon.|Como custo adicional para conjurar esta mágica, você pode contemplar um Dragão.
+enchant enchantment|Encantar encantamento
+{2}{b}: return this card from your graveyard to your hand.|{2}{B}: Devolva este card de seu cemitério para sua mão.
+as ~ enters, choose a creature type.|Conforme ~ entra no campo de batalha, escolha um tipo de criatura.
+{t}: ~ deals 1 damage to any target. activate only during your turn, before attackers are declared.|{T}: ~ causa 1 ponto de dano a qualquer alvo. Ative somente durante seu turno, antes de os atacantes serem declarados.
+at the beginning of your first main phase, you may pay {u}. if you do, transform ~.|No início de sua primeira fase principal, você pode pagar {U}. Se fizer isso, transforme ~.
+at the beginning of your first main phase, you may pay {g}. if you do, transform ~.|No início de sua primeira fase principal, você pode pagar {G}. Se fizer isso, transforme ~.
+at the beginning of your first main phase, you may pay {w}. if you do, transform ~.|No início de sua primeira fase principal, você pode pagar {W}. Se fizer isso, transforme ~.
+at the beginning of your first main phase, you may pay {b}. if you do, transform ~.|No início de sua primeira fase principal, você pode pagar {B}. Se fizer isso, transforme ~.
+at the beginning of your first main phase, you may pay {r}. if you do, transform ~.|No início de sua primeira fase principal, você pode pagar {R}. Se fizer isso, transforme ~.
+creatures you control with +1/+1 counters on them have trample.|As criaturas que você controla com marcadores +1/+1 têm atropelar.
+when ~ enters, return target creature an opponent controls to its owner's hand.|Quando ~ entrar no campo de batalha, devolva a criatura alvo que um oponente controla à mão de seu dono.
+when ~ enters, destroy up to one target artifact or enchantment.|Quando ~ entrar no campo de batalha, destrua até um artefato ou encantamento alvo.
+sacrifice ~: regenerate enchanted creature.|Sacrifique ~: Regenere a criatura encantada.
+when ~ enters, return a blue or black creature you control to its owner's hand.|Quando ~ entrar no campo de batalha, devolva uma criatura azul ou preta que você controla à mão de seu dono.
+whenever ~ becomes blocked by a creature, ~ gets +1/+1 until end of turn.|Toda vez que ~ é bloqueado por uma criatura, ~ recebe +1/+1 até o final do turno.
+~ saddles mounts and crews vehicles as though its power were 2 greater.|~ sela Montarias e tripula Veículos como se seu poder fosse 2 a mais.
+~ attacks each combat if able.|~ ataca a cada combate se estiver apto.
+{2}, {t}: surveil 1.|{2}, {T}: Use vigiar 1.
+you may sacrifice a mountain rather than pay this spell's mana cost.|Você pode sacrificar uma Montanha em vez de pagar o custo de mana desta mágica.
+search your library for a card, then shuffle and put that card on top. you lose 2 life.|Procure em seu grimório por um card e depois embaralhe e coloque aquele card no topo. Você perde 2 pontos de vida.
+search your library for a basic land card, put it onto the battlefield tapped, then shuffle.|Procure em seu grimório por um card de terreno básico, coloque-o no campo de batalha virado e depois embaralhe.
+search your library for a basic land card, reveal it, put it into your hand, then shuffle.|Procure em seu grimório por um card de terreno básico, revele-o, coloque-o em sua mão e depois embaralhe.
+{t}: target land becomes the basic land type of your choice until end of turn.|{T}: O terreno alvo torna-se do tipo de terreno básico de sua escolha até o final do turno.
+hand +1, life -3|Mão +1, vida -3
+hand -1, life +3|Mão -1, vida +3
+hand +2, life -3|Mão +2, vida -3
+hand +0, life -3|Mão +0, vida -3
+hand +0, life +3|Mão +0, vida +3
+hand +1, life +1|Mão +1, vida +1
+{t}, pay 1 life, sacrifice ~: search your library for a basic land card, put it onto the battlefield tapped, then shuffle.|{T}, pague 1 ponto de vida, sacrifique ~: Procure em seu grimório por um card de terreno básico, coloque-o no campo de batalha virado e depois embaralhe.
+{t}: add {g}.|{T}: Adicione {G}.
+{t}: add {c}.|{T}: Adicione {C}.
+{t}: add one mana of any color.|{T}: Adicione um mana de qualquer cor.
+when ~ enters, you may destroy target artifact or enchantment.|Quando ~ entrar no campo de batalha, você pode destruir o artefato ou encantamento alvo.
+counter target spell.|Anule a mágica alvo.
+landfall|Aterragem
+raid|Raide

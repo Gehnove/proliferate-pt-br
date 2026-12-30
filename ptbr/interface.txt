@@ -591,9 +591,9 @@ Pick creatures, then click the player they attack. Pick more for another player.
 The creatures you click attack *|As criaturas que você clicar atacam *
 Aim at *: the creatures you click next attack *. The others stay where they are|Mirar em $1: as próximas criaturas clicadas atacam $1. As outras ficam como estão
 (must attack if able)|(deve atacar se puder)
-(goaded by *, so it attacks *)|(incitada por *, então ataca *)
-(goaded by *)|(incitada por *)
-Goaded|Incitada
+(goaded by *, so it attacks *)|(atiçada por *, então ataca *)
+(goaded by *)|(atiçada por *)
+Goaded|Atiçada
 Must attack: *|Devem atacar: *
 Must block: *|Devem bloquear: *
 # damage to you|# de dano em você
@@ -1180,3 +1180,848 @@ Start practice|Iniciar treino
 Practice dummy|Boneco de treino
 No AI rivals in practice|Sem rivais da IA no treino
 One dummy seat that keeps its hand, never casts, never blocks or attacks, and starts at # life so you can count your damage. At the table, the Practice tools add any card, draw, set life, untap, add mana, give extra turns, mulligan, peek and reset. Practice games never count in your win–loss records.|Um boneco que não joga, não bloqueia e não ataca, com # de vida para você contar o dano. Na mesa, as ferramentas de treino adicionam cartas, compram, mudam a vida, desviram, geram mana, dão turnos extras e reiniciam. O treino nunca conta no seu histórico.
+· online codes on|· códigos online ligados
+Relay server address|Endereço do servidor de retransmissão
+Online rooms go through|As salas online passam por
+. The relay only passes messages between you and your friends; it never sees your deck files.|. A retransmissão só repassa mensagens entre você e seus amigos; ela nunca vê seus arquivos de deck.
+Use the default|Usar o padrão
+No Game Changers, mass land denial or more than one extra-turn card, and none of the well-known two-card combos we check|Sem Game Changers, sem destruição em massa de terrenos, no máximo um card de turno extra e nenhum dos combos conhecidos de dois cards que verificamos
+From the games you played with the deck|Das partidas que você jogou com o deck
+Collection, ⋮, Export. Your decks come along.|Collection, ⋮, Export. Seus decks vêm junto.
+Collection, Export. Tick Edition Code, Foil and Scryfall ID.|Collection, Export. Marque Edition Code, Foil e Scryfall ID.
+Collection, More, Export CSV.|Collection, More, Export CSV.
+Exact versions|Versões exatas
+Start with what sounds fun|Começar pelo que parece divertido
+Type the name|Digitar o nome
+Try: vampires, life drain, steal|Tente: vampires, life drain, steal
+Play your creatures and attack. Hardly anything to remember. # commanders.|Jogue suas criaturas e ataque. Quase nada para lembrar. # comandantes.
+One simple plan with a small twist. # commanders.|Um plano simples com um detalhe a mais. # comandantes.
+A few choices every turn that matter. # commanders.|Algumas escolhas importantes a cada turno. # comandantes.
+Many choices in a turn, and a lot to keep track of. # commanders.|Muitas escolhas por turno e muita coisa para acompanhar. # comandantes.
+Combos, tricks with the timing, long turns. # commanders.|Combos, truques de tempo, turnos longos. # comandantes.
+Picks one of the best that fit|Escolhe um dos melhores que combinam
+A name, a part of it, or a word like "vampires".|Um nome, parte dele ou uma palavra em inglês como "vampires".
+You have no cards in My Collection yet. Add them there and this list shows what you can build with them. Until then you can pick any commander.|Você ainda não tem cartas em Minha coleção. Adicione lá, e esta lista mostra o que dá para montar com elas. Até lá, você pode escolher qualquer comandante.
+Paste a list into Deck list, or open a deck from the|Cole uma lista em Lista do deck ou abra um deck da
+Which deck should Forge's AI test? Pick one, then choose the opponents and the number of games.|Qual deck a IA do Forge deve testar? Escolha um e depois os oponentes e o número de partidas.
+Blue/orange status and combat colors that stay distinct with red-green color blindness. Shapes and labels always back up color.|Cores azul e laranja que continuam distintas para quem tem daltonismo vermelho-verde. Formas e textos sempre reforçam a cor.
+Your card scripts|Seus scripts de cartas
+The cards that came with this engine; no update installed yet. Not checked for new cards yet.|As cartas que vieram com esta versão; nenhuma atualização instalada. Ainda não verificou cartas novas.
+Cards this version can't use yet are left out and listed.|As cartas que esta versão ainda não usa ficam de fora e são listadas.
+Puts back the card files from before the last update (from its backup).|Restaura os arquivos de cartas de antes da última atualização (do backup).
+Releases page:|Página de versões:
+Friends' links open Proliferate|Links de amigos abrem o Proliferate
+The small line about supporting Proliferate|A pequena mensagem sobre apoiar o Proliferate
+Where it goes|Para onde vai
+. It all helps.|. Tudo ajuda.
+♥ Thank you for supporting Proliferate!|♥ Obrigado por apoiar o Proliferate!
+Video guides:|Guias em vídeo:
+(opens in your browser).|(abre no seu navegador).
++ a number|+ um número
+Jump to the search box on this screen|Ir para a busca desta tela
+Move between controls (focus is always visible)|Mudar de controle (o foco está sempre visível)
+Move through deck and precon lists;|Percorrer as listas de decks;
+switch Deck Lab tabs|trocar as abas do Laboratório
+Pick the focused item or press the focused button|Escolher o item em foco ou apertar o botão em foco
+Close a dialog|Fechar uma janela
+Go back to the previous screen (so do the mouse's back button and a right-click on empty space)|Voltar à tela anterior (o botão voltar do mouse e o clique direito em um espaço vazio também)
+Mute or unmute all sound (during a game:|Ligar ou desligar todo o som (durante a partida:
+During a game the table has its own shortcuts (below, and behind the table's|Durante a partida a mesa tem atalhos próprios (abaixo, e no botão
+button). Shortcuts never fire while you type.|da mesa). Os atalhos não funcionam enquanto você digita.
+What does "End turn" do?|O que faz "Encerrar turno"?
+It passes until your next turn. If "End turn still stops for threats" is on, a spell aimed at you or an attack still stops you so you can answer it.|Passa até seu próximo turno. Se "Encerrar turno ainda para em ameaças" estiver ligado, uma mágica que mire em você ou um ataque ainda faz o jogo parar para você responder.
+At the table, press|Na mesa, clique em
+in the top bar (or set|no topo (ou ajuste
+in Settings) for more time after each action, or Pause and then|nas Configurações) para ter mais tempo após cada ação, ou Pausar e depois
+to go one thing at a time. You can also turn on "Stop on every opponent spell".|para ir uma ação por vez. Você também pode ligar "Parar em toda mágica dos oponentes".
+What are remembered answers?|O que são respostas lembradas?
+In Play setup, pick|Em Jogar, escolha
+to try your deck alone against a dummy that never acts: good for testing draws and combos. Practice games are not recorded.|para testar seu deck sozinho contra um boneco que nunca age: bom para testar compras e combos. O treino não é registrado.
+Your own decks|Seus próprios decks
+In the Deck Library,|Na Biblioteca de decks,
+Card pictures and the internet|Imagens das cartas e a internet
+(skip attacking),|(pular o ataque),
+To blocks|Aos bloqueios
+(you are attacked),|(você é atacado),
+(an opponent's spell happens),|(a mágica de um oponente acontece),
+(your own),|(a sua própria),
+Passes until your next turn, but still stops if you are attacked or something targets you.|Passa até seu próximo turno, mas ainda para se você for atacado ou virar alvo.
+Lets the whole stack resolve; stops if an opponent's spell targets you.|Deixa a pilha toda resolver; para se a mágica de um oponente mirar em você.
+Takes back a land, a tap or a spell you just started, as long as nobody else has acted since.|Desfaz um terreno, uma virada ou uma mágica recém-começada, desde que ninguém tenha agido depois.
+Pause · Smart / Slow / Normal / Fast|Pausar · Inteligente / Lento / Normal / Rápido
+Concede / Leave|Desistir / Sair
+You need a mouse or a finger to play a card, attack and block. The keys below do the rest.|Você precisa do mouse ou do dedo para jogar uma carta, atacar e bloquear. As teclas abaixo fazem o resto.
+Confirm a question, or pick the target the arrow points at|Confirmar uma pergunta ou escolher o alvo que a seta aponta
+Close a panel or card view; cancel a target or a question that can be cancelled|Fechar um painel ou carta; cancelar um alvo ou uma pergunta que possa ser cancelada
+Next target (in a question window: the next button or card)|Próximo alvo (em uma janela de pergunta: o próximo botão ou carta)
+End turn · Hold · Resolve all|Encerrar turno · Segurar · Resolver tudo
+Pause / Play: the game and the AIs wait until you press it again (Watch the AI:|Pausar / Continuar: o jogo e a IA esperam até você apertar de novo (Ver a IA:
+too; Practice: the practice tools)|também; Treino: as ferramentas de treino)
+While paused: Next lets one thing happen and waits again; Back (Watch the AI) shows the table one thing earlier|Em pausa: Próximo deixa uma coisa acontecer e espera de novo; Voltar (Ver a IA) mostra a mesa um passo antes
+The letter shown on a question's button presses it;|A letra mostrada no botão da pergunta aperta ele;
+pick a mode or a pile|escolher um modo ou uma pilha
+Shrink a question window to look at the board, and bring it back|Encolher a janela da pergunta para ver a mesa e trazê-la de volta
+Log by turn · Log of what happened to you|Registro por turno · Registro do que aconteceu com você
+This help|Esta ajuda
+Click counter · mute all sound|Contador de cliques · silenciar tudo
+Play a glowing card, pick a target, choose an attacker or blocker|Jogar uma carta brilhante, escolher um alvo, um atacante ou um bloqueador
+Shows the card large above your hand; hold|Mostra a carta grande acima da sua mão; segure
+over a card for its details|sobre uma carta para ver os detalhes
+Right-click|Botão direito
+Card details (rules text, counters, what is attached); click elsewhere to close|Detalhes da carta (texto, marcadores, o que está anexado); clique fora para fechar
+Click a player's round portrait to target them or aim your attackers at them|Clique no retrato redondo de um jogador para mirar nele ou direcionar seus atacantes
+Top bar|Barra do topo
+Click a step name to make the game stop there (upper mark: your turn, lower: opponents')|Clique no nome de uma etapa para o jogo parar ali (marca de cima: seu turno, de baixo: oponentes)
+In a game, the|Na partida, o botão
+button in the top bar shows all of this without leaving the table.|na barra do topo mostra tudo isso sem sair da mesa.
+Reading test results|Como ler os resultados dos testes
+Win rates come with a|As taxas de vitória vêm com uma
+: # games at #% really means "somewhere around #–#%". More games narrow the range. Per-card numbers are|: # partidas com #% quer dizer "algo entre #–#%". Mais partidas estreitam a margem. Os números por carta são
+: cards get cast more in long games and in games you're already winning, so they describe how games went, not how good a card is.|: as cartas são mais conjuradas em partidas longas e quando você já está ganhando, então mostram como as partidas foram, não o quanto a carta é boa.
+Rounds of #-player pods drawn at random (from round #, decks with similar points meet), then the top # play a final table.|Rodadas em mesas de # jogadores sorteadas (a partir da rodada #, decks com pontos parecidos se enfrentam); depois os # melhores jogam a mesa final.
+Top # · # games|Top # · # partidas
+· # picked (# to #)|· # escolhidos (# a #)
+Points per game: win #, draw #, loss #. Ties: most wins, then the earlier average winning round.|Pontos por partida: vitória #, empate #, derrota #. Desempate: mais vitórias, depois a menor média de rodadas para vencer.
+Pick at least # decks to see how long it takes.|Escolha pelo menos # decks para ver quanto tempo leva.
+What the opponent just did (point at the top bar to see the turn steps)|O que o oponente acabou de fazer (aponte para o topo para ver as etapas)
+New events that matter to you|Novos eventos que importam para você
+Click counter (M)|Contador de cliques (M)
+See this battlefield with big cards|Ver este campo de batalha com cartas grandes
+Remembered answer|Resposta lembrada
+Power / toughness (raised)|Poder / resistência (aumentados)
+Power / toughness (lowered)|Poder / resistência (diminuídos)
+Close the stack list|Fechar a lista da pilha
+One fewer|Um a menos
+Everything, grouped by turn, newest turn on top (L)|Tudo, agrupado por turno, o mais recente em cima (L)
+Only what matters to you: your losses, your life, spells cast by opponents (W)|Só o que importa para você: suas perdas, sua vida, mágicas dos oponentes (W)
+Save the whole game as a text file: every turn, every deck list, who went out and why. Read it later or give it to an AI to ask why a game went the way it did.|Salva a partida em um arquivo de texto: cada turno, cada lista de deck, quem saiu e por quê. Leia depois ou mostre a uma IA para entender o que aconteceu.
+# more card in your hand this way (the mouse wheel and the arrow keys scroll too)|mais # carta na sua mão para este lado (a roda do mouse e as setas também rolam)
+# more cards in your hand this way (the mouse wheel and the arrow keys scroll too)|mais # cartas na sua mão para este lado (a roda do mouse e as setas também rolam)
+Cancels the spell: * goes back to your hand. Nothing is paid; anything you tapped for it untaps.|Cancela a mágica: * volta para sua mão. Nada é pago; o que você virou desvira.
+Cancels activating *: nothing is paid; anything you tapped for it untaps.|Cancela a ativação de *: nada é pago; o que você virou desvira.
+*. Commander tax: none yet (cast #×)|*. Taxa do comandante: nenhuma ainda (conjurado #×)
+*. Commander tax: the next cast costs # mana more (cast #×)|*. Taxa do comandante: a próxima conjuração custa # de mana a mais (conjurado #×)
+*: On the battlefield. Commander tax: the next cast costs # mana more (cast #×)|*: no campo de batalha. Taxa do comandante: a próxima conjuração custa # de mana a mais (conjurado #×)
+Choose no target for this part and go on|Não escolher alvo para esta parte e continuar
+Choose no target for this slot and go on|Não escolher este alvo e continuar
+Choose no targets and go on|Não escolher alvos e continuar
+Find a card: a name, or a type like Goblin|Achar uma carta: um nome ou um tipo, como Goblin
+A token, not a card|Uma ficha, não uma carta
+with # creatures|com # criaturas
+with # creature|com # criatura
+with # and|com # e
+with #|com #
+Damage marked|Dano marcado
+Poison counters on *: #. Ten or more and they lose.|Marcadores de veneno em *: #. Com dez ou mais, ele perde.
+Scry #: choose cards to put on the bottom|Vidência #: escolha os cards que vão para o fundo
+Numbered cards go to the bottom|Os cards numerados vão para o fundo
+— in that order; the rest stay on top|— nessa ordem; o resto fica no topo
+· click again to take a number back · hover to read, right-click for details|· clique de novo para tirar o número · passe o mouse para ler, botão direito para detalhes
+Nothing chosen yet: all stay on top.|Nada escolhido ainda: todos ficam no topo.
+any row, again takes it back|qualquer linha; de novo desfaz
+any row, again takes it back ·|qualquer linha; de novo desfaz ·
+OK: all stay on top|OK: todos ficam no topo
+OK: #|OK: #
+OK: X = #|OK: X = #
+Choose the amount of mana to pay|Escolha quanto de mana pagar
+Choose amount of mana to pay for *|Escolha quanto de mana pagar por *
+You can pay up to|Você pode pagar até
+right now. Dashed values may not be affordable.|agora. Valores tracejados talvez não deem para pagar.
+Can't cancel|Não dá para cancelar
+Commander damage: * has dealt you #. # from one commander and you lose.|Dano de comandante: * já causou # a você. Com # de um só comandante, você perde.
+No Cancel here: Forge offers no way back at this step (the spell is already being cast).|Sem cancelar aqui: a mágica já está sendo conjurada.
+Choose a card above|Escolha um card acima
+— # cards not on the table · click to select, then Choose (double-click picks at once) · hover to read, right-click for details|— # cards que não estão na mesa · clique para selecionar e depois Escolher (clique duplo escolhe na hora) · passe o mouse para ler, botão direito para detalhes
+— # card not on the table · click to select, then Choose (double-click picks at once) · hover to read, right-click for details|— # card que não está na mesa · clique para selecionar e depois Escolher (clique duplo escolhe na hora) · passe o mouse para ler, botão direito para detalhes
+# card · Click anywhere or press|# carta · Clique em qualquer lugar ou aperte
+* cast * targeting your creature|* conjurou * mirando na sua criatura
+* cast *; # triggers on the stack|* conjurou *; # habilidades na pilha
+You control this turn: click to see Opponent's hand|Você controla este turno: clique para ver a mão do oponente
+Space (or Auto-pay) taps exactly these. Click other sources to pay your own way: the plan updates after each tap. Click a source you tapped again to untap it.|Espaço (ou Pagar automático) vira exatamente estas. Clique em outras fontes para pagar do seu jeito: o plano se atualiza a cada clique. Clique de novo em uma fonte virada para desvirar.
+This game was opened in another window. Only one window can hold your seat; the game keeps going there.|Esta partida foi aberta em outra janela. Só uma janela pode ocupar seu lugar; a partida continua lá.
+You may cast this card without paying its mana cost.|Você pode conjurar este card sem pagar seu custo de mana.
+free (without paying its mana cost)|grátis (sem pagar o custo de mana)
+Cast * (click or press Y; Enter and Space do not answer this question)|Conjurar * (clique ou aperte Y; Enter e Espaço não respondem a esta pergunta)
+Top or bottom of your library: choose the cards to put on the bottom (in order; the rest stay on top)|Topo ou fundo do seu grimório: escolha os cards que vão para o fundo (em ordem; o resto fica no topo)
+Click the cards to put on the bottom (in order). The rest stay on top.|Clique nos cards que vão para o fundo (em ordem). O resto fica no topo.
+in graveyard|no cemitério
+in *’s graveyard|no cemitério de *
+on *’s board|na mesa de *
+Choose the source to prevent|Escolha a fonte a prevenir
+Show all sources (# more)|Mostrar todas as fontes (mais #)
+Other sources (#)|Outras fontes (#)
+* is attacking you. Lit sources can be clicked on the table; Other sources lists the rest.|* está atacando você. As fontes acesas podem ser clicadas na mesa; Outras fontes lista o resto.
+Light up every legal source: lands and other permanents too|Acender todas as fontes válidas: terrenos e outras permanentes também
+Sources the table does not show (command zone, emblems): pick one in a window|Fontes que a mesa não mostra (zona de comando, emblemas): escolha em uma janela
+You can afford up to|Você pode pagar até
+with your untapped mana (lands, mana rocks, Treasures, floating mana)|com sua mana desvirada (terrenos, artefatos de mana, Tesouros, mana flutuante)
+From # to #|De # a #
+From # to # ·|De # a # ·
+From # ·|A partir de # ·
+The most your untapped mana can pay|O máximo que sua mana desvirada pode pagar
+The highest number allowed|O maior número permitido
+Put # card on the bottom of your library|Coloque # card no fundo do seu grimório
+Put # cards on the bottom of your library|Coloque # cards no fundo do seu grimório
+card to put on the bottom of your library ·|card para colocar no fundo do seu grimório ·
+cards to put on the bottom of your library ·|cards para colocar no fundo do seu grimório ·
+Shuffle this hand away too and draw a new # (one more card goes to the bottom)|Embaralhar esta mão também e comprar # novas (mais um card vai para o fundo)
+Order simultaneous triggers (first = first to resolve)|Ordene as habilidades simultâneas (primeira = primeira a resolver)
+Order simultaneous triggers (first = Resolve first)|Ordene as habilidades simultâneas (primeira = primeira a resolver)
+Click them in the order they resolve|Clique na ordem em que resolvem
+— # resolves first|— a # resolve primeiro
+Nothing numbered yet. Auto uses the listed order.|Nada numerado ainda. Auto usa a ordem da lista.
+Always use this order for these cards’ triggers (any number of copies)|Sempre usar esta ordem para as habilidades destas cartas (com qualquer número de cópias)
+Always use this order for these effects|Sempre usar esta ordem para estes efeitos
+Let Forge order them (its default order, as listed) and go on|Deixar o Forge ordenar (na ordem da lista) e continuar
+Number at least one first (or press Auto)|Numere pelo menos uma primeiro (ou clique em Auto)
+can be paid with either|pode ser pago com
+or # life.)|ou # pontos de vida.)
+Select a card to put onto the battlefield|Selecione um card para colocar no campo de batalha
+Divide # damage among targets (*)|Divida # de dano entre os alvos (*)
+Put everything still left here|Colocar aqui tudo o que sobrou
+Choose a creature you don't control|Escolha uma criatura que você não controla
+Goaded by *: it attacks each combat if able, and a player other than * if able|Atiçada por $1: ataca a cada combate se possível, e outro jogador que não seja $2, se possível
+* Divide cards into two piles|* Divida os cards em duas pilhas
+Pile #|Pilha #
+Take pile #|Pegar a pilha #
+Promise a gift: they get a card|Prometer um presente: ele ganha um card
+Select target card|Selecione o card alvo
+Choose a creature card in your graveyard|Escolha um card de criatura no seu cemitério
+Put the rest back in any order (first = top)|Coloque o resto de volta em qualquer ordem (primeiro = topo)
+Click the cards from the top down|Clique nos cards de cima para baixo
+— # = the top card of your library|— # = o card do topo do seu grimório
+Keep the cards in the order they are now|Manter os cards na ordem atual
+Top or bottom of your library: put these in order (first = top card)|Topo ou fundo do seu grimório: coloque em ordem (primeiro = card do topo)
+This leaves you unable to cast *|Assim você não poderá conjurar *
+Block refused|Bloqueio recusado
+* must block an attacker.|* deve bloquear um atacante.
+Forge refused the last block declaration: * must block an attacker|O Forge recusou o último bloqueio: * deve bloquear um atacante
+Lure, or "blocks each combat if able": Forge refuses a block declaration without it|Obrigada a bloquear: o Forge recusa bloqueios sem ela
+Must attack if able. Forge refuses an attack declaration without it.|Deve atacar se possível. O Forge recusa ataques sem ela.
+Each target after the first costs|Cada alvo depois do primeiro custa
+more: with # targets you can afford up to|a mais: com # alvos você pode pagar até
+, with # up to|, com # até
+Assign # combat damage from * among blockers (trample: the defender gets damage only after every blocker has lethal)|Distribua # de dano de combate de * entre os bloqueadores (atropelar: o defensor só recebe dano depois que cada bloqueador tiver dano letal)
+* (defending)|* (defendendo)
+* asks you to pay|* pede que você pague
+. You choose: pay, or let its effect happen.|. Você escolhe: pagar ou deixar o efeito acontecer.
+*'s effect does not happen|O efeito de * não acontece
+Opponent may draw a card|O oponente pode comprar um card
+Don't pay for * for the rest of this game|Não pagar por * pelo resto da partida
+Close this window and click the lands (or other sources) you want to tap; the answers stay in the action panel|Feche esta janela e clique nos terrenos (ou outras fontes) que quer virar; as respostas ficam no painel de ações
+Don't pay: Opponent may draw a card (N or Esc)|Não pagar: o oponente pode comprar um card (N ou Esc)
+Don't pay: Nothing happens (N or Esc)|Não pagar: nada acontece (N ou Esc)
+Has the initiative: ventures into the Undercity when taking it and at each upkeep. Now in: *. Deal combat damage to them to take it.|Tem a dianteira: aventura-se no Submundo ao assumi-la e a cada manutenção. Agora em: *. Cause dano de combate a ele para tomá-la.
+The city's blessing: they once controlled ten permanents; their Ascend cards are switched on for the rest of the game.|Bênção da cidade: já controlou dez permanentes; suas cartas com Ascender ficam ativas pelo resto da partida.
+Max speed (#): their "Max speed" abilities are on.|Velocidade máxima (#): as habilidades "Max speed" dele estão ativas.
+# rad counters: at the start of their main phase they mill that many; each nonland milled costs # life and # rad counter.|# marcadores de radiação: no início da fase principal, coloca essa quantidade de cards do grimório no cemitério; cada card que não seja terreno custa # de vida e # marcador de radiação.
+# ticket counters: spent on Attractions and similar effects.|# marcadores de ingresso: gastos em Atrações e efeitos parecidos.
+Completed # dungeon.|Completou # masmorra.
+Completed # dungeons.|Completou # masmorras.
+# experience counters: some cards grow stronger with them.|# marcadores de experiência: algumas cartas ficam mais fortes com eles.
+The monarch: draws an extra card at the end of their turn. Deal combat damage to them to take the crown.|O monarca: compra um card extra no fim do próprio turno. Cause dano de combate a ele para tomar a coroa.
+Speed # of #: goes up by # (once per turn) when an opponent loses life during their turn. At #, "Max speed" abilities turn on.|Velocidade # de #: aumenta em # (uma vez por turno) quando um oponente perde vida no turno dele. Em #, as habilidades "Max speed" ficam ativas.
+# energy counters: paid to use energy abilities.|# marcadores de energia: pagos para usar habilidades de energia.
+Choose a creature to enchant|Escolha uma criatura para encantar
+Put your commander * into the command zone? It is in your graveyard now. *|Colocar seu comandante * na zona de comando? Ele está no seu cemitério agora. *
+It is in your graveyard now.|Ele está no seu cemitério agora.
+it goes to your command zone (cast from there, it costs its commander tax).|vai para sua zona de comando (de lá, custa a taxa do comandante).
+It stays in your graveyard.|Fica no seu cemitério.
+You can change this in Settings. You are still asked when your commander could come back from where it is|Você pode mudar isso nas Configurações. O jogo ainda pergunta quando seu comandante puder voltar de onde está
+Send it to the command zone|Mandar para a zona de comando
+No card is named exactly "*". Closest names (first #):|Nenhum card se chama exatamente "*". Nomes mais próximos (primeiros #):
+# close names|# nomes próximos
+Name it|Nomear
+Named: *|Nomeado: *
+Chosen type: *|Tipo escolhido: *
+Chosen card name: *|Nome de card escolhido: *
+Type any card name (# names), then Enter|Digite o nome de um card em inglês (# nomes) e aperte Enter
+Name exactly the card typed in the box (any card, not only those shown)|Nomear exatamente o card digitado (qualquer um, não só os mostrados)
+New targets?|Novos alvos?
+The copy of * (now: *): select any target, or keep it.|A cópia de * (agora: *): selecione qualquer alvo ou mantenha.
+The copy of * (now: *): select target creature, or keep it.|A cópia de * (agora: *): selecione a criatura alvo ou mantenha.
+Now: *|Agora: *
+Keep the current target: *|Manter o alvo atual: *
+The current target: *|O alvo atual: *
+Leave the targets as they are (Esc)|Deixar os alvos como estão (Esc)
+Cards exiled in any order (it does not matter)|Cards exilados em qualquer ordem (não faz diferença)
+Regeneration shield: the next time it would be destroyed this turn, it is tapped and removed from combat instead|Escudo de regeneração: na próxima vez que seria destruída neste turno, em vez disso ela é virada e removida do combate
+Detained: it can't attack or block, and its activated abilities can't be activated, until its detainer's next turn|Detida: não pode atacar nem bloquear, e suas habilidades ativadas não podem ser ativadas, até o próximo turno de quem a deteve
+Name a card|Nomeie um card
+# permanents leave the battlefield|# permanentes deixam o campo de batalha
+* went to your graveyard|* foi para seu cemitério
+* was exiled|* foi exilado
+Play or draw? (coin toss: no source)|Começar ou comprar? (cara ou coroa)
+* did not come into play. Back to the command zone.|* não entrou em jogo. Voltou para a zona de comando.
+Delve: exile up to # cards from your graveyard. Each one pays|Esquadrinhar: exile até # cards do seu cemitério. Cada um paga
+of the cost; none is fine.|do custo; nenhum também vale.
+Select order for replacement effects (first = Apply first)|Escolha a ordem dos efeitos de substituição (primeiro = aplicado primeiro)
+Click them in the order they apply|Clique na ordem em que se aplicam
+— # applies first; each one after it applies to the result. Your order holds for everything this changes right now|— o # se aplica primeiro; cada um depois se aplica ao resultado. Sua ordem vale para tudo o que muda agora
+keeps triggering (#×). Looks like a loop: keep repeating? Stop ends it early.|continua desencadeando (#×). Parece um loop: continuar repetindo? Parar encerra antes.
+Repeat: * until out, then the next|Repetir: * até sair, depois o próximo
+Keep choosing|Continuar escolhendo
+Target * until they're out, then *|Mirar em * até sair, depois *
+Click the opponents in the order to drain them|Clique nos oponentes na ordem em que quer drenar
+Target * this many times, then ask again|Mirar em * esse número de vezes e perguntar de novo
+Answer each one yourself (not asked again for this loop)|Responder uma por uma (não pergunta de novo neste loop)
+. It is optional.|. É opcional.
+Choose any number of permanents and/or players for proliferate|Escolha qualquer número de permanentes e/ou jogadores para proliferar
+Select everything of yours in this list|Selecionar tudo o que é seu nesta lista
+# of your # lands are untapped.|# dos seus # terrenos estão desvirados.
+Creature power on *'s battlefield: # (# creatures)|Poder das criaturas no campo de batalha de *: # (# criaturas)
+Creature power on *'s battlefield: # (# creature)|Poder das criaturas no campo de batalha de *: # (# criatura)
+# identical: click to spread them out|# idênticas: clique para separar
+# identical: too many to spread out|# idênticas: demais para separar
+You were eliminated (conceded, turn #). The others play on: you are watching.|Você foi eliminado (desistiu, turno #). Os outros continuam: você está assistindo.
+You were eliminated (*, turn #). The others play on: you are watching.|Você foi eliminado (*, turno #). Os outros continuam: você está assistindo.
+Mana value #|Valor de mana #
+of # left to assign|de # para distribuir
+# legal targets on *'s board: click to show it|# alvos válidos na mesa de *: clique para mostrar
+# legal target on *'s board: click to show it|# alvo válido na mesa de *: clique para mostrar
+* can be targeted: click to show their board, then click their life total|* pode ser alvo: clique para mostrar a mesa e depois clique no total de vida
+Choose #, all at once|Escolha #, todos de uma vez
+Choose # to #, all at once|Escolha de # a #, todos de uma vez
+Choose up to #, all at once|Escolha até #, todos de uma vez
+— combat damage, turn #|— dano de combate, turno #
+Ordered # identical triggers for you|# habilidades idênticas ordenadas para você
+Was attacking * (out of the game)|Estava atacando * (fora do jogo)
+Turns of the game; # of them were yours|Turnos da partida; # foram seus
+Creature #/#|Criatura #/#
+→ *|→ *
+Shuffling… you're seat #|Embaralhando… você é o lugar #
+(# more can be targeted)|(mais # podem ser alvo)
+Standard Brawl|Standard Brawl
+Brawl (# cards)|Brawl (# cartas)
+Any cards|Quaisquer cartas
+Landfall|Aterragem
+Easy to play.|Fácil de jogar.
+Medium to play.|Médio de jogar.
+Hard to play.|Difícil de jogar.
+Expert to play.|Para especialistas.
+It asks what you want to sacrifice and makes things happen twice.|Pergunta o que sacrificar e faz as coisas acontecerem duas vezes.
+It makes things happen twice and asks what you want to sacrifice.|Faz as coisas acontecerem duas vezes e pergunta o que sacrificar.
+It wants many spells in a turn and waits for the right moment.|Quer muitas mágicas em um turno e espera o momento certo.
+It plays cards out of the graveyard and uses the graveyard as a second hand.|Joga cartas do cemitério e usa o cemitério como uma segunda mão.
+Clash of Banners|Clash of Banners
+Practice game|Partida de treino
+How long each opponent action (attack, target, spell resolving) stays on screen. Smart: quick when it doesn't concern you, slower for big plays and attacks on you. Slow: more time for everything.|Quanto tempo cada ação dos oponentes (ataque, alvo, mágica resolvendo) fica na tela. Inteligente: rápido quando não envolve você, mais lento em jogadas grandes e ataques contra você. Lento: mais tempo para tudo.
+Games with friends have a master volume of their own (#%), so you can hear each other: change it at the table. Sound starts after your first click or key press (browser rule). Above #% is a boost. Original music and sound effects made for this app.|Partidas com amigos têm volume próprio (#%), para vocês se ouvirem: mude na mesa. O som começa após seu primeiro clique ou tecla (regra do navegador). Acima de #% é um reforço. Música e efeitos originais feitos para este app.
+New cards are scripted by the Forge project, often weeks before a set releases. Only new or changed scripts are downloaded; each is checked against this version of the rules engine, and a backup lets you undo it.|As cartas novas são programadas pelo projeto Forge, muitas vezes semanas antes do lançamento. Só o que é novo ou mudou é baixado; cada uma é verificada com esta versão do motor de regras, e um backup permite desfazer.
+. Proliferate checks once a day; downloads are verified (SHA-# + signature) before anything is installed, and the previous version is kept.|. O Proliferate verifica uma vez por dia; os downloads são conferidos (SHA-# + assinatura) antes de instalar, e a versão anterior é guardada.
+Gathers your version and platform for a report you paste into Discord or GitHub. For a problem in a game, use Report a bug in the table's settings (S): it adds the board.|Reúne sua versão e plataforma em um relatório para colar no Discord ou no GitHub. Para um problema na partida, use Relatar um erro nas configurações da mesa (S): ele inclui a mesa.
+"Open in Proliferate" on a friend's page brings you here with the room code filled in. You still press Join yourself. Switch this off before you delete Proliferate.|"Open in Proliferate" na página de um amigo traz você para cá com o código da sala preenchido. Você ainda clica em Entrar. Desligue isto antes de apagar o Proliferate.
+Deck Lab looks up today's card prices (Scryfall, including a background download of its card data at most once a day), combos and a second-opinion bracket (Commander Spellbook). Only card names are sent; off means no lookups at all.|O Laboratório busca os preços do dia (Scryfall, incluindo um download dos dados de cartas no máximo uma vez por dia), combos e uma segunda opinião de bracket (Commander Spellbook). Só os nomes das cartas são enviados; desligado, nada é buscado.
+A few times ever, after a win or a finished deck test, never during a game. Any button on it ends it. Switching this on again brings it back.|Poucas vezes no total, após uma vitória ou um teste de deck, nunca durante a partida. Qualquer botão nela a encerra. Ligar de novo traz de volta.
+Every feature works without paying, and it stays that way. No account, no ads, nothing locked. If Proliferate has brought you some good games and you ever feel like buying me a coffee, it goes right back into the app. No pressure at all. Showing it to a friend helps just as much.|Todos os recursos funcionam sem pagar, e vai continuar assim. Sem conta, sem anúncios, nada bloqueado. Se o Proliferate rendeu boas partidas e você quiser me pagar um café, isso volta direto para o app. Sem pressão. Mostrar a um amigo ajuda tanto quanto.
+Proliferate is a desktop table for playing your decks against Forge's AI and testing them over many games. Forge runs every rule; Proliferate shows the game and asks you only when it matters.|O Proliferate é uma mesa no computador para jogar com seus decks contra a IA do Forge e testá-los em muitas partidas. O Forge aplica todas as regras; o Proliferate mostra o jogo e só pergunta quando importa.
+In a real game, every player gets a chance to respond at many moments each turn. Asking you at every one would be exhausting, so Proliferate passes for you when nothing needs your attention — and stops when it does.|Em um jogo real, todos podem responder em muitos momentos de cada turno. Perguntar em todos seria cansativo, então o Proliferate passa por você quando nada precisa da sua atenção, e para quando precisa.
+At the steps you tick in Settings (by default your two main phases), and whenever something matters: a spell targets you or your permanents, you're attacked, a board wipe is cast, or it's the end of the turn before yours.|Nas etapas que você marcar nas Configurações (por padrão, suas duas fases principais) e sempre que algo importa: uma mágica mira em você ou nas suas permanentes, você é atacado, alguém conjura uma limpeza de mesa ou é o fim do turno antes do seu.
+When the table asks the same question again and again (like an optional trigger), you can tell it to remember your answer. Clear them any time in Settings, under Playing.|Quando a mesa faz sempre a mesma pergunta (como uma habilidade opcional), você pode pedir que ela lembre sua resposta. Limpe quando quiser em Configurações, na parte Jogando.
+Commander against up to three AI rivals, or a Constructed duel (Deck rules there checks your deck for Standard, Pioneer, Modern, Pauper or Legacy). Setup also has Brawl, Brawl # and Oathbreaker, plus Planechase, Archenemy and Team battle. Use one of your decks, a precon, or paste a list.|Commander contra até três rivais da IA ou um duelo Constructed (as regras de deck verificam Standard, Pioneer, Modern, Pauper ou Legacy). Também há Brawl, Brawl # e Oathbreaker, além de Planechase, Archenemy e Batalha em equipe. Use um dos seus decks, um deck pronto ou cole uma lista.
+One of you hosts and Forge runs the game on the host's computer. Friends join with a room code (or, on the same home network, the host's address) and bring their own deck. Empty seats get an AI.|Um de vocês cria a partida, e o Forge roda no computador dele. Os amigos entram com um código (ou, na mesma rede, com o endereço de quem criou) e trazem o próprio deck. Lugares vazios ficam com a IA.
+takes a list pasted from Moxfield, Archidekt, Arena, MTGO, TappedOut, Deckstats or plain text, and points out any name it does not know. Decks are saved as plain .txt files in your My decks folder (|aceita uma lista colada do Moxfield, Archidekt, Arena, MTGO, TappedOut, Deckstats ou texto simples e aponta os nomes que não conhece. Os decks são salvos como arquivos .txt na sua pasta de decks (
+shows it), so you can also copy files in.|mostra a pasta), então você também pode copiar arquivos para lá.
+Games, decks and tests run on your PC. Card pictures come from Scryfall (or Forge's image cache), so without internet a card may show as a text frame with its name, and online extras (prices, combos, Play with friends codes, updates) wait until you are back online.|Partidas, decks e testes rodam no seu PC. As imagens vêm do Scryfall (ou do cache do Forge), então sem internet uma carta pode aparecer só como moldura com o nome, e os extras online (preços, combos, códigos para jogar com amigos, atualizações) esperam a conexão voltar.
+Edit a list with live checks, see the curve and colors, draw sample hands, test the deck over many AI games, and get suggestions in|Edite uma lista com verificação na hora, veja a curva e as cores, compre mãos de teste, teste o deck em muitas partidas da IA e receba sugestões em
+During a game, the Undo button (or|Durante a partida, o botão Desfazer (ou
+) takes back the land you tapped or played, or the spell you just started, as long as no other player has acted since.|) desfaz o terreno que você virou ou jogou, ou a mágica recém-começada, desde que nenhum outro jogador tenha agido depois.
+Top right: the flag gives up this game; the door leaves the table (an unfinished game can be resumed from Home). Closing the Proliferate window ends a game against the AI, and a game you host can end for everyone.|No canto superior direito: a bandeira desiste da partida; a porta sai da mesa (dá para continuar depois pelo Início). Fechar a janela do Proliferate encerra uma partida contra a IA, e uma partida criada por você pode acabar para todos.
+A spell or ability doesn't happen at once: it goes on the|Uma mágica ou habilidade não acontece na hora: ela vai para a
+(the panel on the right), and every player in turn may answer it with an instant or an ability, which goes on top. When everyone passes, the top item resolves first, then the next.|(o painel à direita), e cada jogador, na sua vez, pode responder com uma instantânea ou habilidade, que fica por cima. Quando todos passam, a de cima resolve primeiro, depois a próxima.
+Press the big button (or the main button of a question window). An Auto-pay that says "could" or "may pay life" needs a click|Aperta o botão grande (ou o principal de uma janela de pergunta). Alguns pagamentos automáticos pedem um clique
+AI opponents usually attack whoever has the strongest board. Now they look more at where their attack does something, so attacks are spread more. They can still attack you.|A IA costuma atacar quem tem a mesa mais forte. Assim ela olha mais para onde o ataque faz efeito, e os ataques ficam mais distribuídos. Ela ainda pode atacar você.
+Same shuffles each time you use this number: empty the box for a random hand|O mesmo embaralhamento sempre que usar este número: esvazie o campo para uma mão aleatória
+Like Default, but starts defending itself a little earlier when its life is low, and saves its counterspells for bigger spells. A style, not a stronger AI: for that, pick Strong.|Como a Padrão, mas começa a se defender um pouco antes quando está com pouca vida e guarda as anulações para mágicas maiores. É um estilo, não uma IA mais forte: para isso, escolha Forte.
+Forge's AI plays this deck while you watch from behind its seat (its hand face up), against the same opponents. You can pause, change the speed and leave at any time.|A IA do Forge joga com este deck enquanto você assiste do lugar dela (com a mão visível), contra os mesmos oponentes. Você pode pausar, mudar a velocidade e sair quando quiser.
+Your own ability resolves|Sua própria habilidade resolve
+Your own spell resolves|Sua própria mágica resolve
+Keep this card on top of your library, or put it on the bottom?|Manter este card no topo do seu grimório ou colocar no fundo?
+Scry # for *: the card below is the top card of your library. Keep it on top or put it on the bottom.|Vidência # de *: o card abaixo é o do topo do seu grimório. Mantenha no topo ou coloque no fundo.
+Surveil # for *: the card below is the top card of your library. Keep it on top or put it into your graveyard.|Vigiar # de *: o card abaixo é o do topo do seu grimório. Mantenha no topo ou coloque no cemitério.
+scried # card to the top of the library|usou vidência e deixou # card no topo do grimório
+scried # cards to the top of the library|usou vidência e deixou # cards no topo do grimório
+scried # card to the bottom of the library|usou vidência e colocou # card no fundo do grimório
+scried # cards to the bottom of the library|usou vidência e colocou # cards no fundo do grimório
+Reveal cards from the top of your library until you reveal a creature card? That card goes onto the battlefield, the rest into your graveyard.|Revelar cards do topo do seu grimório até revelar um card de criatura? Esse card vai para o campo de batalha e o resto para seu cemitério.
+"Pass until my turn" stopped:|"Passar até meu turno" parou:
+# must block if able. Add them, or press again to send this anyway.|# devem bloquear se possível. Adicione ou aperte de novo para enviar assim mesmo.
+* must block if able. Add it, or press again to send this anyway.|* deve bloquear se possível. Adicione ou aperte de novo para enviar assim mesmo.
+* must block if able. Add them, or press again to send this anyway.|* devem bloquear se possível. Adicione ou aperte de novo para enviar assim mesmo.
+Click − on the count to take one back.|Clique em − no contador para tirar uma.
+Arrow put away: click a lit source, or Tab to aim again|Seta guardada: clique em uma fonte acesa ou use Tab para mirar de novo
+Asked the server for the open question again|A pergunta aberta foi pedida de novo ao servidor
+No longer stopping at * on your turns|Não para mais em * nos seus turnos
+No longer stopping at * on opponents' turns|Não para mais em * nos turnos dos oponentes
+Will stop at * on your turns|Vai parar em * nos seus turnos
+Will stop at * on opponents' turns|Vai parar em * nos turnos dos oponentes
+* attacks *, not you.|* ataca *, não você.
+* can't be chosen as the source|* não pode ser escolhida como fonte
+* can't block any more attackers.|* não pode bloquear mais atacantes.
+Click again to try anyway.|Clique de novo para tentar mesmo assim.
+Not enough mana for *. Click again to try anyway.|Mana insuficiente para *. Clique de novo para tentar mesmo assim.
+Not enough mana for * (as far as Forge can tell). Click again to try anyway.|Mana insuficiente para * (até onde o Forge consegue ver). Clique de novo para tentar mesmo assim.
+* is an unlikely source. Click it again to choose it anyway.|* é uma fonte improvável. Clique de novo para escolher mesmo assim.
+* is out. "New code" in the room keeps them from coming back.|* saiu. "Novo código" na sala impede que volte.
+* isn't attacking.|* não está atacando.
+* needs a source: click one on the table|* precisa de uma fonte: clique em uma na mesa
+* repeated #×: *|* repetiu #×: *
+* will always target * when it can|* sempre vai mirar em * quando puder
+* will ask for its target again|* vai perguntar o alvo de novo
+Add one more or take it back.|Adicione mais um ou desfaça.
+Can't undo: *|Não dá para desfazer: *
+Click again to leave. The game waits for you until you rejoin. To give up, use Concede.|Clique de novo para sair. A partida espera você voltar. Para desistir, use Desistir.
+Click again to leave. The game waits for you until you rejoin (up to # minutes, then the AI plays for you until you are back). To give up, use Concede.|Clique de novo para sair. A partida espera você voltar (até # minutos; depois a IA joga por você até você voltar). Para desistir, use Desistir.
+Click again to leave. The game waits for you until you rejoin (up to # minutes, then you concede). To give up, use Concede.|Clique de novo para sair. A partida espera você voltar (até # minutos; depois você desiste). Para desistir, use Desistir.
+Could not build the report.|Não foi possível montar o relatório.
+Forge answered for you: *|O Forge respondeu por você: *
+Not paying for *: your choice for this game|Sem pagar por *: sua escolha para esta partida
+Only # can be chosen: click a numbered one to take its number back|Só dá para escolher #: clique em um numerado para tirar o número
+Ordered the way you saved|Ordenado do jeito que você salvou
+Please choose the cards for the bottom again|Escolha de novo os cards que vão para o fundo
+Practice tools work when you have priority|As ferramentas de treino funcionam quando você tem prioridade
+Press Esc again to cancel the spell (the # choice so far would be lost)|Aperte Esc de novo para cancelar a mágica (a # escolha feita será perdida)
+Press Esc again to cancel the spell (the # choices so far would be lost)|Aperte Esc de novo para cancelar a mágica (as # escolhas feitas serão perdidas)
+Taking the seat back…|Retomando o lugar…
+That damage is lethal. Press again to take it.|Esse dano é letal. Aperte de novo para aceitar.
+That damage may be lethal. Press again to take it.|Esse dano pode ser letal. Aperte de novo para aceitar.
+That did not get through: no connection right now. Try again in a moment.|Não foi enviado: sem conexão agora. Tente de novo em instantes.
+The game moved on: tap the card again|O jogo avançou: toque na carta de novo
+This is a different game: nothing was conceded.|Esta é outra partida: ninguém desistiu.
+This question has no default answer: click *|Esta pergunta não tem resposta padrão: clique em *
+Too many to spread out. They are all the same: click the pile to use one of them.|São muitas para separar. São todas iguais: clique na pilha para usar uma delas.
+Type how many rounds (# or more).|Digite quantas rodadas (# ou mais).
+Type how many times (# or more).|Digite quantas vezes (# ou mais).
+Undo untaps the last * you tapped first (Z)|Desfazer desvira primeiro o último * que você virou (Z)
+Venturing into * (the only dungeon you can enter)|Aventurando-se em * (a única masmorra disponível)
+You can roll the planar die in your main phase, with an empty stack, when the game asks you to play.|Você pode rolar o dado planar na sua fase principal, com a pilha vazia, quando o jogo pedir sua jogada.
+You play again, from your next decision on.|Você volta a jogar a partir da próxima decisão.
+on *’s board|na mesa de *
+on battlefield|no campo de batalha
+up to|até
+You −# life|Você −# de vida
+You +# life|Você +# de vida
+· damage from *|· dano de *
+· since turn #|· desde o turno #
+Your hand: # → # cards|Sua mão: # → # cartas
+gains control of|ganha o controle de
+Last chance before your turn (*'s end step)|Última chance antes do seu turno (etapa final de *)
+To pay *. For *.|Falta pagar $1. Para $2.
+Practice: your main phase|Treino: sua fase principal
+- Revealing cards from *|- Revelando cards de *
+Revealing cards from *|Revelando cards de *
+Revealing cards from *'s library|Revelando cards do grimório de *
+looks at the top card of their library.|olha o card do topo do próprio grimório.
+looks at the top # cards of their library.|olha os # cards do topo do próprio grimório.
+lose # life (# → #)|perde # de vida (# → #)
+loses # life (# → #)|perde # de vida (# → #)
+gain # life (# → #)|ganha # de vida (# → #)
+gains # life (# → #)|ganha # de vida (# → #)
+scried # cards to the top of the library and # card to the bottom of the library|usou vidência: # cards no topo e # card no fundo do grimório
+scried # card to the top of the library and # card to the bottom of the library|usou vidência: # card no topo e # card no fundo do grimório
+scried # cards to the top of the library and # cards to the bottom of the library|usou vidência: # cards no topo e # cards no fundo do grimório
+scried # card to the top of the library and # cards to the bottom of the library|usou vidência: # card no topo e # cards no fundo do grimório
+None of your creatures can block:|Nenhuma das suas criaturas pode bloquear:
+None of your creatures can block: * has flying.|Nenhuma das suas criaturas pode bloquear: * tem voar.
+Click your creatures, then the player they attack. To attack someone else too, do the same with more creatures. Then press Attack.|Clique nas suas criaturas e depois no jogador que elas atacam. Para atacar outro também, repita com mais criaturas. Depois clique em Atacar.
+Return # card to the bottom of your library|Devolver $1 card para o fundo do grimório
+Return # cards to the bottom of your library|Devolver $1 cards para o fundo do grimório
+Choose ability to play|Escolha a habilidade
+Select creatures to attack|Selecione as criaturas para atacar
+Select another attacker to declare blockers for.|Escolha outro atacante para declarar bloqueadores.
+Select creatures to block|Escolha criaturas para bloquear
+or select another attacker to declare blockers for.|ou escolha outro atacante para declarar bloqueadores.
+*, you have won the coin toss.|$1, você ganhou na moeda.
+*, you lost the last game.|$1, você perdeu o último jogo.
+Would you like to play or draw?|Você quer começar ou comprar?
+Who would you like to start this game? (Click on the portrait.)|Quem deve iniciar este jogo? (Clique no retrato.)
+Do you want to assign its combat damage as though it weren't blocked?|Você quer atribuir seu dano de combate como se não fosse bloqueado?
+Do you want to divide *'s combat damage as you choose?|Deseja dividir o dano do combate de $1 conforme escolher?
+Choose a creature|Escolha uma criatura
+Choose cards to activate from opening hand and their order|Escolha os cards para ativar a partir da mão inicial e ordem delas
+Do you want to scry?|Deseja usar vidência?
+Choose cards to Splice onto|Escolha os cards para Unir com
+You must have priority to use this feature.|Você deve ter prioridade para usar este recurso.
+Choose permanents to tap|Escolha permanentes para virar
+Choose permanents to untap|Escolha permanentes para desvirar
+Which type of counter?|Qual tipo de marcador?
+How many counters?|Quantos marcadores?
+Add counters to which card?|Adicionar marcadores a qual card?
+Select order for simultaneous abilities|Escolha a ordem de habilidades simultâneas
+Reorder simultaneous abilities|Reordenar habilidades simultâneas
+Select order for replacement effects|Escolha a ordem dos efeitos de substituição
+Reorder replacement effects|Reordenar efeitos de substituição
+Move cards to top or bottom of library|Mover cards para o topo ou fundo do grimório
+Select cards to be put on the bottom of your library|Escolha os cards a serem colocadas no fundo do seu grimório
+Cards to put on the bottom|Cartas para colocar no fundo
+Arrange cards to be put on top of your library|Organize os cards que irão no topo do seu grimório
+Top of Library|Topo do Grimório
+Select cards to be put into the graveyard|Escolha os cards pra colocar no cemitério
+Cards to put in the graveyard|Cartas para colocar no cemitério
+Select # card to discard to bring your hand down to the maximum of # cards.|Escolha $1 card para descartar para levar sua mão ao máximo de $2 cards.
+Select # cards to discard to bring your hand down to the maximum of # cards.|Escolha $1 cards para descartar para levar sua mão ao máximo de $2 cards.
+Choose # card to discard|Escolha $1 card para descartar
+Choose # cards to discard|Escolha $1 cards para descartar
+Choose Damage Order for *|Escolha a Ordem de Dano para $1
+Choose blocker after which to place * in damage order; cancel to place it first|Escolha o bloqueador para colocar $1 na ordem de dano; cancele para colocá-lo primeiro
+Put * on the top or bottom of your library?|Colocar $1 no topo ou no fundo do seu grimório?
+Choose order of cards to put into the library|Escolha a ordem dos cards para inserir no grimório
+Closest to top|Mais perto do topo
+Choose order of cards to put onto the battlefield|Escolha a ordem dos cards para colocar no campo de batalha
+Choose order of cards to put into the exile zone|Escolha a ordem dos cards para colocar no exílio
+Choose order of cards to put into the graveyard|Escolha a ordem dos cards para colocar no cemitério
+Closest to bottom|Mais perto do fundo
+Choose order of copies to cast|Escolha a ordem das cópias para conjurar
+Choose card order|Escolha a ordem dos cards
+Delve how many cards?|Esquadrinhar quantos cards?
+Exile which card(#/#)?|Exilar qual card($1/$2)?
+Put * on the top of library or graveyard?|Colocar $1 no topo do grimório ou cemitério?
+Choose a result|Escolha um resultado
+* activated * - Choose a mode|$1 ativou $2 - Escolha um modo
+Put card in * for which player?|Colocar card em $1 para qual jogador?
+Put card on the battlefield for which player?|Colocar card no campo de batalha para qual jogador?
+Put card on the stack / in play for which player?|Colocar card na pilha / em jogo para qual jogador?
+Put token on the battlefield for which player?|Colocar ficha no campo de batalha para qual jogador?
+Should * be added to the top or to the bottom of the library?|$1 deve ser adicionado ao topo ou fundo do grimório?
+Exile card from which player's hand?|Exilar card da mão de qual jogador?
+Exile cards from which player's hand?|Exilar cards da mão de qual jogador?
+Choose cards to exile|Escolha cards para o exílio
+Exile card from which player's battlefield?|Exilar card do campo de batalha de qual jogador?
+Exile cards from which player's battlefield?|Exilar cards do campo de batalha de qual jogador?
+Remove card from which zone?|Remover card de qual zona?
+Remove cards from which zone?|Remover cards de qual zona?
+Choose cards to remove from game|Escolha cards para remover do jogo
+How many times do you want to pay * for *?|Quantas vezes você quer pagar $1 para $2?
+Waiting for opponent...|Esperando o oponente...
+Enter a number between # and #:|Insira um número entre $1 e $2:
+Enter a number greater than or equal to #:|Insira um número maior ou igual a $1:
+Enter a number less than or equal to #:|Insira um número menor ou igual a $1:
+has won because all opponents have lost|venceu porque todos os oponentes perderam
+has won due to effect of '*'|venceu devido ao efeito de '$1'
+has lost because life total reached 0|perdeu porque o total de vida atingiu 0
+has lost because of obtaining 10 poison counters|perdeu por ter obtido 10 marcadores de veneno
+has lost because an opponent has won by spell '*'|perdeu porque o oponente ganhou pela mágica '$1'
+has lost due to effect of spell '*'|perdeu pelo efeito da mágica '$1'
+has lost due to accumulation of 21 damage from generals|perdeu por receber 21 de danos dos generais
+has lost for unknown reason (this is a bug)|perdeu por motivo desconhecido (isto é um bug)
+You have mana floating in your mana pool that could be lost if you pass priority now.|Você tem mana sobrando que podem ser perdidas ao passar a prioridade agora.
+You will take mana burn damage equal to the amount of floating mana lost this way.|Você receberá dano de queima de mana igual à quantidade de mana excedente perdida desta forma.
+* is controlled by *|$1 é controlado por $2
+As -1/-1 Counters|Como Marcadores -1/-1
+Removing # loyalty counter|Removende $1 marcador de lealdade
+* receives # poison counter from *|$1 recebe $2 marcador de veneno de $3
+* assigned * to attack *.|$1 atribuiu $2 para atacar $3.
+* assigned * to block *.|$1 atribuiu $2 para bloquear $3.
+Opponents that voted for a choice you didn't vote for|Oponentes que votaram em uma escolha na qual você não votou
+Opponents that voted for a choice you voted for|Oponentes que votaram em uma opção em que você votou
+Do you want to pay|Deseja pagar
+Do you want to pay # life?|Deseja pagar $1 de vida?
+Do you want to exile # card from your library?|Quer exilar $1 card do seu grimório?
+Do you want to exile # cards from your library?|Quer exilar $1 cards do seu grimório?
+Do you want to exile all cards in your graveyard?|Exilar todos os cards do seu cemitério?
+Do you want to discard your hand?|Descartar sua mão?
+Do you want to let that player draw # card?*|Permitir que o jogador compre $1 card?$2
+Do you want to let that player draw # cards?*|Permitir que o jogador compre $1 cards?$2
+Do you want to draw # card?*|Comprar $1 card?$2
+Do you want to draw # cards?*|Comprar $1 cards?$2
+Put cards to Library|Colocar cards no Grimório
+Would you like to abandon the scheme *?|Deseja abandonar o esquema $1?
+Choose a mana ability:|Selecione uma habilidade de mana:
+Choose an army to put counters on|Escolha um exército para os marcadores
+Choose ability for *|Escolha a habilidade para $1
+Do you want to attach * to *?|Você deseja anexar $1 a $2?
+* - Select a player to attach to.|$1 - Escolha o jogador para anexar.
+* - Select a card to attach to.|$1 - Escolha o card para anexar.
+Choose a higher bid|Escolher uma oferta maior
+Choose a starting bid|Escolha uma oferta inicial
+Do you want to top bid? Current Bid =|Você quer dar um maior lance? Oferta atual =
+Select a card to pair with|Escolha o card para parear com
+Choose creatures to put in pile # (can be empty)|Escolha criaturas para colocar na pilha $1 (pode estar vazio)
+Do you want to change targets of *?|Você quer mudar os alvos de $1?
+Choose a color word to replace|Escolha a cor para substituir
+Choose a new color word|Escolha a nova cor
+Do you want to play *?|Quer jogar $1?
+Do you want to choose modes?|Você quer escolher os modos?
+Choose a creature with a different power|Escolha uma criatura com um poder diferente
+Choose a creature with # power|Escolha uma criatura com poder $1
+Select creature with total power less than or equal to #|Escolha criatura com poder total menor ou igual a $1
+Select creatures with total power less than or equal to #|Escolha criaturas com poder total menor ou igual a $1
+Total Power: #|Poder Total: $1
+Choose # or more color|Escolha $1 ou mais cores
+Choose a opponent|Escolha um oponente
+Do you want to copy *?|Deseja copiar $1?
+Do you want to exchange control of * and *?|Deseja trocar o controle de $1 e $2?
+Copy this permanent?|Copiar esta permanente?
+Do you want to copy the spell *?|Deseja copiar a mágica $1?
+Do you want to put the counter?|Você quer colocar o marcador?
+Choose a creature with the least toughness|Escolha uma criatura com a menor resistência
+Select counter type to add to|Selecione o tipo de marcador para adicionar a
+Select counter type|Selecione o tipo de marcador
+How many counters do you want to put on *?|Quantos marcadores você quer colocar em $1?
+Do you want to put * +1/+1 counters on *?|Você quer colocar $1 +1/+1 marcadores em $2?
+Select type of counters to add or remove|Selecione o tipo de marcadores para adicionar ou remover
+Select type of counters to remove|Selecione o tipo de marcadores para remover
+Would you like to proceed with the optional ability for|Gostaria de prosseguir com a habilidade opcional para
+Choose a card to leave on top of * library|Escolha o card para deixar no topo do grimório de $1
+Choose card to put into *|Escolha card para colocar em $1
+Choose cards to put into *|Escolha cards para colocar em $1
+Choose card to put on the bottom of * library|Escolha o card para deixar no fundo do grimório de $1
+Choose cards to put on the bottom of * library|Escolha os cards para deixar no fundo do grimório de $1
+Choose card to put on top of * library|Escolha o card para deixar no topo do grimório de $1
+Choose cards to put on top of * library|Escolha os cards para deixar no topo do grimório de $1
+No valid cards|Sem cards válidas
+Do you want to dig your library?|Deseja vasculhar seu grimório?
+Would you like to discard # random card?|Descartar $1 card aleatoriamente?
+Would you like to discard # random cards?|Descartar $1 cards aleatoriamente?
+* has chosen card from|$1 escolheu card de
+* has chosen cards from|$1 escolheu cards de
+Do you want to draw *?|Quer comprar $1?
+How many cards do you want to draw?|Quantos cards você quer comprar?
+Do you want to end the turn?|Você quer terminar o turno?
+Do you want * to fight *?|Deseja que $1 lute com $2?
+Do you want to investigate?|Você quer investigar?
+Do you want to add mana?|Deseja adicionar mana?
+Choose a single color from *|Escolha uma única cor de $1
+Choose cards to manifest|Escolha cards para manifestar
+Choose card to meld with|Escolha o card para fundir com
+Choose cards in Pile #?|Escolha cards na pilha $1?
+Revealing cards from|Revelando cards de
+Reveal cards to other players?|Revelar cards a outros jogadores?
+Select a card to play|Escolha um card para jogar
+Do you want to shuffle the library?|Quer embaralhar o grimório?
+Do you want to reveal your hand?|Você quer revelar sua mão?
+* rolled to visit their Attractions. Result: *.|$1 rolou para visitar suas atrações. Resultado: $2.
+Do you want to sacrifice?|Deseja sacrificar?
+Do you want to sacrifice *?|Deseja sacrificar $1?
+Do you want to surveil?|Deseja vigiar?
+Tap or untap *?|Virar ou desvirar $1?
+Select cards for the left pile|Selecione cards para a pilha à esquerda
+How many additional votes do you want?|Quantos votos adicionais você quer?
+Main phase, precombat|Fase principal, pré-combate
+Beginning of Combat Step|Etapa de Início de Combate
+Declare Attackers Step|Etapa de Declaração de Atacantes
+Declare Blockers Step|Etapa de Declaração de Bloqueadores
+Combat Damage Step|Etapa de Dano de Combate
+End of Combat Step|Etapa de Final de Combate
+Main phase, postcombat|Fase principal, pós-combate
+Cards in hand: #/#|Cartas na mão: $1/$2
+Lands played: #/#|Terrenos jogados: $1/$2
+Cards drawn this turn: #|Cartas compradas no turno: $1
+Damage prevention: *|Prevenção de dano: $1
+Extra Turn: Yes|Turno Extra: Sim
+You get # additional votes.|Você ganha $1 votos adicionais.
+You may vote # additional times.|Você pode votar $1 vezes extra.
+You choose how each player votes.|Você decide como cada jogador vota.
+Select one of the cards with the same name to discard. Already chosen:|Escolha um dos cards de mesmo nome para descartar. Já escolhido:
+Select one of the cards with a different name to discard. Already chosen:|Escolha um dos cards com nome diferente para descartar. Já escolhido:
+To be exiled|A ser exilado
+Exile from Stack|Exilar da Pilha
+Exile # card from the top of your library?|Exilar $1 card do topo do seu grimório?
+Choose an exiled card to put into graveyard|Escolha um card exilado para colocar no cemitério
+* - Choose an opponent to gain # life|$1 - Escolha um oponente para ganhar $2 de vida
+Mill # card from your library?|Triturar $1 card do seu grimório?
+Mill # cards from your library?|Triturar $1 cards do seu grimório?
+Put * to library?|Colocar $1 no grimório?
+Return * to hand?|Devolver $1 à mão?
+Select # card of same color to reveal.|Selecione $1 card de mesma cor para revelar.
+Select # cards of same color to reveal.|Selecione $1 cards de mesma cor para revelar.
+Remove all counters?|Remover todos os marcadores?
+Select one of the cards to tap. Already chosen:|Escolha um dos cards para virar. Já escolhido:
+Select # or more to exile|Selecione $1 ou mais para exilar
+* has kept a hand of # cards|$1 manteve a mão de $2 cards
+Choose a companion|Escolha um companheiro
+Choose a color for *|Escolha uma cor para $1
+Learn a Lesson|Aprenda uma Lição
+is going first|começa
+you are going first!|você começa!
+Discard up to # card|Descarte até $1 card
+Discard up to # cards|Descarte até $1 cards
+Discard # card|Descarte $1 card
+Discard # cards|Descarte $1 cards
+Discard a card|Descarte um card
+how many cards to craft|quantos cards usar na criação
+Do you want to assign *'s combat damage to a creature defending player controls?|Quer atribuir o dano de combate de $1 a uma criatura que o jogador defensor controla?
+Which player should roll?|Qual jogador deve rolar?
+Set life for which player|Definir a vida de qual jogador
+Choose a roll to ignore|Escolha uma rolagem para ignorar
+Choose your Ring-bearer|Escolha seu portador do Anel
+The Ring tempts *|O Anel tenta $1
+Choose a * type|Escolha um tipo ($1)
+Choose a creature to block *|Escolha uma criatura para bloquear $1
+Choose which card to reveal|Escolha qual card revelar
+Choose which cards to reveal|Escolha quais cards revelar
+Choose a card|Escolha um card
+Select a spell to copy|Escolha a mágica a copiar
+Should * be affected with Summoning Sickness?|$1 deve ter enjoo de invocação?
+This will concede the current game and you will lose. Concede anyway?|Você vai desistir desta partida e perder. Desistir mesmo assim?
+Waiting for actions...|Esperando ações...
+This will close this game and you will not be able to resume watching it. Close anyway?|Isto fecha a partida, e não será possível voltar a assistir. Fechar mesmo assim?
+Yielding until end of turn. You may cancel this yield to take an action.|Passando até o fim do turno. Você pode cancelar para agir.
+has lost trying to draw cards from empty library|perdeu ao tentar comprar card de um grimório vazio
+has lost because of obtaining # poison counters|perdeu por ter # marcadores de veneno
+has lost due to accumulation of # damage from generals|perdeu por receber # de dano de um comandante
+has accepted that the game is a draw|aceitou o empate
+Click on your life total to pay life for phyrexian mana.|Clique no seu total de vida para pagar vida pela mana phyrexiana.
+Click on your life total to pay life for black mana.|Clique no seu total de vida para pagar vida pela mana preta.
+Click on your life total to pay life for phyrexian mana or black mana.|Clique no seu total de vida para pagar vida pela mana phyrexiana ou preta.
+(# life paid for phyrexian mana)|($1 de vida paga por mana phyrexiana)
+* surveiled # card to the top of the library and # card to the graveyard|$1 usou vigiar: $2 card no topo do grimório e $3 card no cemitério
+* surveiled # cards to the top of the library and # cards to the graveyard|$1 usou vigiar: $2 cards no topo do grimório e $3 cards no cemitério
+* surveiled # card to the top of the library|$1 usou vigiar e deixou $2 card no topo do grimório
+* surveiled # cards to the top of the library|$1 usou vigiar e deixou $2 cards no topo do grimório
+* surveiled # card to the graveyard|$1 usou vigiar e colocou $2 card no cemitério
+* surveiled # cards to the graveyard|$1 usou vigiar e colocou $2 cards no cemitério
+* has restored control over themself|$1 voltou a controlar a si mesmo
+Transforms from *.|Transforma-se a partir de $1.
+Tapped for Mana|Virada para gerar mana
+Turn Face up|Virar com a face para cima
+Do you want to flip # coin?|Quer lançar $1 moeda?
+Do you want to flip # coins?|Quer lançar $1 moedas?
+win the flip|ganhou o lançamento da moeda
+lose the flip|perdeu o lançamento da moeda
+Put cards from whose *?|Colocar cards de quem? ($1)
+put into library.|colocado no grimório.
+return to hand.|devolvido para a mão.
+Select type counters to remove|Selecione o tipo de marcador a remover
+* takes an extra turn.|$1 joga um turno extra.
+topped bid with # life|cobriu o lance com $1 de vida
+Would you like to search your library with this ability? If you do, your library will be shuffled.|Quer procurar no seu grimório com esta habilidade? Se procurar, ele será embaralhado.
+Choose a library position|Escolha uma posição no grimório
+Do you want to play * transformed?|Quer jogar $1 já transformado?
+Cancel Search? Up to # more card can be selected.|Encerrar a busca? Ainda dá para escolher até $1 card.
+Cancel Search? Up to # more cards can be selected.|Encerrar a busca? Ainda dá para escolher até $1 cards.
+Choose a # card name.|Escolha o nome de um card ($1).
+Choose # colors (click, then CTRL/CMD + click)|Escolha $1 cores (clique e depois CTRL + clique)
+Choose * to # color|Escolha de $1 a $2 cores
+Choose a direction|Escolha uma direção
+Choose card to take * counters from|Escolha o card de onde tirar marcadores ($1)
+Take how many * counters from *?|Tirar quantos marcadores ($1) de $2?
+Choose cards to get * counters from *.|Escolha os cards que recebem marcadores ($1) de $2.
+Put how many * counters on *?|Colocar quantos marcadores ($1) em $2?
+Do you want to put * +#/+# counters on *?|Quer colocar $1 marcadores +$2/+$3 em $4?
+Choose what to do with '*' counter on *|Escolha o que fazer com o marcador '$1' em $2
+Choose cards to take * counters from|Escolha os cards de onde tirar marcadores ($1)
+Select the number of * counters to remove|Escolha quantos marcadores ($1) remover
+Do you want to deal # damage to *?|Quer causar $1 de dano a $2?
+Do you want to put that card to *?|Quer colocar esse card em: $1?
+Do you want to cast * without paying its mana cost or put it into your hand?|Quer conjurar $1 sem pagar o custo de mana ou colocá-lo na sua mão?
+Do you want to exile * and encode it onto a creature you control?|Quer exilar $1 e cifrá-lo em uma criatura que você controla?
+Choose a creature you control to encode|Escolha uma criatura que você controla para cifrar
+Revealed for Explore|Revelado por explorar
+[Explore] Put * in your graveyard?|[Explorar] Colocar $1 no seu cemitério?
+Call coin flip|Cara ou coroa?
+The card did not turn over.|O card não virou.
+The card turned over # time.|O card virou $1 vez.
+The card turned over # times.|O card virou $1 vezes.
+Select Mana to Produce|Escolha a mana a gerar
+Do you want to mill *?*|Quer triturar $1?$2
+Do you want to mill # card? *|Quer triturar $1 card? $2
+Do you want to mill # cards? *|Quer triturar $1 cards? $2
+Choose which creature to be the top|Escolha qual criatura fica por cima
+Looking at cards from|Olhando os cards de
+Choose a protection|Escolha uma proteção
+Do you want to repeat this process again?|Quer repetir este processo?
+Ignored rolls: *|Rolagens ignoradas: $1
+Do you want to pay Echo|Quer pagar o Eco
+Face-down card can't turn face up|O card com a face para baixo não pode ser virado
+Have * shuffle?|Fazer $1 embaralhar?
+Subgame ended. * wins. * loses.|O subjogo terminou. $1 venceu. $2 perdeu.
+Subgame ended in a draw.|O subjogo terminou empatado.
+Divide cards into two piles|Divida os cards em duas pilhas
+Select cards for a face down pile|Escolha os cards da pilha com a face para baixo
+Which dungeon do you want to venture into?|Em qual masmorra você quer se aventurar?
+Which room do you want to venture into?|Em qual sala você quer se aventurar?
+First Strike Damage Step|Etapa de dano de iniciativa
+Cast from command zone # times|Conjurado da zona de comando $1 vezes
+* cast from command zone # times|$1 foi conjurado da zona de comando $2 vezes
+Extra Turn Count: #|Turnos extras: $1
+Select * more * to discard.|Escolha mais $1 para descartar ($2).
+Do you want * to deal # damage to you?|Quer que $1 cause $2 de dano a você?
+Exile # card from your *|Exile $1 card (de: $2)
+Exile # cards from your *|Exile $1 cards (de: $2)
+Exile from whose *|Exilar de quem? ($1)
+Put # card from your *|Coloque $1 card (de: $2)
+Put # cards from your *|Coloque $1 cards (de: $2)
+Select a * to exert (# left)|Escolha o que exaurir: $1 (faltam $2)
+Select * to sacrifice (# left)|Escolha o que sacrificar: $1 (faltam $2)
+Select a(n) * to tap (# left)|Escolha o que virar: $1 (faltam $2)
+Select a * to untap (# left)|Escolha o que desvirar: $1 (faltam $2)
+Select * more # card to reveal.|Escolha mais $1 card para revelar ($2).
+Select * more # cards to reveal.|Escolha mais $1 cards para revelar ($2).
+remove counter from card|remover marcador do card
+Cost payment invalid|Pagamento de custo inválido
+Revealing face-down cards from|Revelando cards com a face para baixo de
+CRANK! — *|CRANK! — $1
+Not all target requirements are met.|Nem todos os alvos exigidos foram escolhidos.
+Would you like to destroy *?|Quer destruir $1?
+Activate band with card|Formar bando com o card
+Remove card from combat|Remover o card do combate
+Declare attackers for card|Declarar atacantes para o card
+Attack with card|Atacar com o card
+Declare blockers for card|Declarar bloqueadores para o card
+Block with card|Bloquear com o card
+or select player/card you wish to attack.|ou selecione o jogador ou a carta que você quer atacar.
+Remove card belonging to which player?|Remover card de qual jogador?
+Remove cards belonging to which player?|Remover cards de qual jogador?
+Name the card|Nomeie o card
+Choose which defender to attack with *|Escolha qual defensor $1 vai atacar
+* is exiled|$1 é exilado
+is exiled|é exilado
+in *’s exile|no exílio de *
+in *'s exile|no exílio de *
+gains life equal to its power|ganha pontos de vida iguais ao poder dela
+Doesn't involve you|Não envolve você
+Nothing that involves you|Nada que envolva você
+Nothing you can do|Nada que você possa fazer
+Nothing you can afford right now|Nada que você possa pagar agora
+Nothing more to respond to|Nada mais para responder
+Your stop for this is switched off|Sua parada para isto está desligada
+Not one of your stops|Não é uma das suas paradas
+Your ally acted: nothing changed for you|Seu aliado agiu: nada mudou para você
+An opponent's spell on your turn that doesn't involve you|Mágica de um oponente no seu turno que não envolve você
+An opponent's trigger on your turn that doesn't involve you|Habilidade de um oponente no seu turno que não envolve você
+Your ally's spell on your turn that doesn't involve you|Mágica do seu aliado no seu turno que não envolve você
+Your ally's trigger on your turn that doesn't involve you|Habilidade do seu aliado no seu turno que não envolve você
+You always let * resolve|Você sempre deixa * resolver
+You're holding priority|Você está segurando a prioridade
+You can still play a card this turn|Você ainda pode jogar uma carta neste turno
+Resolve all: * again|Resolver tudo: * de novo
+Your * is on the stack: your * can respond to it|$1 (sua) está na pilha: você pode responder com $2
+* put * on the stack|* colocou * na pilha
+* (End turn was cancelled)|* (Encerrar turno foi cancelado)
+* (Resolve all was cancelled)|* (Resolver tudo foi cancelado)
+* again: your ally has new creatures|* de novo: seu aliado tem novas criaturas
+Your attack is blocked|Seu ataque foi bloqueado
+Blocks are set|Os bloqueios foram definidos
+Your attack isn't blocked: you can still use *|Seu ataque não foi bloqueado: você ainda pode usar *
+* (*'s turn)|* (turno de *)
+Nothing to play: on to attacks|Nada para jogar: indo aos ataques
+Main phase #|Fase principal #
+Sacrifice *?|Sacrificar *?
+Sacrifice a creature|Sacrifique uma criatura
+Sacrifice another creature|Sacrifique outra criatura
+Sacrifice an artifact|Sacrifique um artefato
+Sacrifice an enchantment|Sacrifique um encantamento
+Sacrifice a land|Sacrifique um terreno
+Sacrifice a permanent|Sacrifique uma permanente
+Sacrifice a token|Sacrifique uma ficha
+Sacrifice a nonland permanent|Sacrifique uma permanente que não seja terreno
+Sacrifice an artifact or creature|Sacrifique um artefato ou criatura
+Sacrifice a creature or planeswalker|Sacrifique uma criatura ou planeswalker
+Sacrifice # creature|Sacrifique # criatura
+Sacrifice # creatures|Sacrifique # criaturas
+Discard down to # cards|Descarte até ficar com # cards
+Auto-passed: *|Passou sozinho: *
+Passou sozinho: *|Passou sozinho: *
+Draw a card|Compre um card
+Draw # cards|Compre # cards
+Shuffle your library|Embaralhe seu grimório
+Search your library|Procure no seu grimório
+Exile a card from your hand|Exile um card da sua mão
+Exile a card from your graveyard|Exile um card do seu cemitério
+Tap an untapped creature you control|Vire uma criatura desvirada que você controla
+Return a land you control to its owner's hand|Devolva um terreno que você controla para a mão do dono
+Create a token|Crie uma ficha
+Gain # life|Ganhe # pontos de vida
+Lose # life|Perca # pontos de vida
+Pay # life|Pague # pontos de vida

@@ -1,7 +1,7 @@
 // O balão da carta na mesa (mouse em cima) e o painel de detalhes (botão direito), em português no próprio lugar. GPL-3.0-or-later.
 // O texto do jogo pode ser diferente do impresso (habilidades ganhas ou perdidas): por isso a troca é linha a linha, e só
 // vira a frase oficial a linha que é igual à da carta. As outras vão para o tradutor do navegador ou ficam em inglês.
-import { cardOf, autoLine } from './ptbr.js';
+import { cardOf, todas, autoText } from './ptbr.js';
 
 let rich = null, tipos = null;
 import('../table/util.js').then(m => { rich = m.richText; all(); }).catch(() => {});
@@ -19,6 +19,31 @@ function H(line, name) {
   let h = 2166136261;
   for (let i = 0; i < k.length; i++) h = Math.imul(h ^ k.charCodeAt(i), 16777619) >>> 0;
   return h.toString(16).padStart(8, '0');
+}
+
+/** Uma regra solta ("Hedron Crab: Whenever…", os modos de uma mágica) na tradução da própria carta, ou null. */
+let gerais = null;
+const nbsp = s => s.replace(/\s+/g, ' ').trim();
+export function regra(name, en) {
+  const c = cardOf(name);
+  if (!c?.[5]) return null;
+  const keys = c[5].split(' '), pt = c[3].split('\n').filter(Boolean);
+  if (keys.length !== pt.length) return null;
+  const p = pt[keys.indexOf(H(en, name))];
+  return p && p[0] !== '\u0001' ? p.replace(/^• /, '') : null;
+}
+/** A mesma frase em qualquer carta (só frases sem o nome da carta). O índice é montado na primeira vez que precisa. */
+export function frase(en) {
+  const all = todas();
+  if (!all) return null;
+  if (!gerais) {
+    gerais = new Map();
+    for (const n in all) {
+      const c = all[n], pt = c[3].split('\n').filter(Boolean), keys = c[5].split(' '), eu = c[0] || n;
+      if (keys.length === pt.length) keys.forEach((k, i) => { if (pt[i][0] !== '\u0001' && !gerais.has(k) && !pt[i].includes(eu) && !pt[i].includes(eu.split(',')[0])) gerais.set(k, pt[i].replace(/^• /, '')); });
+    }
+  }
+  return gerais.get(H(nbsp(en), '\u0000\u0000\u0000')) || null;
 }
 
 function typePt(en) {
@@ -62,7 +87,7 @@ function text(e, name) {
     const at = pt.length === keys.length ? keys.indexOf(mine[i]) : -1, p = at < 0 ? null : pt[at];
     if (p && p[0] !== '\u0001') return html(p);
     const k = p ? null : keywords(l); if (k) return html(k);
-    const src = p ? p.slice(1) : withSyms(l), t = src && autoLine(src);
+    const src = p ? p.slice(1) : withSyms(l), t = src && autoText(src, name);
     if (t) { auto++; return html(t); }
     left++;
     return `<span class="ptb-x">${l.replace(/\u0002/g, '')}</span>`;

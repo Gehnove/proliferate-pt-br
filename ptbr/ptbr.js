@@ -3,11 +3,11 @@
 // Textos: res/languages/cardnames-pt-BR.txt do Forge (GPL-3.0).
 import './imagens.js';
 import './interface.js';
-import './balao.js';
+import { frase } from './balao.js';
 const base = new URL('.', import.meta.url);
 let db = null, queued = false, overAt = 0;
 function soon() { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; refresh(); }); } }
-fetch(new URL('cartas.json', base)).then(r => r.json()).then(j => { db = j; refresh(); document.dispatchEvent(new Event('ptbr-auto')); }).catch(e => console.warn('ptbr:', e));
+fetch(new URL('cartas.json', base)).then(r => r.json()).then(j => { db = j; refresh(); document.dispatchEvent(new Event('ptbr-auto')); (self.requestIdleCallback || setTimeout)(() => frase('indice das frases')); }).catch(e => console.warn('ptbr:', e));
 
 const css = document.createElement('style');
 css.textContent = `
@@ -45,16 +45,42 @@ document.addEventListener('click', () => startTr(true), true);
 const marks = t => (t.match(/\{[^}]+\}|[+\-\u2212]?\d+(?:\/[+\-\u2212]?\d+)?/g) || []).sort().join(' ').replace(/\u2212/g, '-');
 /** Os termos do Magic em português que um tradutor comum erra. */
 function terms(en, pt) {
-  const sub = (from, to) => { pt = pt.replace(from, (m, a) => { const v = typeof to === 'function' ? to(a) : to; return /^\p{Lu}/u.test(m) ? v[0].toUpperCase() + v.slice(1) : v; }); };
-  const M = { a: 'o', à: 'ao', da: 'do', na: 'no', uma: 'um', sua: 'seu', pela: 'pelo' }, F = { o: 'a', ao: 'à', do: 'da', no: 'na', um: 'uma', outro: 'outra', seu: 'sua', pelo: 'pela', cada: 'cada', os: 'as', aos: 'às', dos: 'das', nos: 'nas' };
-  if (/\blibrar/i.test(en)) { sub(/(?<!\p{L})(a|à|da|na|uma|sua|pela) biblioteca(?!\p{L})/giu, x => M[x.toLowerCase()] + ' grimório'); sub(/bibliotecas/gi, 'grimórios'); sub(/biblioteca/gi, 'grimório'); }
-  if (/\bcounters?\b/i.test(en)) { sub(/contadores/gi, 'marcadores'); sub(/contador/gi, 'marcador'); }
-  if (/\bspells?\b/i.test(en) && !/\bsorcer/i.test(en)) {
-    sub(/(?<!\p{L})(os|aos|dos|nos) feitiços(?!\p{L})/giu, x => F[x.toLowerCase()] + ' mágicas'); sub(/(?<!\p{L})(o|ao|do|no|um|outro|seu|pelo|cada) feitiço(?!\p{L})/giu, x => F[x.toLowerCase()] + ' mágica');
-    sub(/feitiços/gi, 'mágicas'); sub(/feitiço/gi, 'mágica');
-  }
+  const e = en.toLowerCase();
+  const sub = (from, to) => { pt = pt.replace(from, (m, ...g) => { const v = typeof to === 'function' ? to(...g) : to; return /^\p{Lu}/u.test(m) ? v[0].toUpperCase() + v.slice(1) : v; }); };
+  // palavra feminina -> masculina (e o contrário) com o artigo ou a preposição da frente
+  const M = { a: 'o', as: 'os', à: 'ao', às: 'aos', da: 'do', das: 'dos', na: 'no', nas: 'nos', uma: 'um', sua: 'seu', suas: 'seus', pela: 'pelo', outra: 'outro', esta: 'este', essa: 'esse', aquela: 'aquele', nenhuma: 'nenhum', cada: 'cada', duas: 'dois' };
+  const F = { cada: 'cada' }; for (const k in M) F[M[k]] = k;
+  const swap = (de, para, G) => { sub(new RegExp(`(?<!\\p{L})(${Object.keys(G).join('|')}) ${de}(?!\\p{L})`, 'giu'), x => G[x.toLowerCase()] + ' ' + para); sub(new RegExp(`(?<!\\p{L})${de}(?!\\p{L})`, 'giu'), para); };
+  if (/\blibrar/.test(e)) { swap('biblioteca', 'grimório', M); swap('bibliotecas', 'grimórios', M); }
+  if (/\bcounters?\b/.test(e)) { sub(/contadores/gi, 'marcadores'); sub(/contador/gi, 'marcador'); }
+  if (/\bspells?\b/.test(e) && !/\bsorcer/.test(e)) { swap('feitiço', 'mágica', F); swap('feitiços', 'mágicas', F); swap('magia', 'mágica', { ...M, ...Object.fromEntries(Object.keys(M).map(k => [k, k])) }); }
+  if (/\bsorcer/.test(e)) sub(/feitiçaria/gi, 'feitiço');
+  if (/\bcards?\b/.test(e)) { swap('carta', 'card', M); swap('cartas', 'cards', M); swap('cartão', 'card', {}); swap('cartões', 'cards', {}); }
+  if (/\blands?\b/.test(e)) { swap('terra', 'terreno', M); swap('terras', 'terrenos', M); }
+  if (/\btokens?\b/.test(e)) { swap('token', 'ficha', F); swap('tokens', 'fichas', F); swap('símbolo', 'ficha', F); }
+  if (/\buntap/.test(e)) sub(/(?<!\p{L})(desbloque|destoqu|desencax|desativ)(\p{L}+)/giu, () => 'desvire');
+  if (/\btap\b/.test(e)) sub(/(?<!\p{L})(?:toque|bata|torneira)(?: em)?(?= (?:a|o|as|os|uma?|até|qualquer|criatura)(?!\p{L}))/giu, 'vire');
+  if (/\btapped\b/.test(e)) { sub(/(?<!\p{L})(?:tocad|grampead|batid)([oa]s?)(?!\p{L})/giu, g => 'virad' + g); }
+  if (/\bdraws?\b/.test(e)) { sub(/(?<!\p{L})desenhe(?!\p{L})/giu, 'compre'); sub(/(?<!\p{L})desenha(?!\p{L})/giu, 'compra'); sub(/(?<!\p{L})desenhar(?!\p{L})/giu, 'comprar'); }
+  if (/\bcounter target/.test(e)) sub(/(?<!\p{L})(?:contra-ataque|contraponha|neutralize|conte|combata|contrarie)(?!\p{L})/giu, 'anule');
+  if (/\bhaste\b/.test(e)) sub(/(?<!\p{L})(?:pressa|rapidez)(?!\p{L})/giu, 'ímpeto');
+  if (/\bflying\b/.test(e)) sub(/(?<!\p{L})(?:voando|voo)(?!\p{L})/giu, 'voar');
+  if (/\bfirst strike\b/.test(e)) sub(/(?<!\p{L})primeir[oa] (?:ataque|golpe)(?!\p{L})/giu, 'iniciativa');
+  if (/\blifelink\b/.test(e)) sub(/(?<!\p{L})(?:lifelink|elo vital|ligação vital)(?!\p{L})/giu, 'vínculo com a vida');
+  if (/\bdeathtouch\b/.test(e)) sub(/(?<!\p{L})(?:deathtouch|toque da morte|toque mortal)(?!\p{L})/giu, 'toque mortífero');
+  if (/\btrample\b/.test(e)) sub(/(?<!\p{L})(?:pisotear|pisoteio|atropelo|pisar)(?!\p{L})/giu, 'atropelar');
+  if (/\bmenace\b/.test(e)) sub(/(?<!\p{L})ameaça(?!\p{L})/giu, 'ameaçar');
+  if (/\bhexproof\b/.test(e)) sub(/(?<!\p{L})(?:hexproof|à prova de (?:feitiços|hexágonos))(?!\p{L})/giu, 'resistência a magia');
+  if (/\bflash\b/.test(e)) sub(/(?<!\p{L})flash(?!\p{L})/giu, 'lampejo');
+  if (/\bsurveil\b/.test(e)) sub(/(?<!\p{L})(?:surveil|vigilância|vigie|vigilar)(?= \d)/giu, 'vigiar');
+  if (/\bscry\b/.test(e)) sub(/(?<!\p{L})(?:scry|adivinhe|adivinhar|perscrutar)(?= [\dX])/giu, 'vidência');
+  if (/\bmana value\b/.test(e)) sub(/(?<!\p{L})valor d[ao] mana(?!\p{L})/giu, 'valor de mana');
   return pt;
 }
+/** Só vale a frase automática em que cada termo de regra tem o seu correspondente; na dúvida, fica o inglês. */
+let checks = null;
+fetch(new URL('tipos.json', base)).then(r => r.json()).then(j => { checks = j.termos.map(([a, b]) => [new RegExp(a), new RegExp(b, 'i')]); }).catch(() => {});
+const exata = (en, pt) => { const e = en.replace(/\s*\([^)]*\)/g, '').toLowerCase(); return !!checks && checks.every(([a, b]) => !a.test(e) || b.test(pt)); };
 /** A linha em português ou null (chega depois). Se um símbolo ou número se perder, traduz só os pedaços entre eles. */
 function autoLine(l) {
   if (auto.has(l)) return auto.get(l);
@@ -66,18 +92,19 @@ function autoLine(l) {
         t = (await Promise.all(l.split(/((?:\{[^}]+\})+)/).map(x => !x || x[0] === '{' || !/[a-z]/i.test(x) ? x : tr.translate(x.trim()).then(y => x.match(/^\s*/)[0] + y + x.match(/\s*$/)[0])))).join('');
         if (marks(t) !== marks(l)) t = null;            // não confiável: fica em inglês
       }
-      auto.set(l, t && terms(l, t));
+      t = t && terms(l, t);
+      auto.set(l, t && exata(l, t) ? t : null);
     })().catch(() => auto.set(l, null)).finally(() => { going.delete(l); soon(); document.dispatchEvent(new Event('ptbr-auto')); });
   }
   return null;
 }
 /** Uma frase da interface pelo tradutor do navegador. Nomes de cartas ficam protegidos, em inglês. null: ainda não. */
 let heads = null;
-export function autoText(t) {
+function autoText(t, own = '') {
   if (!tr || !db) return null;
   if (!heads) { heads = new Map(); for (const n in db) if (n.length > 4) { const k = n.split(' ')[0]; heads.set(k, [...(heads.get(k) || []), n]); } for (const l of heads.values()) l.sort((a, b) => b.length - a.length); }
   const names = [];
-  const masked = t.replace(/(?<![\w'])([A-Z][\w'’,-]*)(?: [\w'’,/-]+)*/g, run => {
+  const masked = (own ? t.split(own).join(names.push(own) && '{901}') : t).replace(/(?<![\w'])([A-Z][\w'’,-]*)(?: [\w'’,/-]+)*/g, run => {
     let out = '', rest = run;
     while (rest) {
       const k = /^[^ ]+/.exec(rest)[0], n = (heads.get(k) || []).find(x => x.includes(' ') && rest.startsWith(x) && !/\w/.test(rest[x.length] || ''));
@@ -95,7 +122,9 @@ const NOTE = { d: 'Tradução antiga: os números podem ter mudado. Vale o ingl�
 
 /** O que o balão da mesa precisa (balao.js). */
 export const cardOf = name => db?.[name];
-export { autoLine };
+export const todas = () => db;
+/** Uma linha de regra: o nome da própria carta não é traduzido. */
+export { autoLine, autoText };
 function face(name) {
   const c = db[name];
   if (!c) return '';
@@ -103,7 +132,7 @@ function face(name) {
   let left = 0, mt = 0;
   const body = text.split('\n').filter(Boolean).map(l => {
     if (l[0] !== '\u0001') return `<p>${syms(l)}</p>`;
-    const t = autoLine(l.slice(1));
+    const t = autoText(l.slice(1), name);
     if (t) { mt++; return `<p>${syms(t)}</p>`; }
     left++; return `<p class="en">${syms(l.slice(1))}</p>`;
   }).join('');
