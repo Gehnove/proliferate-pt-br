@@ -17,6 +17,7 @@ if not exist "%AQUI%ptbr\ptbr.js" (
 if not exist "%APP%\ptbr" mkdir "%APP%\ptbr"
 for %%F in (ptbr.js balao.js imagens.js interface.js interface.txt cartas.json tipos.json) do (
   copy /y "%AQUI%ptbr\%%F" "%APP%\ptbr\%%F" >nul
+  if errorlevel 1 goto erro
   if not exist "%APP%\ptbr\%%F" goto erro
 )
 find "ptbr/ptbr.js" "%APP%\index.html" >nul
@@ -29,6 +30,7 @@ find "ptbr/ptbr.js" "%APP%\index.html" >nul
 if errorlevel 1 goto erro
 :ok
 echo Pronto. Feche e abra o Proliferate.
+echo Versao da traducao: 30/12/2026
 pause
 exit /b 0
 :erro
