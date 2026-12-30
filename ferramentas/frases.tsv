@@ -208,3 +208,605 @@ when ~ enters, you may destroy target artifact or enchantment.|Quando ~ entrar n
 counter target spell.|Anule a mágica alvo.
 landfall|Aterragem
 raid|Raide
+activate only as a sorcery.|Ative somente como um feitiço.
+activate only if you control five or more lands.|Ative somente se você controlar cinco ou mais terrenos.
+put the rest on the bottom of your library in a random order.|Coloque o restante no fundo de seu grimório em ordem aleatória.
+put the rest on the bottom of your library in any order.|Coloque o restante no fundo de seu grimório em qualquer ordem.
+then put the rest on the bottom of your library in a random order.|Depois, coloque o restante no fundo de seu grimório em ordem aleatória.
+you may play that card.|Você pode jogar aquele card.
+~ enters tapped.|~ entra no campo de batalha virado.
+reveal the top card of your library.|Revele o card do topo de seu grimório.
+this ability triggers only once each turn.|Esta habilidade é desencadeada apenas uma vez a cada turno.
+you may cast that card without paying its mana cost.|Você pode conjurar aquele card sem pagar seu custo de mana.
+you may cast it without paying its mana cost.|Você pode conjurá-lo sem pagar seu custo de mana.
+you may cast the copy without paying its mana cost.|Você pode conjurar a cópia sem pagar seu custo de mana.
+each player reveals the top card of their library.|Cada jogador revela o card do topo do próprio grimório.
+you may discard a card.|Você pode descartar um card.
+you may choose new targets for the copy.|Você pode escolher novos alvos para a cópia.
+you may choose new targets for the copies.|Você pode escolher novos alvos para as cópias.
+then each player draws a card.|Depois, cada jogador compra um card.
+do this only once each turn.|Faça isso apenas uma vez a cada turno.
+put it onto the battlefield.|Coloque-o no campo de batalha.
+put it onto the battlefield tapped.|Coloque-o virado no campo de batalha.
+put it into your hand.|Coloque-o em sua mão.
+put it on the bottom of your library.|Coloque-o no fundo de seu grimório.
+you may reveal it and put it into your hand.|Você pode revelá-lo e colocá-lo em sua mão.
+they put it onto the battlefield.|Ele o coloca no campo de batalha.
+look at the top three cards of your library.|Olhe os três cards do topo de seu grimório.
+look at the top four cards of your library.|Olhe os quatro cards do topo de seu grimório.
+look at the top five cards of your library.|Olhe os cinco cards do topo de seu grimório.
+look at the top six cards of your library.|Olhe os seis cards do topo de seu grimório.
+look at the top seven cards of your library.|Olhe os sete cards do topo de seu grimório.
+target opponent reveals their hand.|O oponente alvo revela a própria mão.
+the owner of target permanent shuffles it into their library, then reveals the top card of their library.|O dono da permanente alvo a embaralha no próprio grimório e depois revela o card do topo dele.
+put that card into your hand and the rest on the bottom of your library in a random order.|Coloque aquele card em sua mão e o restante no fundo de seu grimório em ordem aleatória.
+put that card onto the battlefield and the rest on the bottom of your library in a random order.|Coloque aquele card no campo de batalha e o restante no fundo de seu grimório em ordem aleatória.
+put a +1/+1 counter on ~.|Coloque um marcador +1/+1 em ~.
+put two +1/+1 counters on ~.|Coloque dois marcadores +1/+1 em ~.
+put three +1/+1 counters on ~.|Coloque três marcadores +1/+1 em ~.
+put that many +1/+1 counters on ~.|Coloque aquela quantidade de marcadores +1/+1 em ~.
+add one mana of that color for each charge counter on ~.|Adicione um mana daquela cor para cada marcador de carga em ~.
+you draw a card.|Você compra um card.
+you draw a card and lose 1 life.|Você compra um card e perde 1 ponto de vida.
+you draw a card for each card discarded this way.|Você compra um card para cada card descartado desta maneira.
+put a quest counter on ~.|Coloque um marcador de missão em ~.
+put a rally counter on ~.|Coloque um marcador de reagrupamento em ~.
+exile the top card of that player's library.|Exile o card do topo do grimório daquele jogador.
+exile the top two cards of your library.|Exile os dois cards do topo de seu grimório.
+exile the top eight cards of your library.|Exile os oito cards do topo de seu grimório.
+~ enters tapped unless you control two or more basic lands.|~ entra no campo de batalha virado, a menos que você controle dois ou mais terrenos básicos.
+~ enters tapped unless your opponents control eight or more lands.|~ entra no campo de batalha virado, a menos que seus oponentes controlem oito ou mais terrenos.
+then shuffle.|Depois, embaralhe.
+shuffle.|Embaralhe.
+you may tap x untapped myr you control.|Você pode virar X Myr desvirados que você controla.
+~ gets +x/+0 until end of turn and deals x damage to the player or planeswalker it's attacking.|~ recebe +X/+0 até o final do turno e causa X pontos de dano ao jogador ou planeswalker que está atacando.
+you may pay {1}.|Você pode pagar {1}.
+you may pay {2}.|Você pode pagar {2}.
+you may pay {2}{u}.|Você pode pagar {2}{U}.
+you may pay {r}{g}{w}{u}.|Você pode pagar {R}{G}{W}{U}.
+you may pay {e}{e}{e}.|Você pode pagar {E}{E}{E}.
+it's still a land.|Ele ainda é um terreno.
+it's still a shapeshifter.|Ela ainda é um Metamorfo.
+reveal cards from the top of your library until you reveal a creature card.|Revele cards do topo de seu grimório até revelar um card de criatura.
+reveal cards from the top of your library until you reveal an artifact card.|Revele cards do topo de seu grimório até revelar um card de artefato.
+reveal cards from the top of your library until you reveal a nonland card.|Revele cards do topo de seu grimório até revelar um card que não seja de terreno.
+exile cards from the top of your library until you exile a nonland card.|Exile cards do topo de seu grimório até exilar um card que não seja de terreno.
+create a junk token.|Crie uma ficha de Sucata.
+that player discards that card.|Aquele jogador descarta aquele card.
+otherwise, put it into your hand.|Caso contrário, coloque-o em sua mão.
+otherwise, put that card into your hand.|Caso contrário, coloque aquele card em sua mão.
+otherwise, you may put it into your graveyard.|Caso contrário, você pode colocá-lo em seu cemitério.
+for each nonland card revealed this way, add {g} and you gain 1 life.|Para cada card que não seja de terreno revelado desta maneira, adicione {G} e você ganha 1 ponto de vida.
+for each nonland card revealed this way, put a +1/+1 counter on ~.|Para cada card que não seja de terreno revelado desta maneira, coloque um marcador +1/+1 em ~.
+search your library for a forest card, put that card onto the battlefield, then shuffle.|Procure em seu grimório um card de Floresta, coloque aquele card no campo de batalha e depois embaralhe.
+search your library for a forest card and a plains card, put them onto the battlefield tapped, then shuffle.|Procure em seu grimório um card de Floresta e um card de Planície, coloque-os virados no campo de batalha e depois embaralhe.
+search your library for a basic land card, put it onto the battlefield tapped, then shuffle.|Procure em seu grimório um card de terreno básico, coloque-o virado no campo de batalha e depois embaralhe.
+search your library for a land card and put it onto the battlefield.|Procure em seu grimório um card de terreno e coloque-o no campo de batalha.
+each opponent may search their library for a land card and put it onto the battlefield.|Cada oponente pode procurar no próprio grimório um card de terreno e colocá-lo no campo de batalha.
+for each opponent who searches a library this way, search your library for a land card and put it onto the battlefield.|Para cada oponente que procurar em um grimório desta maneira, procure em seu grimório um card de terreno e coloque-o no campo de batalha.
+then each player who searched a library this way shuffles.|Depois, cada jogador que procurou em um grimório desta maneira o embaralha.
+you may put it onto the battlefield tapped.|Você pode colocá-lo virado no campo de batalha.
+you may put it onto the battlefield.|Você pode colocá-lo no campo de batalha.
+you may put that card onto the battlefield.|Você pode colocar aquele card no campo de batalha.
+after this phase, there is an additional combat phase.|Depois desta fase, há uma fase de combate adicional.
+after this phase, there is an additional combat phase followed by an additional main phase.|Depois desta fase, há uma fase de combate adicional seguida por uma fase principal adicional.
+you may play the exiled card without paying its mana cost if creatures you control have total power 10 or greater.|Você pode jogar o card exilado sem pagar seu custo de mana se as criaturas que você controla tiverem poder total igual ou superior a 10.
+you may play the exiled card without paying its mana cost if an opponent was dealt 7 or more damage this turn.|Você pode jogar o card exilado sem pagar seu custo de mana se um oponente tiver sofrido 7 ou mais pontos de dano neste turno.
+you may play the exiled card without paying its mana cost if you attacked with three or more creatures this turn.|Você pode jogar o card exilado sem pagar seu custo de mana se tiver atacado com três ou mais criaturas neste turno.
+~ becomes a 3/3 creature with vigilance and all creature types.|~ torna-se uma criatura 3/3 com vigilância e todos os tipos de criatura.
+{4}: ~ becomes a 3/3 creature with vigilance and all creature types.|{4}: ~ torna-se uma criatura 3/3 com vigilância e todos os tipos de criatura.
+spend this mana only to cast a creature spell.|Gaste este mana somente para conjurar uma mágica de criatura.
+spend this mana only to cast an instant or sorcery spell.|Gaste este mana somente para conjurar uma mágica instantânea ou um feitiço.
+spend this mana only to cast creature spells.|Gaste este mana somente para conjurar mágicas de criatura.
+it gains suspend.|Ele ganha suspender.
+you may reveal cards from the top of your library until you reveal a creature card that shares a creature type with it.|Você pode revelar cards do topo de seu grimório até revelar um card de criatura que compartilhe um tipo de criatura com ela.
+target opponent exiles cards from the top of their library until they exile an instant, sorcery, or creature card.|O oponente alvo exila cards do topo do próprio grimório até exilar um card de mágica instantânea, feitiço ou criatura.
+target opponent exiles cards from the top of their library until they exile an instant or sorcery card.|O oponente alvo exila cards do topo do próprio grimório até exilar um card de mágica instantânea ou feitiço.
+that player exiles cards from the top of their library until they exile an instant or sorcery card.|Aquele jogador exila cards do topo do próprio grimório até exilar um card de mágica instantânea ou feitiço.
+activate only once each turn.|Ative somente uma vez a cada turno.
+activate only once.|Ative somente uma vez.
+activate only during your turn.|Ative somente durante seu turno.
+activate only during your upkeep.|Ative somente durante sua manutenção.
+activate only during your turn, before attackers are declared.|Ative somente durante seu turno, antes da declaração de atacantes.
+activate only if you have no cards in hand.|Ative somente se você não tiver nenhum card na mão.
+activate only if you control a forest or a plains.|Ative somente se você controlar uma Floresta ou uma Planície.
+destroy all creatures with mana value 4 or greater.|Destrua todas as criaturas com valor de mana igual ou superior a 4.
+destroy all creatures with mana value 3 or less.|Destrua todas as criaturas com valor de mana igual ou inferior a 3.
+~ becomes an artifact creature.|~ torna-se uma criatura artefato.
+add {c}{c} instead.|Em vez disso, adicione {C}{C}.
+add {c}{c}{c} instead.|Em vez disso, adicione {C}{C}{C}.
+you may cast that card.|Você pode conjurar aquele card.
+you may cast that card this turn.|Você pode conjurar aquele card neste turno.
+you may cast that card until the end of your next turn.|Você pode conjurar aquele card até o final do seu próximo turno.
+that land's controller may search their library for a basic land card, put it onto the battlefield, then shuffle.|O controlador daquele terreno pode procurar no próprio grimório um card de terreno básico, colocá-lo no campo de batalha e depois embaralhar.
+you may search your library for a basic land card, put it onto the battlefield, then shuffle.|Você pode procurar em seu grimório um card de terreno básico, colocá-lo no campo de batalha e depois embaralhar.
+you may cast that card and you may spend mana as though it were mana of any color to cast that spell.|Você pode conjurar aquele card e pode gastar mana como se fosse mana de qualquer cor para conjurar aquela mágica.
+khans — at the beginning of your upkeep, exile the top card of your library.|Khans — No início de sua manutenção, exile o card do topo de seu grimório.
+sacrifice ~ and return a card exiled with it at random to its owner's hand.|Sacrifique ~ e devolva um card exilado com ela aleatoriamente para a mão de seu dono.
+then draw cards equal to the greatest power among creatures you control.|Depois, compre uma quantidade de cards igual ao maior poder entre as criaturas que você controla.
+draw cards equal to the greatest power among creatures you control.|Compre uma quantidade de cards igual ao maior poder entre as criaturas que você controla.
+~ deals damage equal to that card's mana value to each opponent.|~ causa a cada oponente uma quantidade de dano igual ao valor de mana daquele card.
+put a flying counter, a deathtouch counter, and a lifelink counter on target creature.|Coloque um marcador de voar, um marcador de toque mortífero e um marcador de vínculo com a vida na criatura alvo.
+you may sacrifice another creature.|Você pode sacrificar outra criatura.
+you may sacrifice a creature.|Você pode sacrificar uma criatura.
+put that card into your hand.|Coloque aquele card em sua mão.
+untap all attacking creatures.|Desvire todas as criaturas atacantes.
+untap those creatures.|Desvire aquelas criaturas.
+untap ~.|Desvire ~.
+return that card to the battlefield under its owner's control at the beginning of the next end step.|Devolva aquele card ao campo de batalha sob o controle de seu dono no início da próxima etapa final.
+you may exile that card.|Você pode exilar aquele card.
+you may exile that card from your graveyard.|Você pode exilar aquele card de seu cemitério.
+you may exile the top card of your library.|Você pode exilar o card do topo de seu grimório.
+exile target nonland permanent instead.|Em vez disso, exile a permanente não de terreno alvo.
+choose one.|Escolha um.
+return each other card exiled with ~ to its owner's graveyard.|Devolva cada outro card exilado com ~ ao cemitério de seu dono.
+~ has the power, toughness, and creature types of the last creature card exiled with ~.|~ tem o poder, a resistência e os tipos de criatura do último card de criatura exilado com ~.
+return target card from your graveyard to your hand, then choose an opponent.|Devolva o card alvo de seu cemitério para sua mão e depois escolha um oponente.
+that player returns a card from their graveyard to their hand.|Aquele jogador devolve um card do próprio cemitério para a própria mão.
+you may play cards exiled with ~.|Você pode jogar cards exilados com ~.
+you may play that card until you exile another card with ~.|Você pode jogar aquele card até exilar outro card com ~.
+then you may pay one or more {e}.|Depois, você pode pagar um ou mais {E}.
+choose target artifact card in your graveyard.|Escolha o card de artefato alvo em seu cemitério.
+choose a card at random in your graveyard.|Escolha aleatoriamente um card em seu cemitério.
+exile all creatures you control.|Exile todas as criaturas que você controla.
+its controller manifests the top card of their library.|O controlador dela manifesta o card do topo do próprio grimório.
+manifest the top card of your library.|Manifeste o card do topo de seu grimório.
+each other player discards a card.|Cada outro jogador descarta um card.
+each player may discard a card.|Cada jogador pode descartar um card.
+create a 0/0 green and blue fractal creature token.|Crie uma ficha de criatura Fractal verde e azul 0/0.
+any player may activate this ability.|Qualquer jogador pode ativar esta habilidade.
+sacrifice all dragons you control.|Sacrifique todos os Dragões que você controla.
+for each creature token you control that entered this turn, create a tapped and attacking token that's a copy of that token.|Para cada ficha de criatura que você controla que entrou no campo de batalha neste turno, crie uma ficha virada e atacante que seja uma cópia daquela ficha.
+you may instead choose land or nonland and reveal cards from the top of your library until you reveal a card of the chosen kind.|Em vez disso, você pode escolher terreno ou não terreno e revelar cards do topo de seu grimório até revelar um card do tipo escolhido.
+roll a six-sided die.|Role um dado de seis faces.
+roll a d20.|Role um d20.
+sacrifice them at the beginning of the next end step.|Sacrifique-as no início da próxima etapa final.
+exile them at the beginning of the next end step.|Exile-as no início da próxima etapa final.
+then create a 1/1 white monk creature token with prowess for each rally counter on it.|Depois, crie uma ficha de criatura Monge branca 1/1 com destreza para cada marcador de reagrupamento nele.
+that creature's controller sacrifices it.|O controlador daquela criatura a sacrifica.
+copy that spell.|Copie aquela mágica.
+copy that spell or ability.|Copie aquela mágica ou habilidade.
+copy that card.|Copie aquele card.
+copy ~.|Copie ~.
+put a +1/+1 counter on ~ for each permanent destroyed this way.|Coloque um marcador +1/+1 em ~ para cada permanente destruída desta maneira.
+exile target instant or sorcery card from an opponent's graveyard.|Exile o card de mágica instantânea ou feitiço alvo do cemitério de um oponente.
+you gain life equal to that card's mana value.|Você ganha uma quantidade de pontos de vida igual ao valor de mana daquele card.
+you lose life equal to that card's mana value.|Você perde uma quantidade de pontos de vida igual ao valor de mana daquele card.
+choose target creature you control.|Escolha a criatura alvo que você controla.
+choose target creature.|Escolha a criatura alvo.
+choose two target creatures.|Escolha duas criaturas alvo.
+choose a player at random.|Escolha um jogador aleatoriamente.
+each player puts a vow counter on a creature they control and sacrifices the rest.|Cada jogador coloca um marcador de voto em uma criatura que controla e sacrifica as demais.
+each of those creatures can't attack you or planeswalkers you control for as long as it has a vow counter on it.|Cada uma daquelas criaturas não pode atacar você nem planeswalkers que você controla enquanto tiver um marcador de voto.
+you may play those cards.|Você pode jogar aqueles cards.
+exile that card.|Exile aquele card.
+you may exile it.|Você pode exilá-lo.
+put that card onto the battlefield under your control.|Coloque aquele card no campo de batalha sob seu controle.
+you may return target nonland permanent card from your graveyard to your hand.|Você pode devolver o card de permanente não de terreno alvo de seu cemitério para sua mão.
+you may return that nonland permanent card to the battlefield instead.|Em vez disso, você pode devolver aquele card de permanente não de terreno ao campo de batalha.
+sacrifice those tokens.|Sacrifique aquelas fichas.
+x can't be 0.|X não pode ser 0.
+you choose a nonland card from it.|Você escolhe um card que não seja de terreno dela.
+you choose a nonland card from it and exile that card.|Você escolhe um card que não seja de terreno dela e o exila.
+those tokens gain haste until end of turn.|Aquelas fichas ganham ímpeto até o final do turno.
+they gain haste.|Elas ganham ímpeto.
+you may cast it this turn, and you may spend mana as though it were mana of any type to cast that spell.|Você pode conjurá-lo neste turno e pode gastar mana como se fosse mana de qualquer tipo para conjurar aquela mágica.
+you may cast it without paying its mana cost if that spell's mana value is 8 or less.|Você pode conjurá-lo sem pagar seu custo de mana se o valor de mana daquela mágica for igual ou inferior a 8.
+then create that many 5/5 red dragon creature tokens with flying.|Depois, crie aquela quantidade de fichas de criatura Dragão vermelhas 5/5 com voar.
+then return the exiled cards to the battlefield under your control.|Depois, devolva os cards exilados ao campo de batalha sob seu controle.
+then that player puts the exiled cards that weren't cast this way on the bottom of their library in a random order.|Depois, aquele jogador coloca os cards exilados que não foram conjurados desta maneira no fundo do próprio grimório em ordem aleatória.
+then put the exiled cards that weren't cast this way on the bottom of that library in a random order.|Depois, coloque os cards exilados que não foram conjurados desta maneira no fundo daquele grimório em ordem aleatória.
+put two charge counters on up to one target artifact.|Coloque dois marcadores de carga em até um artefato alvo.
+exile another target creature or artifact until ~ leaves the battlefield.|Exile outra criatura ou artefato alvo até que ~ deixe o campo de batalha.
+you may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any type to cast that spell.|Você pode conjurar aquele card enquanto ele continuar exilado e pode gastar mana como se fosse mana de qualquer tipo para conjurar aquela mágica.
+you may play that card for as long as it remains exiled.|Você pode jogar aquele card enquanto ele continuar exilado.
+you may play that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast it.|Você pode jogar aquele card enquanto ele continuar exilado e pode gastar mana como se fosse mana de qualquer cor para conjurá-lo.
+you may play that card without paying its mana cost.|Você pode jogar aquele card sem pagar seu custo de mana.
+you may play that card until your next end step.|Você pode jogar aquele card até sua próxima etapa final.
+they can't be regenerated.|Elas não podem ser regeneradas.
+put that card into your hand and put all other cards revealed this way on the bottom of your library in any order.|Coloque aquele card em sua mão e todos os outros cards revelados desta maneira no fundo de seu grimório em qualquer ordem.
+put a card exiled with ~ into your graveyard.|Coloque um card exilado com ~ em seu cemitério.
+for each opponent, you may cast up to one target instant or sorcery card from that player's graveyard without paying its mana cost.|Para cada oponente, você pode conjurar até um card de mágica instantânea ou feitiço alvo do cemitério daquele jogador sem pagar seu custo de mana.
+goad target creature an opponent controls.|Atice a criatura alvo que um oponente controla.
+reveal the top card of your library and put it into your hand.|Revele o card do topo de seu grimório e coloque-o em sua mão.
+create two of those tokens instead.|Em vez disso, crie duas daquelas fichas.
+create four 1/1 green insect creature tokens with flying and deathtouch.|Crie quatro fichas de criatura Inseto verdes 1/1 com voar e toque mortífero.
+each creature deals 1 damage to its controller.|Cada criatura causa 1 ponto de dano a seu controlador.
+~ deals that much damage to each other creature.|~ causa aquela quantidade de dano a cada outra criatura.
+that ability triggers an additional time.|Aquela habilidade é desencadeada uma vez a mais.
+create a 1/1 white ally creature token.|Crie uma ficha de criatura Aliado branca 1/1.
+exile up to one target permanent that's one or more colors.|Exile até uma permanente alvo que tenha uma ou mais cores.
+look at the top card of that player's library, then exile it face down.|Olhe o card do topo do grimório daquele jogador e depois exile-o com a face voltada para baixo.
+they draw a card.|Ele compra um card.
+return ~ from your graveyard to the battlefield tapped and attacking.|Devolva ~ de seu cemitério ao campo de batalha virada e atacante.
+you don't lose this mana as steps and phases end.|Você não perde este mana conforme as etapas e fases terminam.
+until end of turn, you don't lose this mana as steps and phases end.|Até o final do turno, você não perde este mana conforme as etapas e fases terminam.
+that player puts it into their hand.|Aquele jogador o coloca na própria mão.
+create a 1/1 colorless eldrazi scion creature token.|Crie uma ficha de criatura Eldrazi Descendente incolor 1/1.
+target player gains 3 life and draws a card.|O jogador alvo ganha 3 pontos de vida e compra um card.
+you may reveal a land card from among them and put that card into your hand.|Você pode revelar um card de terreno dentre eles e colocar aquele card em sua mão.
+you may reveal a creature card from among them and put it into your hand.|Você pode revelar um card de criatura dentre eles e colocá-lo em sua mão.
+you may reveal a bat, bird, mouse, or rabbit card from among them and put it into your hand.|Você pode revelar um card de Morcego, Ave, Camundongo ou Coelho dentre eles e colocá-lo em sua mão.
+you get an amount of {e} equal to ~'s power.|Você recebe uma quantidade de {E} igual ao poder de ~.
+exile it with three time counters on it.|Exile-o com três marcadores de tempo.
+create a tapped token that's a copy of ~ if seven or more land cards are in your graveyard.|Crie uma ficha virada que seja uma cópia de ~ se houver sete ou mais cards de terreno em seu cemitério.
+add {r} for each lore counter on ~.|Adicione {R} para cada marcador de saber em ~.
+exile it instead of putting it into its owner's graveyard, then you may cast it without paying its mana cost.|Exile-o em vez de colocá-lo no cemitério de seu dono e depois você pode conjurá-lo sem pagar seu custo de mana.
+spells you cast this way cost {2} less to cast.|As mágicas que você conjura desta maneira custam {2} a menos para ser conjuradas.
+create an x/x green phyrexian wurm creature token with trample and toxic 1, where x is the amount of mana spent to cast ~.|Crie uma ficha de criatura Phyrexiano Vorme verde X/X com atropelar e tóxico 1, sendo X a quantidade de mana gasta para conjurar ~.
+it explores.|Ela explora.
+return it to the battlefield.|Devolva-o ao campo de batalha.
+each player draws a card, then discards a card.|Cada jogador compra um card e depois descarta um card.
+each player reveals the top card of their library, then draws a card.|Cada jogador revela o card do topo do próprio grimório e depois compra um card.
+put a +1/+1 counter on each merfolk creature you control.|Coloque um marcador +1/+1 em cada criatura Tritão que você controla.
+starting with you, each player may pay any amount of mana.|Começando por você, cada jogador pode pagar qualquer quantidade de mana.
+you get {e}{e}, then you may pay eight {e}.|Você recebe {E}{E} e depois pode pagar oito {E}.
+you may cast a spell from among those cards without paying its mana cost.|Você pode conjurar uma mágica dentre aqueles cards sem pagar seu custo de mana.
+for each land card revealed this way, you create a 1/1 green and white citizen creature token.|Para cada card de terreno revelado desta maneira, você cria uma ficha de criatura Cidadão verde e branca 1/1.
+then creatures you control get +1/+1 until end of turn for each nonland card revealed this way.|Depois, as criaturas que você controla recebem +1/+1 até o final do turno para cada card que não seja de terreno revelado desta maneira.
+instead search your library for up to two basic land cards, put them onto the battlefield, then shuffle.|Em vez disso, procure em seu grimório até dois cards de terreno básico, coloque-os no campo de batalha e depois embaralhe.
+copy it for each time you've cast your commander from the command zone this game.|Copie-a para cada vez que você conjurou seu comandante da zona de comando neste jogo.
+each opponent loses x life and you gain x life, where x is that card's mana value.|Cada oponente perde X pontos de vida e você ganha X pontos de vida, sendo X o valor de mana daquele card.
+the exiled card's owner creates an x/x blue illusion creature token, where x is the mana value of the exiled card.|O dono do card exilado cria uma ficha de criatura Ilusão azul X/X, sendo X o valor de mana do card exilado.
+it deals 4 damage to each creature without flying and each player instead.|Em vez disso, causa 4 pontos de dano a cada criatura sem voar e a cada jogador.
+that attacking player may discard a card.|Aquele jogador atacante pode descartar um card.
+choose a creature card in an opponent's graveyard, then that player chooses a creature card in your graveyard.|Escolha um card de criatura no cemitério de um oponente e depois aquele jogador escolhe um card de criatura em seu cemitério.
+you may return those cards to the battlefield under their owners' control.|Você pode devolver aqueles cards ao campo de batalha sob o controle de seus donos.
+each player who discarded a card with the highest mana value among cards discarded this way loses life equal to that mana value.|Cada jogador que descartou um card com o maior valor de mana entre os cards descartados desta maneira perde uma quantidade de pontos de vida igual àquele valor de mana.
+that player exiles an instant or sorcery card from their graveyard.|Aquele jogador exila um card de mágica instantânea ou feitiço do próprio cemitério.
+creatures your opponents control lose hexproof and shroud and can't have hexproof or shroud.|As criaturas que seus oponentes controlam perdem resistência a magia e manto e não podem ter resistência a magia ou manto.
+untap it.|Desvire-a.
+it can't be regenerated.|Ela não pode ser regenerada.
+that creature can't be regenerated.|Aquela criatura não pode ser regenerada.
+gain control of target creature until end of turn.|Ganhe o controle da criatura alvo até o final do turno.
+gain control of target creature an opponent controls until end of turn.|Ganhe o controle da criatura alvo que um oponente controla até o final do turno.
+for each opponent, gain control of up to one target creature that player controls until end of turn.|Para cada oponente, ganhe o controle de até uma criatura alvo que aquele jogador controla até o final do turno.
+for each opponent, choose a creature that player controls.|Para cada oponente, escolha uma criatura que aquele jogador controla.
+you may sacrifice it.|Você pode sacrificá-la.
+you may sacrifice a land.|Você pode sacrificar um terreno.
+you may sacrifice another nonland permanent.|Você pode sacrificar outra permanente não de terreno.
+you may sacrifice another creature or artifact.|Você pode sacrificar outra criatura ou artefato.
+you may sacrifice an artifact.|Você pode sacrificar um artefato.
+they gain haste until end of turn.|Elas ganham ímpeto até o final do turno.
+it gains haste.|Ela ganha ímpeto.
+that creature gains haste.|Aquela criatura ganha ímpeto.
+put a hatchling counter on ~.|Coloque um marcador de filhote em ~.
+put a page counter on ~.|Coloque um marcador de página em ~.
+put a charge counter on ~.|Coloque um marcador de carga em ~.
+put a depletion counter on ~.|Coloque um marcador de exaustão em ~.
+put two quest counters on ~.|Coloque dois marcadores de missão em ~.
+put a stun counter on it.|Coloque um marcador de atordoamento nela.
+put a +1/+1 counter on it.|Coloque um marcador +1/+1 nela.
+put a +1/+1 counter on each of them.|Coloque um marcador +1/+1 em cada uma delas.
+put a +1/+1 counter on him.|Coloque um marcador +1/+1 nele.
+put a +1/+1 counter on each legendary creature you control.|Coloque um marcador +1/+1 em cada criatura lendária que você controla.
+then put a +1/+1 counter on ~.|Depois, coloque um marcador +1/+1 em ~.
+put the rest into your hand.|Coloque o restante em sua mão.
+put the rest into your graveyard.|Coloque o restante em seu cemitério.
+you may choose a new target for the copy.|Você pode escolher um novo alvo para a cópia.
+return ~ from your graveyard to the battlefield with a finality counter on it.|Devolva ~ de seu cemitério ao campo de batalha com um marcador de finalidade.
+return ~ from your graveyard to the battlefield tapped.|Devolva ~ de seu cemitério ao campo de batalha virada.
+return target nonland permanent card with mana value 3 or less from your graveyard to the battlefield with a finality counter on it.|Devolva o card de permanente não de terreno alvo com valor de mana igual ou inferior a 3 de seu cemitério ao campo de batalha com um marcador de finalidade.
+untap them.|Desvire-as.
+untap each creature you control.|Desvire cada criatura que você controla.
+then ~ deals damage equal to its power to target opponent.|Depois, ~ causa ao oponente alvo uma quantidade de dano igual ao próprio poder.
+you may put a creature or spacecraft card from your hand onto the battlefield.|Você pode colocar no campo de batalha um card de criatura ou Spacecraft de sua mão.
+an opponent chooses one of the exiled cards.|Um oponente escolhe um dos cards exilados.
+any number of target noncreature artifacts you control become 3/3 artifact creatures.|Qualquer número de artefatos alvo que não sejam criaturas que você controla torna-se criaturas artefato 3/3.
+~ deals damage equal to twice its power to another target creature.|~ causa a outra criatura alvo uma quantidade de dano igual ao dobro do próprio poder.
+you and defending player each discard a card or sacrifice a permanent.|Você e o jogador defensor descartam um card ou sacrificam uma permanente cada um.
+for as long as ~ remains on the battlefield, exchange the text boxes of those creatures.|Enquanto ~ permanecer no campo de batalha, troque as caixas de texto daquelas criaturas.
+you may cast target instant or sorcery card from a graveyard without paying its mana cost.|Você pode conjurar o card de mágica instantânea ou feitiço alvo de um cemitério sem pagar seu custo de mana.
+destroy up to one target artifact or enchantment with mana value x or less.|Destrua até um artefato ou encantamento alvo com valor de mana igual ou inferior a X.
+target opponent exiles the top x cards of their library, where x is the number of differently named lands you control.|O oponente alvo exila os X cards do topo do próprio grimório, sendo X o número de terrenos com nomes diferentes que você controla.
+remove all counters from up to one target permanent or opponent.|Remova todos os marcadores de até uma permanente ou oponente alvo.
+remove enchanted creature from combat.|Remova do combate a criatura encantada.
+gain control of ~ and put a -1/-1 counter on it.|Ganhe o controle de ~ e coloque nela um marcador -1/-1.
+activate only as a sorcery and only your opponents may activate this ability.|Ative somente como um feitiço, e somente seus oponentes podem ativar esta habilidade.
+exile up to one target instant or sorcery card from your graveyard and copy it.|Exile até um card de mágica instantânea ou feitiço alvo de seu cemitério e copie-o.
+move a counter from target creature an opponent controls onto target creature you control.|Mova um marcador da criatura alvo que um oponente controla para a criatura alvo que você controla.
+choose any number of target planeswalkers you control.|Escolha qualquer número de planeswalkers alvo que você controla.
+return up to one target eldrazi creature card from your graveyard to your hand.|Devolva até um card de criatura Eldrazi alvo de seu cemitério para sua mão.
+gain control of target noncreature, nonland permanent that player controls until the end of your next turn.|Ganhe o controle da permanente alvo que não seja criatura nem terreno que aquele jogador controla até o final do seu próximo turno.
+then for each opponent with three or more poison counters, you create another one of those tokens.|Depois, para cada oponente com três ou mais marcadores de veneno, você cria mais uma daquelas fichas.
+~ deals 1 damage to each opponent.|~ causa 1 ponto de dano a cada oponente.
+~ deals 1 damage to each non-wall creature.|~ causa 1 ponto de dano a cada criatura que não seja Barreira.
+~ deals 4 damage to each other opponent.|~ causa 4 pontos de dano a cada outro oponente.
+~ deals 2 damage to target player.|~ causa 2 pontos de dano ao jogador alvo.
+~ deals 2 damage instead.|Em vez disso, ~ causa 2 pontos de dano.
+~ deals 2 damage to each opponent for each of those cards that are still exiled.|~ causa a cada oponente 2 pontos de dano para cada um daqueles cards que ainda esteja exilado.
+~ deals damage equal to that spell's mana value to each opponent.|~ causa a cada oponente uma quantidade de dano igual ao valor de mana daquela mágica.
+activate only if you control a plains or an island.|Ative somente se você controlar uma Planície ou uma Ilha.
+activate only if you control an island or a swamp.|Ative somente se você controlar uma Ilha ou um Pântano.
+activate only if you control a swamp or a mountain.|Ative somente se você controlar um Pântano ou uma Montanha.
+activate only if you control a mountain or a forest.|Ative somente se você controlar uma Montanha ou uma Floresta.
+activate only if you control a plains or a swamp.|Ative somente se você controlar uma Planície ou um Pântano.
+activate only if you control a mountain or a plains.|Ative somente se você controlar uma Montanha ou uma Planície.
+activate only if you control your commander.|Ative somente se você controlar seu comandante.
+activate only if you control three or more artifacts.|Ative somente se você controlar três ou mais artefatos.
+activate only if you control a time lord.|Ative somente se você controlar um Time Lord.
+you may discard your hand.|Você pode descartar sua mão.
+you may copy it.|Você pode copiá-la.
+put that card onto the battlefield tapped and the rest on the bottom of your library in a random order.|Coloque aquele card virado no campo de batalha e o restante no fundo de seu grimório em ordem aleatória.
+put that card onto the battlefield tapped.|Coloque aquele card virado no campo de batalha.
+put that card onto the battlefield.|Coloque aquele card no campo de batalha.
+you may put that card onto the battlefield tapped.|Você pode colocar aquele card virado no campo de batalha.
+you may cast a spell from among them without paying its mana cost.|Você pode conjurar uma mágica dentre eles sem pagar seu custo de mana.
+you may cast an aura spell from among them without paying its mana cost.|Você pode conjurar uma mágica de Aura dentre eles sem pagar seu custo de mana.
+you may cast an instant or sorcery spell from among them without paying its mana cost.|Você pode conjurar uma mágica instantânea ou um feitiço dentre eles sem pagar seu custo de mana.
+you may cast any number of spells from among them without paying their mana costs.|Você pode conjurar qualquer número de mágicas dentre eles sem pagar seus custos de mana.
+you may cast those cards without paying their mana costs.|Você pode conjurar aqueles cards sem pagar seus custos de mana.
+you may cast a spell from among those cards.|Você pode conjurar uma mágica dentre aqueles cards.
+you may cast an instant or sorcery spell from your graveyard with mana value 4 or less without paying its mana cost.|Você pode conjurar de seu cemitério uma mágica instantânea ou um feitiço com valor de mana igual ou inferior a 4 sem pagar seu custo de mana.
+then you may cast a spell from your hand with mana value 8 or less without paying its mana cost.|Depois, você pode conjurar de sua mão uma mágica com valor de mana igual ou inferior a 8 sem pagar seu custo de mana.
+you may play those cards until your next end step.|Você pode jogar aqueles cards até sua próxima etapa final.
+you may play those cards this turn.|Você pode jogar aqueles cards neste turno.
+you may play the exiled card this turn.|Você pode jogar o card exilado neste turno.
+you may play that card until the end of your next turn.|Você pode jogar aquele card até o final do seu próximo turno.
+you may play that card this turn.|Você pode jogar aquele card neste turno.
+you may play it until the end of your next turn.|Você pode jogá-lo até o final do seu próximo turno.
+until the end of your next turn, you may play those cards.|Até o final do seu próximo turno, você pode jogar aqueles cards.
+create a token that's a copy of it.|Crie uma ficha que seja uma cópia dela.
+create a token that's a copy of that creature.|Crie uma ficha que seja uma cópia daquela criatura.
+create a token that's a copy of target creature you control.|Crie uma ficha que seja uma cópia da criatura alvo que você controla.
+create a token that's a copy of enchanted artifact.|Crie uma ficha que seja uma cópia do artefato encantado.
+create a token that's a copy of it, except it's a 4/4 black zombie.|Crie uma ficha que seja uma cópia dele, exceto que é um Zumbi preto 4/4.
+you may create a token that's a copy of it.|Você pode criar uma ficha que seja uma cópia dela.
+put ~ on the bottom of its owner's library.|Coloque ~ no fundo do grimório de seu dono.
+~ enters with x charge counters on it.|~ entra no campo de batalha com X marcadores de carga.
+~ enters with a page counter on it.|~ entra no campo de batalha com um marcador de página.
+it enters tapped.|Ela entra no campo de batalha virada.
+that player draws a card.|Aquele jogador compra um card.
+that player discards a card.|Aquele jogador descarta um card.
+that player discards a card, then draws a card.|Aquele jogador descarta um card e depois compra um card.
+prevent all combat damage that would be dealt to and dealt by ~.|Previna todo o dano de combate que seria causado a ~ e por ~.
+exile all planeswalkers.|Exile todos os planeswalkers.
+return target card from a graveyard to its owner's hand.|Devolva o card alvo de um cemitério para a mão de seu dono.
+exile the top x cards of your library, where x is the number of creatures you control with power 4 or greater.|Exile os X cards do topo de seu grimório, sendo X o número de criaturas com poder igual ou superior a 4 que você controla.
+exile the top three cards of your library.|Exile os três cards do topo de seu grimório.
+exile the top four cards of your library.|Exile os quatro cards do topo de seu grimório.
+exile the top five cards of your library.|Exile os cinco cards do topo de seu grimório.
+exile the top x cards of your library.|Exile os X cards do topo de seu grimório.
+exile the top three cards instead.|Em vez disso, exile os três cards do topo.
+choose target opponent.|Escolha o oponente alvo.
+you may reveal an artifact card from among them and put it into your hand.|Você pode revelar um card de artefato dentre eles e colocá-lo em sua mão.
+you may reveal an instant or sorcery card from among them and put it into your hand.|Você pode revelar um card de mágica instantânea ou feitiço dentre eles e colocá-lo em sua mão.
+you may reveal an elemental, island, or mountain card from among them and put it into your hand.|Você pode revelar um card de Elemental, Ilha ou Montanha dentre eles e colocá-lo em sua mão.
+you may put a land card from among them into your hand.|Você pode colocar em sua mão um card de terreno dentre eles.
+you may put up to two artifact cards from among them into your hand.|Você pode colocar em sua mão até dois cards de artefato dentre eles.
+you may put a permanent card from among them onto the battlefield.|Você pode colocar no campo de batalha um card de permanente dentre eles.
+you may put a creature card from among them onto the battlefield.|Você pode colocar no campo de batalha um card de criatura dentre eles.
+return that card to the battlefield instead.|Em vez disso, devolva aquele card ao campo de batalha.
+search your library for any number of colorless nonland cards, exile them, then shuffle.|Procure em seu grimório qualquer número de cards incolores que não sejam de terreno, exile-os e depois embaralhe.
+search your library for a basic land card, put that card onto the battlefield, then shuffle.|Procure em seu grimório um card de terreno básico, coloque aquele card no campo de batalha e depois embaralhe.
+search your library for a plains card and reveal it.|Procure em seu grimório um card de Planície e revele-o.
+search your library for up to x basic land cards, where x is the number of players who control at least two more lands than you.|Procure em seu grimório até X cards de terreno básico, sendo X o número de jogadores que controlam pelo menos dois terrenos a mais do que você.
+put those cards onto the battlefield, then shuffle.|Coloque aqueles cards no campo de batalha e depois embaralhe.
+each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest.|Cada jogador escolhe uma quantidade de terrenos que controla igual ao número de terrenos controlados pelo jogador que controla menos terrenos e depois sacrifica os demais.
+you may mill that many cards.|Você pode triturar aquela quantidade de cards.
+mill five cards.|Triture cinco cards.
+you draw a card for each land card put into a graveyard this way.|Você compra um card para cada card de terreno colocado em um cemitério desta maneira.
+you draw a card for each card drawn this way.|Você compra um card para cada card comprado desta maneira.
+there is an additional combat phase after this phase.|Há uma fase de combate adicional após esta fase.
+return that card to the battlefield under its owner's control with three +1/+1 counters on it and you become the monarch.|Devolva aquele card ao campo de batalha sob o controle de seu dono com três marcadores +1/+1 e você se torna o monarca.
+double the number of +1/+1 counters on any number of other target creatures.|Dobre o número de marcadores +1/+1 em qualquer número de outras criaturas alvo.
+then that player puts the rest on the bottom of their library in a random order.|Depois, aquele jogador coloca o restante no fundo do próprio grimório em ordem aleatória.
+the next spell you cast this turn costs {1} less to cast for each counter removed this way.|A próxima mágica que você conjurar neste turno custa {1} a menos para ser conjurada para cada marcador removido desta maneira.
+choose left or right.|Escolha esquerda ou direita.
+then draw a card for each tapped creature its controller controls.|Depois, compre um card para cada criatura virada que o controlador dela controla.
+you may return a nonland permanent you own to your hand.|Você pode devolver para sua mão uma permanente não de terreno que você possui.
+you add {r}.|Você adiciona {R}.
+add an amount of mana of that color equal to the number of opponents you attacked this turn.|Adicione uma quantidade de mana daquela cor igual ao número de oponentes que você atacou neste turno.
+you may exile it face down.|Você pode exilá-lo com a face voltada para baixo.
+that creature enters with two additional +1/+1 counters on it.|Aquela criatura entra no campo de batalha com dois marcadores +1/+1 adicionais.
+that creature enters with an additional +1/+1 counter on it.|Aquela criatura entra no campo de batalha com um marcador +1/+1 adicional.
+return a creature card exiled with ~ to the battlefield under your control.|Devolva um card de criatura exilado com ~ ao campo de batalha sob seu controle.
+return each other card exiled with ~ to its owner's hand.|Devolva cada outro card exilado com ~ para a mão de seu dono.
+you may pay {w}{b} and 2 life.|Você pode pagar {W}{B} e 2 pontos de vida.
+return all other creatures to their owners' hands.|Devolva todas as outras criaturas para as mãos de seus donos.
+return up to one other target nonland permanent to its owner's hand.|Devolva até uma outra permanente não de terreno alvo para a mão de seu dono.
+return ~ to its owner's hand.|Devolva ~ para a mão de seu dono.
+choose a creature card in your hand.|Escolha um card de criatura em sua mão.
+you may sacrifice one of them.|Você pode sacrificar uma delas.
+reveal cards from the top of your library until you reveal a creature card that shares a creature type with the sacrificed creature.|Revele cards do topo de seu grimório até revelar um card de criatura que compartilhe um tipo de criatura com a criatura sacrificada.
+reveal cards from the top of your library until you reveal a land card.|Revele cards do topo de seu grimório até revelar um card de terreno.
+exchange control of two target nonlegendary creatures.|Troque o controle de duas criaturas não lendárias alvo.
+you can't activate this ability during combat.|Você não pode ativar esta habilidade durante o combate.
+choose target artifact a player controls and target artifact card in that player's graveyard.|Escolha o artefato alvo que um jogador controla e o card de artefato alvo no cemitério daquele jogador.
+that player simultaneously sacrifices the artifact and returns the artifact card to the battlefield.|Aquele jogador simultaneamente sacrifica o artefato e devolve o card de artefato ao campo de batalha.
+exile target creature card with mana value x from your graveyard.|Exile o card de criatura alvo com valor de mana X de seu cemitério.
+untap all creatures you control, and after this phase, there is an additional combat phase.|Desvire todas as criaturas que você controla e, depois desta fase, há uma fase de combate adicional.
+then if you control eight or more artifacts with the same name as one another, you win the game.|Depois, se você controlar oito ou mais artefatos com o mesmo nome entre si, você vence o jogo.
+you may end the combat phase.|Você pode encerrar a fase de combate.
+each player mills x cards, where x is the total amount of mana paid this way.|Cada jogador tritura X cards, sendo X a quantidade total de mana paga desta maneira.
+you may pay 4 life rather than pay ~'s mana cost.|Você pode pagar 4 pontos de vida em vez de pagar o custo de mana de ~.
+choose a creature card at random from target opponent's graveyard.|Escolha aleatoriamente um card de criatura do cemitério do oponente alvo.
+each opponent may put a +1/+1 counter on each creature they control.|Cada oponente pode colocar um marcador +1/+1 em cada criatura que controla.
+for each opponent who does, put a +1/+1 counter on each creature you control.|Para cada oponente que fizer isso, coloque um marcador +1/+1 em cada criatura que você controla.
+you may exile two creature cards from graveyards.|Você pode exilar dois cards de criatura de cemitérios.
+it enters as a copy of one of those cards with a number of additional +1/+1 counters on it equal to the power of the other card.|Ela entra no campo de batalha como uma cópia de um daqueles cards com uma quantidade de marcadores +1/+1 adicionais igual ao poder do outro card.
+you may draw a card for each other creature you control that shares a creature type with it.|Você pode comprar um card para cada outra criatura que você controla que compartilhe um tipo de criatura com ela.
+shuffle your graveyard and hand into your library, then draw seven cards.|Embaralhe seu cemitério e sua mão em seu grimório e depois compre sete cards.
+then you may pay 2 life.|Depois, você pode pagar 2 pontos de vida.
+exile up to one other target creature you control.|Exile até uma outra criatura alvo que você controla.
+that attacking player may tap or untap target permanent of their choice.|Aquele jogador atacante pode virar ou desvirar a permanente alvo a escolha dele.
+its controller gains 1 life.|O controlador dela ganha 1 ponto de vida.
+its controller creates a treasure token.|O controlador dela cria uma ficha de Tesouro.
+then each player who searched their library this way shuffles.|Depois, cada jogador que procurou no próprio grimório desta maneira o embaralha.
+target player loses x life.|O jogador alvo perde X pontos de vida.
+put target land card from a graveyard onto the battlefield under your control.|Coloque o card de terreno alvo de um cemitério no campo de batalha sob seu controle.
+put it on the bottom of its owner's library instead of into that player's graveyard.|Coloque-a no fundo do grimório de seu dono em vez de no cemitério daquele jogador.
+~ assigns no combat damage this turn.|~ não distribui dano de combate neste turno.
+attach it to target creature.|Anexe-a à criatura alvo.
+then investigate.|Depois, investigue.
+return target creature card with mana value less than or equal to ~'s power from your graveyard to the battlefield.|Devolva o card de criatura alvo com valor de mana menor ou igual ao poder de ~ de seu cemitério ao campo de batalha.
+create a treasure token if an opponent controls more lands than you.|Crie uma ficha de Tesouro se um oponente controlar mais terrenos do que você.
+you gain 4 life if an opponent has more life than you.|Você ganha 4 pontos de vida se um oponente tiver mais pontos de vida do que você.
+draw a card if an opponent has more cards in hand than you.|Compre um card se um oponente tiver mais cards na mão do que você.
+~ gets +1/+1 until end of turn.|~ recebe +1/+1 até o final do turno.
+~ gets +1/+0 until end of turn.|~ recebe +1/+0 até o final do turno.
+exile that token at the beginning of the next end step.|Exile aquela ficha no início da próxima etapa final.
+sacrifice that token at the beginning of the next end step.|Sacrifique aquela ficha no início da próxima etapa final.
+exile it at the beginning of the next end step.|Exile-a no início da próxima etapa final.
+sacrifice it at the beginning of the next end step.|Sacrifique-a no início da próxima etapa final.
+you may cast spells as though they had flash.|Você pode conjurar mágicas como se elas tivessem lampejo.
+open an attraction.|Abra uma Atração.
+repeat this process.|Repita este processo.
+copy it, except the copy isn't legendary.|Copie-a, exceto que a cópia não é lendária.
+~ becomes a dragon in addition to its other types and gains flying.|~ torna-se um Dragão além de seus outros tipos e ganha voar.
+spend this mana only to cast an ally spell or activate an ability of an ally source.|Gaste este mana somente para conjurar uma mágica de Aliado ou ativar uma habilidade de uma fonte Aliado.
+you get {e}, then you may pay one or more {e}.|Você recebe {E} e depois pode pagar um ou mais {E}.
+the creature that attacked gains double strike until end of turn.|A criatura que atacou ganha golpe duplo até o final do turno.
+roll a four-sided die.|Role um dado de quatro faces.
+choose both instead.|Em vez disso, escolha ambos.
+exile target creature defending player controls with power less than ~'s power until ~ leaves the battlefield.|Exile a criatura alvo que o jogador defensor controla com poder menor do que o poder de ~ até que ~ deixe o campo de batalha.
+then that land deals 1 damage to that player.|Depois, aquele terreno causa 1 ponto de dano àquele jogador.
+tap all nonblue creatures.|Vire todas as criaturas que não sejam azuis.
+those creatures don't untap during their controllers' next untap steps.|Aquelas criaturas não desviram durante as próximas etapas de desvirar de seus controladores.
+it's still an enchantment.|Ela ainda é um encantamento.
+scry 1, then exile the top card of your library.|Use vidência 1 e depois exile o card do topo de seu grimório.
+target creature you control gets +x/+0 until end of turn, where x is that card's mana value.|A criatura alvo que você controla recebe +X/+0 até o final do turno, sendo X o valor de mana daquele card.
+destroy up to one target legendary permanent.|Destrua até uma permanente lendária alvo.
+instead you may put a creature or land card from your hand onto the battlefield tapped.|Em vez disso, você pode colocar virado no campo de batalha um card de criatura ou terreno de sua mão.
+choose one at random —|Escolha um aleatoriamente —
+return a permanent card with an odd mana value from your graveyard to the battlefield.|Devolva um card de permanente com valor de mana ímpar de seu cemitério ao campo de batalha.
+each of your opponents discards a card. ~ deals 3 damage to any target.|Cada um de seus oponentes descarta um card. ~ causa 3 pontos de dano a qualquer alvo.
+choose one of those permanents.|Escolha uma daquelas permanentes.
+the copy targets the chosen permanent.|A cópia tem a permanente escolhida como alvo.
+~ costs {1} less to cast for each opponent you attacked this turn.|~ custa {1} a menos para ser conjurada para cada oponente que você atacou neste turno.
+goad up to x target creatures, where x is the number of opponents you attacked this turn.|Atice até X criaturas alvo, sendo X o número de oponentes que você atacou neste turno.
+prevent that damage and put that many +1/+1 counters on it.|Previna aquele dano e coloque nela aquela quantidade de marcadores +1/+1.
+you may pay x life, where x is that spell's mana value.|Você pode pagar X pontos de vida, sendo X o valor de mana daquela mágica.
+you get two rad counters.|Você recebe dois marcadores de radiação.
+each player gets four rad counters.|Cada jogador recebe quatro marcadores de radiação.
+put target creature card from your graveyard on top of your library.|Coloque o card de criatura alvo de seu cemitério no topo de seu grimório.
+gain control of all goaded and/or suspected creatures until end of turn.|Ganhe o controle de todas as criaturas atiçadas e/ou suspeitas até o final do turno.
+for each nonland card revealed this way, you investigate.|Para cada card que não seja de terreno revelado desta maneira, você investiga.
+you may return it to the battlefield tapped and attacking.|Você pode devolvê-lo ao campo de batalha virado e atacante.
+put a +1/+1 counter on ~ and tap target creature an opponent controls.|Coloque um marcador +1/+1 em ~ e vire a criatura alvo que um oponente controla.
+then you may have ~ become a copy of that creature, except its name is ~ and it has vigilance and this ability.|Depois, você pode fazer com que ~ se torne uma cópia daquela criatura, exceto que o nome dela é ~ e ela tem vigilância e esta habilidade.
+exile ~, then return it to the battlefield under its owner's control.|Exile ~ e depois devolva-a ao campo de batalha sob o controle de seu dono.
+for each opponent, exile up to one target permanent that player controls with mana value 3 or greater.|Para cada oponente, exile até uma permanente alvo com valor de mana igual ou superior a 3 que aquele jogador controla.
+for each permanent exiled this way, its controller draws a card.|Para cada permanente exilada desta maneira, o controlador dela compra um card.
+you may return target creature card with mana value equal to that spell's mana value from your graveyard to your hand.|Você pode devolver o card de criatura alvo com valor de mana igual ao valor de mana daquela mágica de seu cemitério para sua mão.
+you gain twice x life.|Você ganha o dobro de X pontos de vida.
+~ and up to one other target creature you control can't be blocked this turn.|~ e até uma outra criatura alvo que você controla não podem ser bloqueadas neste turno.
+put x +1/+1 counters on target creature.|Coloque X marcadores +1/+1 na criatura alvo.
+tap it, and it's attacking that player.|Vire-a, e ela está atacando aquele jogador.
+each player who discarded a card this way draws a card.|Cada jogador que descartou um card desta maneira compra um card.
+sacrifice any number of artifacts.|Sacrifique qualquer número de artefatos.
+tap up to that many target creatures and draw that many cards.|Vire até aquela quantidade de criaturas alvo e compre aquela quantidade de cards.
+return it to the battlefield under its owner's control with four charge counters on it.|Devolva-o ao campo de batalha sob o controle de seu dono com quatro marcadores de carga.
+enchanted creature gets +1/+0 and has lifelink and ward {2}.|A criatura encantada recebe +1/+0 e tem vínculo com a vida e salvaguarda {2}.
+{1}, {t}: copy target activated or triggered ability you control from a colorless source. you may choose new targets for the copy.|{1}, {T}: Copie a habilidade ativada ou desencadeada alvo de uma fonte incolor que você controla. Você pode escolher novos alvos para a cópia.
+{2}, {t}: regenerate target shade, skeleton, specter, spirit, vampire, wraith, or zombie.|{2}, {T}: Regenere a criatura alvo que seja Sombra, Esqueleto, Espectro, Espírito, Vampiro, Aparição ou Zumbi.
+each enchantment card in your hand has miracle. its miracle cost is equal to its mana cost reduced by {4}.|Cada card de encantamento em sua mão tem milagre. O custo de milagre dele é igual a seu custo de mana reduzido em {4}.
+each spell you cast that's a demon, horror, or nightmare costs {1} less to cast.|Cada mágica que você conjura que seja Demônio, Horror ou Pesadelo custa {1} a menos para ser conjurada.
+whenever you cast a spell, if the amount of mana spent to cast it was less than its mana value, target opponent loses life equal to the difference.|Toda vez que você conjurar uma mágica, se a quantidade de mana gasta para conjurá-la foi menor do que seu valor de mana, o oponente alvo perde uma quantidade de pontos de vida igual à diferença.
+when ~ enters, sacrifice any number of creatures each with base power or toughness 1 or less. create that many 4/4 colorless eldrazi angel creature tokens with flying and vigilance.|Quando ~ entrar no campo de batalha, sacrifique qualquer número de criaturas, cada uma com poder ou resistência básicos iguais ou inferiores a 1. Crie aquela quantidade de fichas de criatura Eldrazi Anjo incolores 4/4 com voar e vigilância.
+enchant creature card in a graveyard|Encantar card de criatura em um cemitério
+when ~ enters, if it's on the battlefield, it loses "enchant creature card in a graveyard" and gains "enchant creature put onto the battlefield with ~." return enchanted creature card to the battlefield under your control and attach ~ to it. when ~ leaves the battlefield, that creature's controller sacrifices it.|Quando ~ entrar no campo de batalha, se estiver no campo de batalha, perde "encantar card de criatura em um cemitério" e ganha "encantar criatura colocada no campo de batalha com ~". Devolva o card de criatura encantado ao campo de batalha sob seu controle e anexe ~ a ela. Quando ~ deixar o campo de batalha, o controlador daquela criatura a sacrifica.
+whenever ~ or another colorless creature you control dies, you get an experience counter.|Toda vez que ~ ou outra criatura incolor que você controla morrer, você recebe um marcador de experiência.
+{w}{u}{b}{r}{g}: creatures you control get +x/+x until end of turn, where x is the number of experience counters you have. scions and spawns you control gain indestructible and annihilator 1 until end of turn.|{W}{U}{B}{R}{G}: As criaturas que você controla recebem +X/+X até o final do turno, sendo X o número de marcadores de experiência que você tem. Os Descendentes e as Crias que você controla ganham indestrutível e aniquilador 1 até o final do turno.
+when you cast this spell, for each opponent, choose a creature that player controls. create a token that's a copy of one of those creatures, except its power is equal to the total power of those creatures, its toughness is equal to the total toughness of those creatures, and it's a colorless eldrazi creature.|Quando você conjurar esta mágica, para cada oponente, escolha uma criatura que aquele jogador controla. Crie uma ficha que seja uma cópia de uma daquelas criaturas, exceto que o poder dela é igual ao poder total daquelas criaturas, a resistência dela é igual à resistência total daquelas criaturas e ela é uma criatura Eldrazi incolor.
+whenever ~ deals combat damage to a player, that player exiles cards from the top of their library until they exile a nonland card. you may cast that card by paying life equal to that spell's mana value rather than paying its mana cost.|Toda vez que ~ causar dano de combate a um jogador, aquele jogador exila cards do topo do próprio grimório até exilar um card que não seja de terreno. Você pode conjurar aquele card pagando uma quantidade de pontos de vida igual ao valor de mana daquela mágica em vez de pagar seu custo de mana.
+creatures attacking your opponents have double strike.|As criaturas que estão atacando seus oponentes têm golpe duplo.
+you may play lands and cast spells from the top of your library. if you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.|Você pode jogar terrenos e conjurar mágicas do topo de seu grimório. Se conjurar uma mágica desta maneira, pague uma quantidade de pontos de vida igual ao valor de mana dela em vez de pagar seu custo de mana.
+as an additional cost to cast this spell, reveal a colorless creature card from your hand.|Como custo adicional para conjurar esta mágica, revele um card de criatura incolor de sua mão.
+exile each creature and planeswalker with mana value less than the revealed card's mana value.|Exile cada criatura e planeswalker com valor de mana menor do que o valor de mana do card revelado.
+imprint — when ~ enters, you may exile a nonartifact, nonland card from your hand.|Estampar — Quando ~ entrar no campo de batalha, você pode exilar de sua mão um card que não seja de artefato nem de terreno.
+destroy up to one target artifact, up to one target creature, and up to one target enchantment.|Destrua até um artefato alvo, até uma criatura alvo e até um encantamento alvo.
+delirium — then if there are four or more card types among cards in your graveyard, create an x/x green ooze token, where x is the total mana value of permanents destroyed this way.|Delírio — Depois, se houver quatro ou mais tipos de card entre os cards de seu cemitério, crie uma ficha de Lodo verde X/X, sendo X o valor de mana total das permanentes destruídas desta maneira.
+once each turn, you may pay {0} rather than pay the mana cost for a colorless spell that you cast from your hand.|Uma vez a cada turno, você pode pagar {0} em vez de pagar o custo de mana de uma mágica incolor que você conjurar de sua mão.
+all creatures get -x/-x until end of turn, where x is the number of card types among cards in your graveyard.|Todas as criaturas recebem -X/-X até o final do turno, sendo X o número de tipos de card entre os cards de seu cemitério.
+once during each of your turns, you may cast an enchantment spell by paying life equal to its mana value rather than paying its mana cost.|Uma vez durante cada um de seus turnos, você pode conjurar uma mágica de encantamento pagando uma quantidade de pontos de vida igual ao valor de mana dela em vez de pagar seu custo de mana.
+{2}{b}, sacrifice another enchantment: ~ gets +x/+0 until end of turn, where x is the sacrificed enchantment's mana value.|{2}{B}, sacrifique outro encantamento: ~ recebe +X/+0 até o final do turno, sendo X o valor de mana do encantamento sacrificado.
+whenever one or more demons you control attack a player, you draw a card and lose 1 life.|Toda vez que um ou mais Demônios que você controla atacarem um jogador, você compra um card e perde 1 ponto de vida.
+at the beginning of your end step, create a 5/5 black demon creature token with flying, then mill two cards. if two cards that share all their card types were milled this way, sacrifice ~.|No início de sua etapa final, crie uma ficha de criatura Demônio preta 5/5 com voar e depois triture dois cards. Se dois cards que compartilham todos os seus tipos de card foram triturados desta maneira, sacrifique ~.
+for each opponent, exile up to one target permanent that player controls with an even mana value.|Para cada oponente, exile até uma permanente alvo com valor de mana par que aquele jogador controla.
+adamant — if at least three colorless mana was spent to cast this spell, return a permanent card with an odd mana value from your graveyard to the battlefield.|Obstinação — Se pelo menos três manas incolores foram gastos para conjurar esta mágica, devolva um card de permanente com valor de mana ímpar de seu cemitério ao campo de batalha.
+look at the top five cards of your library. put one of them into your hand and the rest on top of your library in any order.|Olhe os cinco cards do topo de seu grimório. Coloque um deles em sua mão e o restante no topo de seu grimório em qualquer ordem.
+sacrifice an eldrazi scion: tap target creature.|Sacrifique um Descendente Eldrazi: Vire a criatura alvo.
+exile target nonland permanent, then return it to the battlefield tapped under its owner's control.|Exile a permanente não de terreno alvo e depois devolva-a virada ao campo de batalha sob o controle de seu dono.
+target creature you control gains protection from each color until end of turn.|A criatura alvo que você controla ganha proteção contra cada cor até o final do turno.
+whenever a nontoken artifact you control is put into a graveyard from the battlefield, create a colorless artifact token named scrap.|Toda vez que um artefato não ficha que você controla for colocado em um cemitério vindo do campo de batalha, crie uma ficha de artefato incolor chamada Scrap.
+delirium — whenever a source you control deals noncombat damage to an opponent, if there are four or more card types among cards in your graveyard, ~ deals that amount of damage to target creature that player controls.|Delírio — Toda vez que uma fonte que você controla causar a um oponente dano que não seja de combate, se houver quatro ou mais tipos de card entre os cards de seu cemitério, ~ causa aquela quantidade de dano à criatura alvo que aquele jogador controla.
+eerie — whenever ~ or another enchantment you control enters and whenever you fully unlock a room, tap up to one target creature and put a stun counter on it.|Eerie — Toda vez que ~ ou outro encantamento que você controla entrar no campo de batalha e toda vez que você destrancar totalmente uma Sala, vire até uma criatura alvo e coloque nela um marcador de atordoamento.
+stun counters can't be removed from permanents your opponents control.|Marcadores de atordoamento não podem ser removidos de permanentes que seus oponentes controlam.
+when you cast this spell, gain control of target creature until end of turn. untap that creature. until end of turn, it has base power and toughness 10/10, and gains trample, annihilator 2, and haste.|Quando você conjurar esta mágica, ganhe o controle da criatura alvo até o final do turno. Desvire aquela criatura. Até o final do turno, ela tem poder e resistência básicos 10/10 e ganha atropelar, aniquilador 2 e ímpeto.
+at the beginning of each of your postcombat main phases, look at the top x cards of your library, where x is the total amount of life your opponents lost this turn. exile one of those cards and put the rest on the bottom of your library in a random order. you may play the exiled card this turn.|No início de cada uma das suas fases principais pós-combate, olhe os X cards do topo de seu grimório, sendo X a quantidade total de pontos de vida que seus oponentes perderam neste turno. Exile um daqueles cards e coloque o restante no fundo de seu grimório em ordem aleatória. Você pode jogar o card exilado neste turno.
+create an x/x colorless shapeshifter creature token with changeling and deathtouch, where x is the number of land cards in your graveyard.|Crie uma ficha de criatura Metamorfo incolor X/X com morfolóide e toque mortífero, sendo X o número de cards de terreno em seu cemitério.
+when you cycle ~, you may have target player lose life equal to the number of zombies on the battlefield.|Quando você reciclar ~, você pode fazer com que o jogador alvo perca uma quantidade de pontos de vida igual ao número de Zumbis no campo de batalha.
+whenever an opponent casts a noncreature spell, ~ deals damage equal to its power to that player.|Toda vez que um oponente conjurar uma mágica que não seja de criatura, ~ causa àquele jogador uma quantidade de dano igual ao próprio poder.
+~ gets +x/+0, where x is the highest mana value among artifacts you control.|~ recebe +X/+0, sendo X o maior valor de mana entre os artefatos que você controla.
+whenever ~ deals combat damage to a player, you may reveal that many cards from the top of your library. put an artifact card revealed this way into your hand and the rest into your graveyard.|Toda vez que ~ causar dano de combate a um jogador, você pode revelar aquela quantidade de cards do topo de seu grimório. Coloque um card de artefato revelado desta maneira em sua mão e o restante em seu cemitério.
+draw two cards. if the discarded card wasn't a land card, ~ deals 2 damage to each opponent.|Compre dois cards. Se o card descartado não era um card de terreno, ~ causa 2 pontos de dano a cada oponente.
+whenever you discard a creature card, you may pay {2}{u}. if you do, create a tapped token that's a copy of that card, except it's a 4/4 black zombie.|Toda vez que você descartar um card de criatura, você pode pagar {2}{U}. Se fizer isso, crie uma ficha virada que seja uma cópia daquele card, exceto que é um Zumbi preto 4/4.
+when you cast this spell, for each opponent, gain control of up to one target creature that player controls until end of turn. untap those creatures. they gain trample, haste, and annihilator 1 until end of turn.|Quando você conjurar esta mágica, para cada oponente, ganhe o controle de até uma criatura alvo que aquele jogador controla até o final do turno. Desvire aquelas criaturas. Elas ganham atropelar, ímpeto e aniquilador 1 até o final do turno.
+you may cast spells from the top of your library by sacrificing a nonland permanent in addition to paying their other costs.|Você pode conjurar mágicas do topo de seu grimório sacrificando uma permanente não de terreno além de pagar os outros custos delas.
+at the beginning of combat on your turn, switch the power and toughness of each of any number of target creatures until end of turn.|No início do combate no seu turno, permute o poder e a resistência de cada uma de qualquer número de criaturas alvo até o final do turno.
+other zombies you control have afflict 3.|Os outros Zumbis que você controla têm afligir 3.
+at the beginning of your second main phase, if a player was dealt combat damage by a zombie this turn, mill three cards, then you may return a creature card from your graveyard to your hand.|No início da sua segunda fase principal, se um jogador tiver sofrido dano de combate de um Zumbi neste turno, triture três cards e depois você pode devolver um card de criatura de seu cemitério para sua mão.
+you may have ~ enter as a copy of any creature on the battlefield, except it's an artifact and it has "{t}: add {u}."|Você pode fazer com que ~ entre no campo de batalha como uma cópia de qualquer criatura no campo de batalha, exceto que é um artefato e tem "{T}: Adicione {U}."
+{t}, remove any number of storage counters from ~: add {c} for each storage counter removed this way.|{T}, remova qualquer número de marcadores de estocagem de ~: Adicione {C} para cada marcador de estocagem removido desta maneira.
+at the beginning of your draw step, if ~ is tapped, it deals 1 damage to you.|No início de sua etapa de compra, se ~ estiver virado, ele causa 1 ponto de dano a você.
+when ~ enters, return up to one target creature card from your graveyard to the battlefield with a lifelink counter on it.|Quando ~ entrar no campo de batalha, devolva até um card de criatura alvo de seu cemitério ao campo de batalha com um marcador de vínculo com a vida.
+affinity for spirits|Afinidade por Espíritos
+if ~ would enter, you may discard a land card instead. if you do, put ~ onto the battlefield. if you don't, put it into its owner's graveyard.|Se ~ fosse entrar no campo de batalha, em vez disso, você pode descartar um card de terreno. Se fizer isso, coloque ~ no campo de batalha. Se não fizer, coloque-o no cemitério de seu dono.
+{3}{u}, {t}: look at the top x cards of your library, where x is the highest mana value among artifacts you control. you may put an artifact card from among them onto the battlefield. put the rest on the bottom of your library in any order.|{3}{U}, {T}: Olhe os X cards do topo de seu grimório, sendo X o maior valor de mana entre os artefatos que você controla. Você pode colocar no campo de batalha um card de artefato dentre eles. Coloque o restante no fundo de seu grimório em qualquer ordem.
+you may cast ~ as though it had flash. if you cast it any time a sorcery couldn't have been cast, the controller of the permanent it becomes sacrifices it at the beginning of the next cleanup step.|Você pode conjurar ~ como se ela tivesse lampejo. Se conjurá-la em um momento em que um feitiço não poderia ter sido conjurado, o controlador da permanente que ela se torna a sacrifica no início da próxima etapa de limpeza.
+when ~ enters, if it's on the battlefield, it becomes an aura with "enchant creature put onto the battlefield with ~." put target creature card from a graveyard onto the battlefield under your control and attach ~ to it. when ~ leaves the battlefield, that creature's controller sacrifices it.|Quando ~ entrar no campo de batalha, se estiver no campo de batalha, torna-se uma Aura com "encantar criatura colocada no campo de batalha com ~". Coloque o card de criatura alvo de um cemitério no campo de batalha sob seu controle e anexe ~ a ela. Quando ~ deixar o campo de batalha, o controlador daquela criatura a sacrifica.
+whenever you put one or more +1/+1 counters on another colorless creature, you may put a +1/+1 counter on ~.|Toda vez que você colocar um ou mais marcadores +1/+1 em outra criatura incolor, você pode colocar um marcador +1/+1 em ~.
+when ~ dies, manifest a number of cards from the top of your library equal to the number of counters on it.|Quando ~ morrer, manifeste uma quantidade de cards do topo de seu grimório igual ao número de marcadores que tinha.
+creatures you control that are zombies and/or tokens get +1/+1 and have flying.|As criaturas que você controla que sejam Zumbis e/ou fichas recebem +1/+1 e têm voar.
+at the beginning of each opponent's upkeep, they lose 1 life and you put a -1/-1 counter on up to one target creature they control.|No início da manutenção de cada oponente, ele perde 1 ponto de vida e você coloca um marcador -1/-1 em até uma criatura alvo que ele controla.
+as ~ enters, choose believe or doubt.|Conforme ~ entra no campo de batalha, escolha Believe ou Doubt.
+believe — whenever a nontoken creature you control dies, create a 2/2 black horror enchantment creature token.|Believe — Toda vez que uma criatura não ficha que você controla morrer, crie uma ficha de criatura encantamento Horror preta 2/2.
+doubt — at the beginning of your end step, you may return a nonland permanent you own to your hand. if you do, draw a card.|Doubt — No início de sua etapa final, você pode devolver para sua mão uma permanente não de terreno que você possui. Se fizer isso, compre um card.
+at the beginning of each end step, put x +1/+1 counters on each creature you control, where x is the number of creatures that died under your control this turn.|No início de cada etapa final, coloque X marcadores +1/+1 em cada criatura que você controla, sendo X o número de criaturas que morreram sob seu controle neste turno.
+when ~ enters, draw cards equal to the number of zombies you control or the number of zombie cards in your graveyard, whichever is greater.|Quando ~ entrar no campo de batalha, compre uma quantidade de cards igual ao número de Zumbis que você controla ou ao número de cards de Zumbi em seu cemitério, o que for maior.
+creature spells you cast cost {1} less to cast for each 1 life your opponents have lost this turn.|As mágicas de criatura que você conjura custam {1} a menos para ser conjuradas para cada 1 ponto de vida que seus oponentes tiverem perdido neste turno.
+when ~ enters and whenever you play a card with two or more card types, each player creates a tapped 2/2 black bird creature token with flying. the tokens are goaded for the rest of the game.|Quando ~ entrar no campo de batalha e toda vez que você jogar um card com dois ou mais tipos de card, cada jogador cria uma ficha virada de criatura Ave preta 2/2 com voar. As fichas ficam atiçadas pelo resto do jogo.
+at the beginning of your end step, for each token you control of the chosen type that entered this turn, create a token that's a copy of it.|No início de sua etapa final, para cada ficha do tipo escolhido que você controla que entrou no campo de batalha neste turno, crie uma ficha que seja uma cópia dela.
+each creature card in your hand has cycling {1}{u}.|Cada card de criatura em sua mão tem reciclar {1}{U}.
+when ~ enters, return up to x target zombie cards from your graveyard to the battlefield, where x is the number of opponents you have.|Quando ~ entrar no campo de batalha, devolva até X cards de Zumbi alvo de seu cemitério ao campo de batalha, sendo X o número de oponentes que você tem.
+starting with the next opponent in turn order, each player chooses a creature you don't control. destroy the chosen creatures.|Começando pelo próximo oponente na ordem dos turnos, cada jogador escolhe uma criatura que você não controla. Destrua as criaturas escolhidas.
+{5}, exile ~ from your graveyard: choose target creature. put four +1/+1 counters, a flying counter, a vigilance counter, a trample counter, and a lifelink counter on that creature. activate only as a sorcery.|{5}, exile ~ de seu cemitério: Escolha a criatura alvo. Coloque quatro marcadores +1/+1, um marcador de voar, um marcador de vigilância, um marcador de atropelar e um marcador de vínculo com a vida naquela criatura. Ative somente como um feitiço.
+you may cast ~ from your graveyard by paying {b}{b} and sacrificing two creatures rather than paying its mana cost.|Você pode conjurar ~ de seu cemitério pagando {B}{B} e sacrificando duas criaturas em vez de pagar seu custo de mana.
+each player chooses a color. then exile each permanent unless it's colorless or it's only the color its controller chose.|Cada jogador escolhe uma cor. Depois, exile cada permanente, a menos que ela seja incolor ou seja somente da cor que o controlador dela escolheu.
+you may cast colorless spells as though they had flash.|Você pode conjurar mágicas incolores como se elas tivessem lampejo.
+whenever you cast a colorless spell, until end of turn, ~ gains trample and gets +x/+x, where x is that spell's mana value.|Toda vez que você conjurar uma mágica incolor, até o final do turno, ~ ganha atropelar e recebe +X/+X, sendo X o valor de mana daquela mágica.
+{1}, {t}, sacrifice another artifact: reveal the top eight cards of your library. put up to two noncreature artifact cards with total mana value less than or equal to the sacrificed artifact's mana value from among them onto the battlefield, and the rest on the bottom of your library in a random order.|{1}, {T}, sacrifique outro artefato: Revele os oito cards do topo de seu grimório. Coloque no campo de batalha, dentre eles, até dois cards de artefato que não sejam de criatura com valor de mana total menor ou igual ao valor de mana do artefato sacrificado, e o restante no fundo de seu grimório em ordem aleatória.
+other enchantment creatures you control have flying.|As outras criaturas encantamento que você controla têm voar.
+whenever you attack a player, create a 1/1 white glimmer enchantment creature token that's tapped and attacking that player.|Toda vez que você atacar um jogador, crie uma ficha de criatura encantamento Glimmer branca 1/1 virada e atacando aquele jogador.
+at the beginning of your end step, return up to one target eldrazi creature card from your graveyard to your hand. create two 1/1 colorless eldrazi scion creature tokens with "sacrifice this creature: add {c}."|No início de sua etapa final, devolva até um card de criatura Eldrazi alvo de seu cemitério para sua mão. Crie duas fichas de criatura Eldrazi Descendente incolores 1/1 com "Sacrifique esta criatura: Adicione {C}."
+{6}, {t}, sacrifice ~: create three 1/1 colorless eldrazi scion creature tokens. they have "sacrifice this creature: add {c}."|{6}, {T}, sacrifique ~: Crie três fichas de criatura Eldrazi Descendente incolores 1/1. Elas têm "Sacrifique esta criatura: Adicione {C}."
+whenever ~ attacks, choose up to one target nonland permanent. its controller may sacrifice it. if they don't, ~ deals 5 damage to that player.|Toda vez que ~ atacar, escolha até uma permanente não de terreno alvo. O controlador dela pode sacrificá-la. Se ele não fizer isso, ~ causa 5 pontos de dano àquele jogador.
+destroy target creature an opponent controls. that player loses 3 life. exile ~ with three time counters on it.|Destrua a criatura alvo que um oponente controla. Aquele jogador perde 3 pontos de vida. Exile ~ com três marcadores de tempo.
+{t}: add x mana of any one color, where x is the number of soul counters on ~. spend this mana only to cast instant, sorcery, demon, and spirit spells.|{T}: Adicione X manas de uma cor qualquer, sendo X o número de marcadores de alma em ~. Gaste este mana somente para conjurar mágicas instantâneas, feitiços e mágicas de Demônio e de Espírito.
+whenever you draw a card, zombies you control get +1/+1 until end of turn.|Toda vez que você comprar um card, os Zumbis que você controla recebem +1/+1 até o final do turno.
+you lose x life and create x tapped powerstone tokens. then all creatures get -1/-1 until end of turn for each artifact you control.|Você perde X pontos de vida e cria X fichas de Pedra de Poder viradas. Depois, todas as criaturas recebem -1/-1 até o final do turno para cada artefato que você controla.
+whenever a player casts their first spell each turn, choose another target player. ~ deals damage equal to that spell's mana value to the chosen player.|Toda vez que um jogador conjurar a primeira mágica dele a cada turno, escolha outro jogador alvo. ~ causa ao jogador escolhido uma quantidade de dano igual ao valor de mana daquela mágica.
+when ~ enters, put x +1/+1 counters on it and mill twice x cards.|Quando ~ entrar no campo de batalha, coloque nela X marcadores +1/+1 e triture o dobro de X cards.
+each enchantment card in your graveyard has escape. the escape cost is equal to the card's mana cost plus exile three other cards from your graveyard.|Cada card de encantamento em seu cemitério tem escapatória. O custo de escapatória é igual ao custo de mana do card mais exilar três outros cards de seu cemitério.
+whenever you attack, choose odd or even. creatures with mana value of that quality can't block this turn.|Toda vez que você atacar, escolha ímpar ou par. As criaturas com valor de mana daquela qualidade não podem bloquear neste turno.
+each other colorless creature you control has bloodthirst 2.|Cada outra criatura incolor que você controla tem sede de sangue 2.
+whenever you cast a colorless creature spell, manifest the top card of your library.|Toda vez que você conjurar uma mágica de criatura incolor, manifeste o card do topo de seu grimório.
+whenever you attack with creatures with total power 6 or greater, you may turn a face-down creature you control face up.|Toda vez que você atacar com criaturas com poder total igual ou superior a 6, você pode virar com a face para cima uma criatura com a face voltada para baixo que você controla.
+whenever you cast an eldrazi spell, you may pay {c}{c}. if you do, copy all spells you control, then copy all other activated and triggered abilities you control. you may choose new targets for the copies.|Toda vez que você conjurar uma mágica de Eldrazi, você pode pagar {C}{C}. Se fizer isso, copie todas as mágicas que você controla e depois copie todas as outras habilidades ativadas e desencadeadas que você controla. Você pode escolher novos alvos para as cópias.
+ward—sacrifice a permanent with mana value 1 or greater|Salvaguarda — Sacrifique uma permanente com valor de mana igual ou superior a 1
+when ~ enters, you may put two cards your opponents own from exile into their owners' graveyards. if you do, counter target spell.|Quando ~ entrar no campo de batalha, você pode colocar dois cards exilados que seus oponentes possuem nos cemitérios de seus donos. Se fizer isso, anule a mágica alvo.
+at the beginning of combat on your turn, mill a card and choose an opponent at random. ~ attacks that player this combat if able. until end of turn, ~ gains indestructible and gets +1/+1 for each card type among cards in your graveyard.|No início do combate no seu turno, triture um card e escolha um oponente aleatoriamente. ~ ataca aquele jogador neste combate, se estiver apta. Até o final do turno, ~ ganha indestrutível e recebe +1/+1 para cada tipo de card entre os cards de seu cemitério.
+ward — pay 2 life.|Salvaguarda — Pague 2 pontos de vida.
+whenever an opponent loses life for the first time during each of their turns, put a +1/+1 counter on ~ and draw a card.|Toda vez que um oponente perder pontos de vida pela primeira vez durante cada um dos próprios turnos, coloque um marcador +1/+1 em ~ e compre um card.
+whenever you cast your first spell each turn, choose an opponent at random. ~ deals damage equal to that spell's mana value to that player or a planeswalker that player controls.|Toda vez que você conjurar sua primeira mágica a cada turno, escolha um oponente aleatoriamente. ~ causa àquele jogador ou a um planeswalker que ele controla uma quantidade de dano igual ao valor de mana daquela mágica.
+when ~ enters, each opponent sacrifices a nontoken enchantment, then sacrifices a nontoken creature.|Quando ~ entrar no campo de batalha, cada oponente sacrifica um encantamento não ficha e depois sacrifica uma criatura não ficha.
+delirium — at the beginning of your end step, you may exile any number of cards from your graveyard with four or more card types among them. if you do, put a permanent card from among them onto the battlefield with a finality counter on it.|Delírio — No início de sua etapa final, você pode exilar de seu cemitério qualquer número de cards que tenham quatro ou mais tipos de card entre eles. Se fizer isso, coloque no campo de batalha um card de permanente dentre eles com um marcador de finalidade.
+whenever an opponent activates an ability of a permanent that isn't a mana ability, you create a 1/1 white zombie creature token. this ability triggers only once each turn.|Toda vez que um oponente ativar uma habilidade de uma permanente que não seja uma habilidade de mana, você cria uma ficha de criatura Zumbi branca 1/1. Esta habilidade é desencadeada apenas uma vez a cada turno.
+permanents you control have ward {2}.|As permanentes que você controla têm salvaguarda {2}.
+at the beginning of your end step, mill two cards, then exile a nonland card at random from your graveyard. copy it. you may cast the copy without paying its mana cost.|No início de sua etapa final, triture dois cards e depois exile aleatoriamente de seu cemitério um card que não seja de terreno. Copie-o. Você pode conjurar a cópia sem pagar seu custo de mana.
+colorless spells you cast from your hand with mana value 7 or greater have "cascade, cascade."|As mágicas incolores com valor de mana igual ou superior a 7 que você conjura de sua mão têm "Cascata, cascata."
+other zombie creatures have swampwalk.|As outras criaturas Zumbi têm travessia de pântano.
+other zombies have "{b}: regenerate this permanent."|Os outros Zumbis têm "{B}: Regenere esta permanente."
+artifact offering|Oferenda de artefato
+create a 1/1 colorless eldrazi scion creature token with "sacrifice this creature: add {c}."|Crie uma ficha de criatura Eldrazi Descendente incolor 1/1 com "Sacrifique esta criatura: Adicione {C}."

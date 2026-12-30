@@ -1,0 +1,381 @@
+if you do|Se fizer isso
+when you do|Quando fizer isso
+if you don't|Se não fizer isso
+if they don't|Se ele não fizer isso
+if they do|Se ele fizer isso
+if the player does|Se o jogador fizer isso
+if you can't|Se não puder
+if you win|Se você vencer
+if you pay|Se você pagar
+if you win the flip|Se você vencer o lance
+if you lose the flip|Se você perder o lance
+if it's a land card|Se for um card de terreno
+if it's a permanent card|Se for um card de permanente
+if it's a nonland card|Se for um card que não seja de terreno
+if it's a creature card|Se for um card de criatura
+if it's an instant or sorcery card|Se for um card de mágica instantânea ou feitiço
+if it was a creature card|Se era um card de criatura
+if it was a land card|Se era um card de terreno
+if it was a permanent card|Se era um card de permanente
+if it's a creature card of the chosen type|Se for um card de criatura do tipo escolhido
+if it's a creature|Se for uma criatura
+if it's a land|Se for um terreno
+if it was a creature|Se era uma criatura
+whenever a land you control enters|Toda vez que um terreno que você controla entrar no campo de batalha
+when ~ leaves the battlefield|Quando ~ deixar o campo de batalha
+at the beginning of the next end step|No início da próxima etapa final
+whenever you cast a noncreature spell|Toda vez que você conjurar uma mágica que não seja de criatura
+until the end of your next turn|Até o final do seu próximo turno
+until your next end step|Até sua próxima etapa final
+whenever you cast an instant or sorcery spell|Toda vez que você conjurar uma mágica instantânea ou um feitiço
+whenever you cast or copy an instant or sorcery spell|Toda vez que você conjurar ou copiar uma mágica instantânea ou um feitiço
+whenever you cast an instant or sorcery spell that targets a creature|Toda vez que você conjurar uma mágica instantânea ou um feitiço que tenha uma criatura como alvo
+when you cast ~|Quando você conjurar ~
+when you cast this spell|Quando você conjurar esta mágica
+if you cast it|Se você o conjurou
+if you cast it from your hand|Se você o conjurou da sua mão
+when you set this scheme in motion|Quando você puser este esquema em ação
+if you cast a creature spell this way|Se você conjurar uma mágica de criatura desta maneira
+if you cast a spell this way|Se você conjurar uma mágica desta maneira
+as an additional cost to cast ~|Como custo adicional para conjurar ~
+as an additional cost to cast this spell|Como custo adicional para conjurar esta mágica
+whenever you cast a spell from anywhere other than your hand|Toda vez que você conjurar uma mágica de qualquer lugar que não seja sua mão
+if you search your library this way|Se você procurar em seu grimório desta maneira
+when you discard a card this way|Quando você descartar um card desta maneira
+when you discard a nonland card this way|Quando você descartar um card que não seja de terreno desta maneira
+whenever equipped creature dies|Toda vez que a criatura equipada morrer
+if you gained life this turn|Se você tiver ganhado pontos de vida neste turno
+if you gained 7 or more life this turn|Se você tiver ganhado 7 ou mais pontos de vida neste turno
+if five or more mana was spent to cast that spell|Se cinco ou mais manas foram gastos para conjurar aquela mágica
+if it doesn't have suspend|Se ele não tiver suspender
+if you've cast a noncreature spell this turn|Se você tiver conjurado uma mágica que não seja de criatura neste turno
+if you haven't cast a spell this turn|Se você não tiver conjurado uma mágica neste turno
+whenever a player attacks enchanted player with one or more creatures|Toda vez que um jogador atacar o jogador encantado com uma ou mais criaturas
+whenever a creature attacks enchanted player|Toda vez que uma criatura atacar o jogador encantado
+at the beginning of your second main phase|No início da sua segunda fase principal
+at the beginning of each of your postcombat main phases|No início de cada uma das suas fases principais pós-combate
+if a creature card is exiled this way|Se um card de criatura for exilado desta maneira
+if a creature card was exiled this way|Se um card de criatura foi exilado desta maneira
+when a creature card is exiled this way|Quando um card de criatura for exilado desta maneira
+when you exile a card this way|Quando você exilar um card desta maneira
+if a creature card was discarded this way|Se um card de criatura foi descartado desta maneira
+if a land card was milled this way|Se um card de terreno foi triturado desta maneira
+if that spell would be put into your graveyard|Se aquela mágica seria colocada em seu cemitério
+if that spell would be put into a graveyard|Se aquela mágica seria colocada em um cemitério
+if that spell would be put into a graveyard this turn|Se aquela mágica seria colocada em um cemitério neste turno
+if a spell cast this way would be put into a graveyard this turn|Se uma mágica conjurada desta maneira seria colocada em um cemitério neste turno
+if a spell cast this way would be put into your graveyard|Se uma mágica conjurada desta maneira seria colocada em seu cemitério
+if a card would be put into your graveyard from anywhere this turn|Se um card seria colocado em seu cemitério vindo de qualquer lugar neste turno
+if a nontoken creature an opponent controls would die|Se uma criatura não ficha que um oponente controla morreria
+whenever ~ becomes tapped|Toda vez que ~ se tornar virada
+whenever another creature you control enters|Toda vez que outra criatura que você controla entrar no campo de batalha
+whenever a nontoken creature you control enters|Toda vez que uma criatura não ficha que você controla entrar no campo de batalha
+if this is the second time this ability has resolved this turn|Se esta for a segunda vez que esta habilidade é resolvida neste turno
+whenever an enchantment you control enters|Toda vez que um encantamento que você controla entrar no campo de batalha
+whenever ~ or another enchantment you control enters|Toda vez que ~ ou outro encantamento que você controla entrar no campo de batalha
+whenever a nontoken artifact you control enters|Toda vez que um artefato não ficha que você controla entrar no campo de batalha
+whenever another nontoken artifact you control enters|Toda vez que outro artefato não ficha que você controla entrar no campo de batalha
+whenever a nontoken creature dies|Toda vez que uma criatura não ficha morrer
+whenever a nontoken creature you control dies|Toda vez que uma criatura não ficha que você controla morrer
+whenever a nontoken artifact creature you control dies|Toda vez que uma criatura artefato não ficha que você controla morrer
+whenever a creature you control with a counter on it dies|Toda vez que uma criatura com um marcador que você controla morrer
+whenever a creature dies|Toda vez que uma criatura morrer
+when that creature dies this turn|Quando aquela criatura morrer neste turno
+whenever a creature dealt damage by ~ this turn dies|Toda vez que morrer uma criatura que sofreu dano de ~ neste turno
+if a creature died this turn|Se uma criatura tiver morrido neste turno
+if you attacked this turn|Se você tiver atacado neste turno
+if you would draw a card|Se você fosse comprar um card
+if it's attacking the player with the most life or tied for most life|Se ela estiver atacando o jogador com mais pontos de vida ou empatado com mais pontos de vida
+whenever ~ becomes the target of a spell or ability you control for the first time each turn|Toda vez que ~ se tornar alvo de uma mágica ou habilidade que você controla pela primeira vez a cada turno
+as long as a card exiled with ~ is a creature card|Enquanto um card exilado com ~ for um card de criatura
+if ~ is tapped|Se ~ estiver virada
+if the gift was promised|Se o presente foi prometido
+if that spell is countered this way|Se aquela mágica for anulada desta maneira
+if there are four or more card types among cards in your graveyard|Se houver quatro ou mais tipos de card entre os cards de seu cemitério
+if there are seven or more cards in your graveyard|Se houver sete ou mais cards em seu cemitério
+if there are three or more artifact and/or creature cards in your graveyard|Se houver três ou mais cards de artefato e/ou criatura em seu cemitério
+if there are ten or more creature cards total in all graveyards|Se houver um total de dez ou mais cards de criatura em todos os cemitérios
+if there are four or more creature cards exiled with ~|Se houver quatro ou mais cards de criatura exilados com ~
+if there are four or more cards exiled with ~|Se houver quatro ou mais cards exilados com ~
+if no cards are in that graveyard|Se não houver nenhum card naquele cemitério
+if you don't cast it|Se você não o conjurar
+if you don't put it onto the battlefield|Se você não o colocar no campo de batalha
+if you don't put the card onto the battlefield|Se você não colocar o card no campo de batalha
+if you don't put the card into your hand|Se você não colocar o card em sua mão
+if you don't draw a card this way|Se você não comprar um card desta maneira
+if you don't copy a spell this way|Se você não copiar uma mágica desta maneira
+whenever ~ attacks for the first time each turn|Toda vez que ~ atacar pela primeira vez a cada turno
+whenever your commander enters or attacks|Toda vez que seu comandante entrar no campo de batalha ou atacar
+whenever you attack with your commander|Toda vez que você atacar com seu comandante
+if you control your commander|Se você controlar seu comandante
+when you cast ~ while you control your commander|Quando você conjurar ~ enquanto controla seu comandante
+if it's on the battlefield|Se estiver no campo de batalha
+if an opponent controls more lands than you|Se um oponente controlar mais terrenos do que você
+if any of that mana is spent on a creature spell|Se qualquer parte daquele mana for gasta em uma mágica de criatura
+if any of those cards remain exiled|Se algum daqueles cards continuar exilado
+when ~ becomes level 2|Quando ~ se tornar nível 2
+when ~ becomes level 3|Quando ~ se tornar nível 3
+when this class becomes level 2|Quando esta Classe se tornar nível 2
+when this class becomes level 3|Quando esta Classe se tornar nível 3
+if that land is a plains|Se aquele terreno for uma Planície
+if that land is a mountain|Se aquele terreno for uma Montanha
+if that land is a forest|Se aquele terreno for uma Floresta
+if that land is an island|Se aquele terreno for uma Ilha
+if that land is a swamp|Se aquele terreno for um Pântano
+if you control a swamp|Se você controlar um Pântano
+whenever you sacrifice a land|Toda vez que você sacrificar um terreno
+whenever you sacrifice a food|Toda vez que você sacrificar uma Comida
+whenever a player sacrifices another permanent|Toda vez que um jogador sacrificar outra permanente
+when ~ enters and at the beginning of your upkeep|Quando ~ entrar no campo de batalha e no início de sua manutenção
+at the beginning of your next end step|No início da sua próxima etapa final
+whenever you attack a player|Toda vez que você atacar um jogador
+whenever you attack this turn|Toda vez que você atacar neste turno
+whenever you attack with two or more creatures|Toda vez que você atacar com duas ou mais criaturas
+whenever you attack with one or more legendary creatures|Toda vez que você atacar com uma ou mais criaturas lendárias
+whenever ~ and at least two other creatures attack|Toda vez que ~ e pelo menos duas outras criaturas atacarem
+whenever you cast an artifact spell|Toda vez que você conjurar uma mágica de artefato
+whenever you cast an aura or equipment spell|Toda vez que você conjurar uma mágica de Aura ou Equipamento
+whenever you cast your first spell each turn|Toda vez que você conjurar sua primeira mágica a cada turno
+whenever you cast your second spell each turn|Toda vez que você conjurar sua segunda mágica a cada turno
+whenever you cast your first spell with {x} in its mana cost each turn|Toda vez que você conjurar sua primeira mágica com {X} no custo de mana a cada turno
+when ~ enters and whenever you cast your first spell with {x} in its mana cost each turn|Quando ~ entrar no campo de batalha e toda vez que você conjurar sua primeira mágica com {X} no custo de mana a cada turno
+when you cast your next instant or sorcery spell this turn|Quando você conjurar sua próxima mágica instantânea ou feitiço neste turno
+when you next cast an instant or sorcery spell this turn|Quando você conjurar sua próxima mágica instantânea ou feitiço neste turno
+when you next cast a creature spell this turn|Quando você conjurar sua próxima mágica de criatura neste turno
+whenever an opponent casts their first spell each turn|Toda vez que um oponente conjurar a primeira mágica dele a cada turno
+whenever an opponent casts a creature spell|Toda vez que um oponente conjurar uma mágica de criatura
+whenever an opponent casts a noncreature spell|Toda vez que um oponente conjurar uma mágica que não seja de criatura
+whenever an opponent draws their second card each turn|Toda vez que um oponente comprar o segundo card dele a cada turno
+whenever you draw your second card each turn|Toda vez que você comprar seu segundo card a cada turno
+whenever an opponent attacks you and/or one or more planeswalkers you control|Toda vez que um oponente atacar você e/ou um ou mais planeswalkers que você controla
+whenever an opponent scries|Toda vez que um oponente usar vidência
+whenever that creature deals combat damage to a player this combat|Toda vez que aquela criatura causar dano de combate a um jogador neste combate
+whenever a creature you control deals combat damage to a player this turn|Toda vez que uma criatura que você controla causar dano de combate a um jogador neste turno
+whenever ~ enters or deals combat damage to a player|Toda vez que ~ entrar no campo de batalha ou causar dano de combate a um jogador
+whenever ~ enters or attacks|Toda vez que ~ entrar no campo de batalha ou atacar
+whenever ~ deals combat damage to a player|Toda vez que ~ causar dano de combate a um jogador
+whenever one or more artifact creatures you control deal combat damage to a player|Toda vez que uma ou mais criaturas artefato que você controla causarem dano de combate a um jogador
+whenever one or more creatures you control with counters on them deal combat damage to a player|Toda vez que uma ou mais criaturas com marcadores que você controla causarem dano de combate a um jogador
+whenever you put one or more +1/+1 counters on ~|Toda vez que você colocar um ou mais marcadores +1/+1 em ~
+whenever you put one or more +1/+1 counters on a creature you control|Toda vez que você colocar um ou mais marcadores +1/+1 em uma criatura que você controla
+whenever one or more -1/-1 counters are put on a creature|Toda vez que um ou mais marcadores -1/-1 forem colocados em uma criatura
+if you put a counter on a creature this turn|Se você tiver colocado um marcador em uma criatura neste turno
+if you control an urza's mine and an urza's tower|Se você controlar uma Mina de Urza e uma Torre de Urza
+if you control an urza's mine and an urza's power-plant|Se você controlar uma Mina de Urza e uma Usina de Urza
+if you control an urza's power-plant and an urza's tower|Se você controlar uma Usina de Urza e uma Torre de Urza
+if ~ is in your graveyard|Se ~ estiver em seu cemitério
+if you have the city's blessing|Se você tiver a bênção da cidade
+if it was kicked|Se foi reforçada
+if ~ was kicked|Se ~ foi reforçada
+if ~'s additional cost was paid|Se o custo adicional de ~ foi pago
+if a permanent left the battlefield under your control this turn|Se uma permanente sob seu controle tiver deixado o campo de batalha neste turno
+if a card left your graveyard this turn|Se um card tiver deixado seu cemitério neste turno
+if x is 10 or more|Se X for igual ou superior a 10
+if x is 5 or more|Se X for igual ou superior a 5
+if ~ has six or more quest counters on it|Se ~ tiver seis ou mais marcadores de missão
+if it has four or more quest counters on it|Se tiver quatro ou mais marcadores de missão
+whenever a creature you control connives|Toda vez que uma criatura que você controla acobertar
+if ~ was cast from exile|Se ~ foi conjurada do exílio
+if this spell was cast from exile|Se esta mágica foi conjurada do exílio
+if ~ was cast from a graveyard|Se ~ foi conjurada de um cemitério
+if this spell was cast from a graveyard|Se esta mágica foi conjurada de um cemitério
+if this spell was cast from your graveyard|Se esta mágica foi conjurada de seu cemitério
+whenever one or more nonland cards are milled|Toda vez que um ou mais cards que não sejam de terreno forem triturados
+if it isn't that player's turn|Se não for o turno daquele jogador
+if it's not your turn|Se não for seu turno
+if it's your turn|Se for seu turno
+if it's your main phase|Se for sua fase principal
+if it's a creature card with mana value 3 or less|Se for um card de criatura com valor de mana igual ou inferior a 3
+if you control a creature with power 4 or greater|Se você controlar uma criatura com poder igual ou superior a 4
+if that creature's power is 4 or greater|Se o poder daquela criatura for igual ou superior a 4
+if you're the monarch|Se você for o monarca
+whenever one or more other creatures you control leave the battlefield|Toda vez que uma ou mais outras criaturas que você controla deixarem o campo de batalha
+if they guessed wrong|Se ele errou o palpite
+when that token leaves the battlefield|Quando aquela ficha deixar o campo de batalha
+whenever you gain life for the first time each turn|Toda vez que você ganhar pontos de vida pela primeira vez a cada turno
+whenever one or more creature cards are put into your graveyard from your library|Toda vez que um ou mais cards de criatura forem colocados em seu cemitério vindos de seu grimório
+if both targets are still legal as this ability resolves|Se ambos os alvos ainda forem válidos quando esta habilidade for resolvida
+if it's a combat phase|Se for uma fase de combate
+whenever ~ mutates|Toda vez que ~ sofrer mutação
+if mana from a treasure was spent to cast it|Se mana de um Tesouro foi gasto para conjurá-la
+if {b}{b} was spent to cast it|Se {B}{B} foi gasto para conjurá-la
+if the result is 1|Se o resultado for 1
+if that card is still on top of your library|Se aquele card ainda estiver no topo de seu grimório
+if you control six or more enchantments|Se você controlar seis ou mais encantamentos
+if you control five or more deserts|Se você controlar cinco ou mais Desertos
+if two or more players have lost the game|Se dois ou mais jogadores tiverem perdido o jogo
+if you gain control of a creature this way|Se você ganhar o controle de uma criatura desta maneira
+if a player has one or fewer cards in hand|Se um jogador tiver um ou nenhum card na mão
+when you sacrifice one or more artifacts this way|Quando você sacrificar um ou mais artefatos desta maneira
+when you cast ~ from anywhere other than exile|Quando você conjurar ~ de qualquer lugar que não seja o exílio
+when you cast this spell from anywhere other than exile|Quando você conjurar esta mágica de qualquer lugar que não seja o exílio
+if it was attacking or blocking alone|Se estava atacando ou bloqueando sozinha
+if ~ is an enchantment|Se ~ for um encantamento
+if an opponent would begin an extra turn|Se um oponente fosse iniciar um turno extra
+if it doesn't have the same name as another creature you control or a creature card in your graveyard|Se ela não tiver o mesmo nome que outra criatura que você controla ou que um card de criatura em seu cemitério
+whenever a creature you control attacks|Toda vez que uma criatura que você controla atacar
+whenever you commit a crime|Toda vez que você cometer um crime
+whenever you roll one or more dice|Toda vez que você rolar um ou mais dados
+whenever you create one or more tokens|Toda vez que você criar uma ou mais fichas
+whenever you sacrifice a permanent|Toda vez que você sacrificar uma permanente
+whenever you sacrifice an artifact|Toda vez que você sacrificar um artefato
+whenever a player casts a spell|Toda vez que um jogador conjurar uma mágica
+whenever a player casts their second spell each turn|Toda vez que um jogador conjurar a segunda mágica dele a cada turno
+whenever an opponent loses life|Toda vez que um oponente perder pontos de vida
+whenever you lose life|Toda vez que você perder pontos de vida
+whenever enchanted player is attacked|Toda vez que o jogador encantado for atacado
+whenever ~ becomes blocked|Toda vez que ~ for bloqueada
+whenever ~ blocks|Toda vez que ~ bloquear
+custo sacrifice this artifact|sacrifique este artefato
+custo sacrifice this land|sacrifique este terreno
+custo sacrifice this enchantment|sacrifique este encantamento
+custo exile this artifact|exile este artefato
+custo discard this card|descarte este card
+custo pay six {e}|pague seis {E}
+custo pay eight {e}|pague oito {E}
+custo pay fifty {e}|pague cinquenta {E}
+custo remove a counter from a permanent you control|remova um marcador de uma permanente que você controla
+custo remove a counter from a nonland permanent you control|remova um marcador de uma permanente não de terreno que você controla
+custo remove a counter from another creature you control|remova um marcador de outra criatura que você controla
+custo remove a counter from ~|remova um marcador de ~
+custo remove a page counter from ~|remova um marcador de página de ~
+custo remove a fade counter from ~|remova um marcador de desvanecer de ~
+custo remove a depletion counter from ~|remova um marcador de exaustão de ~
+custo remove two counters from ~|remova dois marcadores de ~
+custo remove two charge counters from ~|remova dois marcadores de carga de ~
+custo remove three charge counters from ~|remova três marcadores de carga de ~
+custo remove any number of storage counters from ~|remova qualquer número de marcadores de estocagem de ~
+custo exert this land|exaura este terreno
+custo sacrifice another enchantment|sacrifique outro encantamento
+custo sacrifice an artifact creature|sacrifique uma criatura artefato
+custo sacrifice an artifact token|sacrifique uma ficha de artefato
+custo sacrifice another creature|sacrifique outra criatura
+custo sacrifice x foods|sacrifique X Comidas
+custo exile x creature cards from your graveyard|exile X cards de criatura de seu cemitério
+custo exile seven cards from your graveyard|exile sete cards de seu cemitério
+custo exile two creature cards from a single graveyard|exile dois cards de criatura de um único cemitério
+custo exile another nontoken artifact creature you control|exile outra criatura artefato não ficha que você controla
+custo tap x untapped tokens you control|vire X fichas desviradas que você controla
+custo tap four untapped tokens you control|vire quatro fichas desviradas que você controla
+custo tap an untapped creature you control|vire uma criatura desvirada que você controla
+custo tap two untapped creatures you control|vire duas criaturas desviradas que você controla
+custo unattach ~|desanexe ~
+custo untap ~|desvire ~
+whenever you crank ~|Toda vez que você girar a manivela de ~
+if a nonland permanent left the battlefield this turn or a spell was warped this turn|Se uma permanente não de terreno tiver deixado o campo de batalha neste turno ou uma mágica tiver sido conjurada com warp neste turno
+when you unlock this door|Quando você destrancar esta porta
+whenever one or more villains you control deal combat damage to a player|Toda vez que um ou mais Vilões que você controla causarem dano de combate a um jogador
+whenever another villain you control enters|Toda vez que outro Vilão que você controla entrar no campo de batalha
+whenever another ally you control enters|Toda vez que outro Aliado que você controla entrar no campo de batalha
+whenever ~ or another ally you control enters|Toda vez que ~ ou outro Aliado que você controla entrar no campo de batalha
+when ~ enters the battlefield|Quando ~ entrar no campo de batalha
+when ~ enter|Quando ~ entrarem no campo de batalha
+as ~ enters|Conforme ~ entra no campo de batalha
+when you next cast a spell with {x} in its mana cost this turn|Quando você conjurar sua próxima mágica com {X} no custo de mana neste turno
+when you next cast a spell with {x} in its mana cost or activate an ability with {x} in its activation cost this turn|Quando você conjurar sua próxima mágica com {X} no custo de mana ou ativar sua próxima habilidade com {X} no custo de ativação neste turno
+when you next cast an artifact spell this turn|Quando você conjurar sua próxima mágica de artefato neste turno
+when a dragon you control enters|Quando um Dragão que você controla entrar no campo de batalha
+if ~ is untapped|Se ~ estiver desvirada
+if ~ attacked this turn|Se ~ tiver atacado neste turno
+if ~ would enter|Se ~ fosse entrar no campo de batalha
+at the beginning of each player's first main phase|No início da primeira fase principal de cada jogador
+if you control six or more lands|Se você controlar seis ou mais terrenos
+if you control ten or more lands|Se você controlar dez ou mais terrenos
+if an opponent controls seven or more lands|Se um oponente controlar sete ou mais terrenos
+if you control two or more tapped creatures|Se você controlar duas ou mais criaturas viradas
+if a creature dealt damage this way would die this turn|Se uma criatura que sofreu dano desta maneira morreria neste turno
+whenever a player attacks you|Toda vez que um jogador atacar você
+whenever an opponent attacks you|Toda vez que um oponente atacar você
+whenever an opponent attacks you with two or more creatures|Toda vez que um oponente atacar você com duas ou mais criaturas
+whenever ~ and at least one other creature attack|Toda vez que ~ e pelo menos uma outra criatura atacarem
+if there is no monarch|Se não houver monarca
+if you discarded a card this turn|Se você tiver descartado um card neste turno
+whenever your commander attacks|Toda vez que seu comandante atacar
+whenever a commander you control enters or attacks|Toda vez que um comandante que você controla entrar no campo de batalha ou atacar
+if you control a commander|Se você controlar um comandante
+when they do|Quando ele fizer isso
+when ~ enters or becomes monstrous|Quando ~ entrar no campo de batalha ou se tornar monstruosa
+whenever ~ or another nontoken creature you control enters|Toda vez que ~ ou outra criatura não ficha que você controla entrar no campo de batalha
+whenever ~ or another nontoken creature you control leaves the battlefield|Toda vez que ~ ou outra criatura não ficha que você controla deixar o campo de batalha
+whenever another nontoken creature you control leaves the battlefield|Toda vez que outra criatura não ficha que você controla deixar o campo de batalha
+whenever you attack enchanted player|Toda vez que você atacar o jogador encantado
+whenever an artifact creature you control attacks|Toda vez que uma criatura artefato que você controla atacar
+when one or more nonland cards are exiled this way|Quando um ou mais cards que não sejam de terreno forem exilados desta maneira
+if two or more cards are exiled this way|Se dois ou mais cards forem exilados desta maneira
+if you don't control it|Se você não a controlar
+when a source an opponent controls deals damage to you|Quando uma fonte que um oponente controla causar dano a você
+if that creature has greater power than ~|Se aquela criatura tiver poder maior do que ~
+when ~ enters and at the beginning of your first main phase|Quando ~ entrar no campo de batalha e no início de sua primeira fase principal
+whenever you cast an instant or sorcery spell with mana value 5 or greater|Toda vez que você conjurar uma mágica instantânea ou um feitiço com valor de mana igual ou superior a 5
+whenever you cast an instant or sorcery spell with mana value 5 or greater from your hand|Toda vez que você conjurar de sua mão uma mágica instantânea ou um feitiço com valor de mana igual ou superior a 5
+whenever you cast an artifact spell with mana value 4 or greater|Toda vez que você conjurar uma mágica de artefato com valor de mana igual ou superior a 4
+whenever a creature you control that's enchanted or equipped attacks|Toda vez que uma criatura encantada ou equipada que você controla atacar
+whenever one or more opponents lose life|Toda vez que um ou mais oponentes perderem pontos de vida
+if that spell's power is 4 or greater|Se o poder daquela mágica for igual ou superior a 4
+if that spell's power is 6 or greater|Se o poder daquela mágica for igual ou superior a 6
+if that spell's mana value is 5 or greater|Se o valor de mana daquela mágica for igual ou superior a 5
+if ~ has five or more quest counters on it|Se ~ tiver cinco ou mais marcadores de missão
+whenever you cast a noncreature spell that targets only ~|Toda vez que você conjurar uma mágica que não seja de criatura e que tenha apenas ~ como alvo
+whenever you cast a noncreature or dragon spell|Toda vez que você conjurar uma mágica que não seja de criatura ou uma mágica de Dragão
+whenever you cast a spell that targets only a single creature you control|Toda vez que você conjurar uma mágica que tenha como alvo apenas uma única criatura que você controla
+if damage would be dealt to that creature this turn|Se dano seria causado àquela criatura neste turno
+as long as ~ remains on the battlefield|Enquanto ~ permanecer no campo de batalha
+whenever a card leaves your graveyard during your turn|Toda vez que um card deixar seu cemitério durante seu turno
+whenever one or more cards leave your graveyard|Toda vez que um ou mais cards deixarem seu cemitério
+whenever you attack with exactly two creatures|Toda vez que você atacar com exatamente duas criaturas
+whenever you cast your first noncreature spell each turn|Toda vez que você conjurar sua primeira mágica que não seja de criatura a cada turno
+if you haven't cast it|Se você não o tiver conjurado
+whenever one or more land cards are put into your graveyard from anywhere|Toda vez que um ou mais cards de terreno forem colocados em seu cemitério vindos de qualquer lugar
+whenever one or more cards are put into your graveyard from your library|Toda vez que um ou mais cards forem colocados em seu cemitério vindos de seu grimório
+whenever ~ attacks a player|Toda vez que ~ atacar um jogador
+if you don't cast a spell this way|Se você não conjurar uma mágica desta maneira
+if they guessed right|Se ele acertou o palpite
+whenever one or more artifact creatures you control die|Toda vez que uma ou mais criaturas artefato que você controla morrerem
+when you sacrifice an aura this way|Quando você sacrificar uma Aura desta maneira
+if it's the first combat phase of your turn|Se for a primeira fase de combate do seu turno
+if it's the first combat phase of the turn|Se for a primeira fase de combate do turno
+if an equipment is put onto the battlefield this way|Se um Equipamento for colocado no campo de batalha desta maneira
+whenever you discard one or more nonland cards for the first time each turn|Toda vez que você descartar um ou mais cards que não sejam de terreno pela primeira vez a cada turno
+whenever you discard one or more cards|Toda vez que você descartar um ou mais cards
+whenever ~ attacks while saddled|Toda vez que ~ atacar enquanto estiver selada
+whenever one or more creatures you control attack|Toda vez que uma ou mais criaturas que você controla atacarem
+whenever one or more tokens you control enter|Toda vez que uma ou mais fichas que você controla entrarem no campo de batalha
+whenever one or more other creatures you control enter|Toda vez que uma ou mais outras criaturas que você controla entrarem no campo de batalha
+whenever one or more creatures you control enter|Toda vez que uma ou mais criaturas que você controla entrarem no campo de batalha
+whenever one or more other creatures you control die|Toda vez que uma ou mais outras criaturas que você controla morrerem
+whenever one or more creatures you control die|Toda vez que uma ou mais criaturas que você controla morrerem
+whenever one or more artifacts you control enter|Toda vez que um ou mais artefatos que você controla entrarem no campo de batalha
+whenever an artifact you control enters|Toda vez que um artefato que você controla entrar no campo de batalha
+whenever another artifact you control enters|Toda vez que outro artefato que você controla entrar no campo de batalha
+whenever a creature you control enters|Toda vez que uma criatura que você controla entrar no campo de batalha
+whenever a token you control enters|Toda vez que uma ficha que você controla entrar no campo de batalha
+whenever a creature token you control enters|Toda vez que uma ficha de criatura que você controla entrar no campo de batalha
+whenever ~ or another creature you control enters|Toda vez que ~ ou outra criatura que você controla entrar no campo de batalha
+whenever ~ or another creature you control dies|Toda vez que ~ ou outra criatura que você controla morrer
+whenever a token you control leaves the battlefield|Toda vez que uma ficha que você controla deixar o campo de batalha
+whenever you sacrifice another permanent|Toda vez que você sacrificar outra permanente
+whenever you cast a creature spell|Toda vez que você conjurar uma mágica de criatura
+whenever you cast an enchantment spell|Toda vez que você conjurar uma mágica de encantamento
+whenever you cast a legendary spell|Toda vez que você conjurar uma mágica lendária
+whenever you cast a multicolored spell|Toda vez que você conjurar uma mágica multicolorida
+whenever you cast a colorless spell|Toda vez que você conjurar uma mágica incolor
+whenever you cast a spell during an opponent's turn|Toda vez que você conjurar uma mágica durante o turno de um oponente
+whenever you cast a spell with mana value 5 or greater|Toda vez que você conjurar uma mágica com valor de mana igual ou superior a 5
+whenever you cast a spell from exile|Toda vez que você conjurar uma mágica do exílio
+whenever you cast a spell from your graveyard|Toda vez que você conjurar uma mágica de seu cemitério
+whenever you play a land|Toda vez que você jogar um terreno
+whenever you play a land from exile or cast a spell from exile|Toda vez que você jogar um terreno do exílio ou conjurar uma mágica do exílio
+whenever you scry or surveil|Toda vez que você usar vidência ou vigiar
+whenever you attack|Toda vez que você atacar
+whenever you attack with three or more creatures|Toda vez que você atacar com três ou mais criaturas
+custo sacrifice a modified creature|sacrifique uma criatura modificada
+custo sacrifice a token|sacrifique uma ficha
+custo sacrifice an artifact|sacrifique um artefato
+custo sacrifice an artifact or creature|sacrifique um artefato ou criatura
+custo sacrifice another creature or artifact|sacrifique outra criatura ou artefato
+custo sacrifice another artifact|sacrifique outro artefato
+custo sacrifice another permanent|sacrifique outra permanente
+custo exile ~ from your graveyard|exile ~ de seu cemitério
+custo exile this card from your graveyard|exile este card de seu cemitério
+custo return ~ to its owner's hand|devolva ~ para a mão de seu dono
+custo remove all +1/+1 counters from ~|remova todos os marcadores +1/+1 de ~

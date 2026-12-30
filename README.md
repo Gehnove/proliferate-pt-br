@@ -76,7 +76,8 @@ Deu certo se o menu da esquerda mostrar **Início, Jogar, Jogar com amigos**.
 
 ## Limitações
 
-- Cerca de 66% das cartas estão completas em português, 18% em parte, e 16% ainda não têm tradução. Muitas dessas são recentes: várias coleções a partir de 2024 não foram impressas em português.
+- Cerca de 74% das cartas estão completas em português, 14% em parte, e 12% ainda não têm tradução. Muitas dessas são recentes: várias coleções a partir de 2024 não foram impressas em português.
+- Quando a carta não existe em português, o texto é uma tradução nossa, montada com os termos das cartas oficiais. Não é um texto da Wizards.
 - Cada linha é conferida com o texto atual em inglês (números, símbolos, habilidades e termos de regra). A linha que não bate fica em inglês, para não mostrar uma regra errada.
 - Em caso de dúvida, vale o texto oficial em inglês.
 - Algumas telas de ajuda, linhas do registro e perguntas montadas com o texto da carta ainda aparecem em inglês.
@@ -95,7 +96,7 @@ Edite `ptbr/interface.txt`. Cada linha tem o inglês, uma barra `|` e o portugu�
 | `ptbr/imagens.js` | Troca da imagem pela versão em português |
 | `ptbr/interface.js`, `interface.txt` | Menus, botões e avisos |
 | `ptbr/cartas.json`, `tipos.json` | Nomes, tipos e textos das cartas |
-| `ferramentas/gerar-cartas.py`, `frases.tsv` | Gera os dois arquivos acima; frases traduzidas à mão |
+| `ferramentas/gerar-cartas.py`, `frases.tsv`, `pecas.tsv` | Gera os dois arquivos acima; frases, gatilhos e custos traduzidos à mão |
 
 ## Créditos e licença
 
