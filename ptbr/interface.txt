@@ -1624,6 +1624,51 @@ scried # card to the top of the library and # cards to the bottom of the library
 None of your creatures can block:|Nenhuma das suas criaturas pode bloquear:
 None of your creatures can block: * has flying.|Nenhuma das suas criaturas pode bloquear: * tem voar.
 Click your creatures, then the player they attack. To attack someone else too, do the same with more creatures. Then press Attack.|Clique nas suas criaturas e depois no jogador que elas atacam. Para atacar outro também, repita com mais criaturas. Depois clique em Atacar.
+Only ready phrases|Só frases prontas
+At this table there are only the ready phrases.|Nesta mesa só há as frases prontas.
+Back to your game|Voltar para sua partida
+Chat is hidden. You see the ready phrases.|O chat está escondido. Você vê as frases prontas.
+Every free seat is kept for who you invited: nobody else can ask.|Todos os lugares livres estão reservados para quem você convidou: mais ninguém pode pedir.
+Everybody can type there, and a filter keeps it clean. You can switch it to ready phrases only.|Todos podem escrever lá, e um filtro mantém o respeito. Você pode mudar para só frases prontas.
+Everybody who looks for a game sees it and can ask you.|Quem procura partida vê a sua e pode pedir para entrar.
+Find players on Discord|Achar jogadores no Discord
+Games that fit your deck, never while you play.|Partidas que combinam com seu deck, nunca enquanto você joga.
+Go to the table|Ir para a mesa
+Hide chat|Esconder chat
+Show chat|Mostrar chat
+It stays open while you play the AI: you see who asks, and decide.|Ela continua aberta enquanto você joga contra a IA: você vê quem pede e decide.
+Join it first|Entre nela primeiro
+Just wait|Só esperar
+Keep it friendly. You can mute anyone.|Mantenha o respeito. Você pode silenciar qualquer um.
+Keep it off Discord|Não publicar no Discord
+Looking to play|Procurando partida
+Nobody can type at this table while this is on|Ninguém pode escrever nesta mesa enquanto isto estiver ligado
+Off. You won't hear a thing unless you want to.|Desligado. Você não recebe nenhum aviso, a menos que queira.
+Open games that fit your deck: a small, silent card in the menus, and a silent message on your screen while another window is in front. Never while you play.|Partidas abertas que combinam com seu deck: um aviso pequeno e sem som nos menus, e outro na tela quando outra janela estiver na frente. Nunca enquanto você joga.
+Also when Proliferate is closed|Também com o Proliferate fechado
+People who want to know are told here in Proliferate.|Quem quer saber é avisado aqui no Proliferate.
+Play the AI|Jogar contra a IA
+Play the AI while you wait|Jogar contra a IA enquanto espera
+Read and write typed messages again|Voltar a ler e escrever mensagens
+Scryfall, where the card pictures come from, is not answering|O Scryfall, de onde vêm as imagens das cartas, não está respondendo
+See open tables|Ver mesas abertas
+Somebody needs players|Alguém precisa de jogadores
+Start with the AI if nobody comes|Começar com a IA se ninguém vier
+Tell me when a game opens|Avisar quando uma partida abrir
+That did not work. Try again.|Não funcionou. Tente de novo.
+That table is full or closed now.|Essa mesa está cheia ou já fechou.
+The chat has a filter, or only ready phrases|O chat tem um filtro ou só frases prontas
+The game did not start. Try again.|A partida não começou. Tente de novo.
+There is no open game with the code *. It may be over, or the code has a typo.|Não há partida aberta com o código *. Ela pode ter acabado, ou o código está errado.
+This game is over: the host closed the room.|Esta partida acabou: o anfitrião fechou a sala.
+You have the ready phrases at this table.|Nesta mesa você tem as frases prontas.
+You see only the ready phrases, here and at the next open tables. Nobody else notices.|Você vê só as frases prontas, aqui e nas próximas mesas abertas. Ninguém mais percebe.
+Your host has closed this game room.|O anfitrião fechou esta sala.
+Your table is open|Sua mesa está aberta
+Your table is open.|Sua mesa está aberta.
+Go to my table|Ir para minha mesa
+Your table is on the list of open tables. Whoever looks for a game finds it. You say yes or no to each player.|Sua mesa está na lista de mesas abertas. Quem procura partida a encontra. Você aceita ou recusa cada jogador.
+There are only the ready phrases, no free chat.|Só há as frases prontas, sem chat livre.
 Return # card to the bottom of your library|Devolver $1 card para o fundo do grimório
 Return # cards to the bottom of your library|Devolver $1 cards para o fundo do grimório
 Choose ability to play|Escolha a habilidade

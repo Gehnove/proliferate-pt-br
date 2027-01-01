@@ -2,7 +2,7 @@
 
 Tradução não oficial para o português do Brasil do [Proliferate](https://github.com/cmiles7888/Proliferate), app gratuito de Magic: The Gathering (Commander) para PC.
 
-Testada com o Proliferate **0.3.8** para Windows, versão ZIP.
+Testada com o Proliferate **0.3.9** para Windows, versão ZIP.
 
 ## O que ela faz
 
@@ -40,6 +40,7 @@ Proliferate
 ├── runtime
 └── proliferate-pt-br-main
     ├── Instalar.bat
+    ├── Jogar em portugues.bat
     ├── Remover.bat
     └── ptbr
 ```
@@ -70,7 +71,8 @@ Deu certo se o menu da esquerda mostrar **Início, Jogar, Jogar com amigos**.
 
 ## Atualizar ou remover
 
-- **O jogo atualizou e voltou para o inglês:** rode o `Instalar.bat` de novo.
+- **O jogo atualizou e voltou para o inglês:** a atualização troca os arquivos do jogo e tira a tradução. Rode o `Instalar.bat` de novo.
+- **Para não precisar lembrar disso:** abra o jogo pelo `Jogar em portugues.bat`. Ele reinstala a tradução e abre o Proliferate. Para ter um atalho, clique nele com o botão direito, **Enviar para**, **Área de trabalho**.
 - **Saiu uma versão nova da tradução:** feche o jogo, baixe, troque a pasta e rode o `Instalar.bat`. Não precisa remover antes.
 - **Voltar ao inglês:** feche o jogo e rode o `Remover.bat`.
 

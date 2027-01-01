@@ -30,8 +30,8 @@ find "ptbr/ptbr.js" "%APP%\index.html" >nul
 if errorlevel 1 goto erro
 :ok
 echo Pronto. Feche e abra o Proliferate.
-echo Versao da traducao: 30/12/2026
-pause
+echo Versao da traducao: 01/01/2027
+if not defined SILENCIO pause
 exit /b 0
 :erro
 echo Nao consegui gravar os arquivos. Feche o Proliferate e tente de novo.

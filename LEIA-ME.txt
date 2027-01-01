@@ -1,4 +1,4 @@
-﻿Cartas em português para o Proliferate 0.3.8 (Windows, versão ZIP)
+﻿Cartas em português para o Proliferate 0.3.9 (Windows, versão ZIP)
 
 1. Extraia o ZIP do Proliferate em uma pasta comum, como C:\Proliferate.
 2. Coloque esta pasta da tradução dentro dela, junto do Proliferate.exe.
@@ -11,6 +11,7 @@ Como funciona
 - Texto sem tradução pronta: o tradutor do Edge/Chrome traduz no próprio PC. No primeiro uso ele baixa um pacote de idioma.
 
 Se o Proliferate se atualizar e a tradução sumir, rode Instalar.bat de novo.
+Ou abra o jogo sempre pelo Jogar em portugues.bat, que faz isso sozinho.
 Para tirar, rode Remover.bat.
 
 Complemento não oficial. Textos das cartas: projeto Forge (GPL-3.0). Este complemento também é GPL-3.0-or-later.
