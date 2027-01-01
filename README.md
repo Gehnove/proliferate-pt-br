@@ -13,7 +13,18 @@ Testada com o Proliferate **0.3.9** para Windows, versão ZIP.
 
 Só muda o que aparece na tela. As regras, a IA e os decks não são alterados.
 
-## Instalar, passo a passo
+## Instalação fácil
+
+1. Tenha o [Proliferate](https://proliferatemtg.com/download/#windows) na versão **ZIP**, já extraído no PC.
+2. **[Baixe o instalador](https://github.com/Gehnove/proliferate-pt-br/raw/main/Instalador.zip)**, abra o ZIP e dê dois cliques em `Instalador.bat`.
+3. Se o Windows mostrar um aviso, clique em **Mais informações** e em **Executar assim mesmo**.
+4. Abra o jogo pelo atalho **Proliferate em portugues**, que aparece na Área de Trabalho.
+
+O instalador procura o Proliferate no PC, baixa a tradução desta página, copia os arquivos e cria o atalho. Se não achar o jogo, ele pede para você arrastar o `Proliferate.exe` para a janela.
+
+**Para atualizar a tradução**, rode o mesmo instalador de novo. O passo a passo abaixo é a instalação manual, para quem preferir ou se o instalador não funcionar.
+
+## Instalação manual, passo a passo
 
 Você precisa de um PC com Windows 10 ou 11 e internet. Não precisa de conta no GitHub.
 
