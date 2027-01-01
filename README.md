@@ -22,7 +22,16 @@ Só muda o que aparece na tela. As regras, a IA e os decks não são alterados.
 
 O instalador procura o Proliferate no PC, baixa a tradução desta página, copia os arquivos e cria o atalho. Se não achar o jogo, ele pede para você arrastar o `Proliferate.exe` para a janela.
 
-**Para atualizar a tradução**, rode o mesmo instalador de novo. O passo a passo abaixo é a instalação manual, para quem preferir ou se o instalador não funcionar.
+### Atualização automática
+
+Abrindo pelo atalho, você não precisa fazer mais nada:
+
+- **Saiu tradução nova:** o atalho baixa daqui e instala antes de abrir o jogo.
+- **O Proliferate se atualizou:** a tradução é recolocada sozinha, mesmo se a atualização acontecer com o jogo aberto. Se a tela abrir em inglês, feche e abra de novo.
+
+Enquanto você joga, uma janela pequena fica minimizada para fazer isso. Ela fecha sozinha uns minutos depois que você sai. Sem internet, o jogo abre com a tradução que já está no PC.
+
+O passo a passo abaixo é a instalação manual, para quem preferir ou se o instalador não funcionar.
 
 ## Instalação manual, passo a passo
 
@@ -83,7 +92,7 @@ Deu certo se o menu da esquerda mostrar **Início, Jogar, Jogar com amigos**.
 ## Atualizar ou remover
 
 - **O jogo atualizou e voltou para o inglês:** a atualização troca os arquivos do jogo e tira a tradução. Rode o `Instalar.bat` de novo.
-- **Para não precisar lembrar disso:** abra o jogo pelo `Jogar em portugues.bat`. Ele reinstala a tradução e abre o Proliferate. Para ter um atalho, clique nele com o botão direito, **Enviar para**, **Área de trabalho**.
+- **Para não precisar lembrar disso:** abra o jogo pelo `Jogar em portugues.bat`. Ele busca a tradução nova, reinstala e abre o Proliferate. Para ter um atalho, clique nele com o botão direito, **Enviar para**, **Área de trabalho**.
 - **Saiu uma versão nova da tradução:** feche o jogo, baixe, troque a pasta e rode o `Instalar.bat`. Não precisa remover antes.
 - **Voltar ao inglês:** feche o jogo e rode o `Remover.bat`.
 

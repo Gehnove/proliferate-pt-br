@@ -30,7 +30,7 @@ find "ptbr/ptbr.js" "%APP%\index.html" >nul
 if errorlevel 1 goto erro
 :ok
 echo Pronto. Feche e abra o Proliferate.
-echo Versao da traducao: 01/01/2027
+for /f "usebackq delims=" %%V in ("%AQUI%versao.txt") do echo Versao da traducao: %%V
 if not defined SILENCIO pause
 exit /b 0
 :erro
