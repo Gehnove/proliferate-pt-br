@@ -67,9 +67,8 @@ mkdir "%T%" 2>nul
 "%S32%\curl.exe" -L --fail --silent --max-time 8 -o "%T%\versao.txt" https://raw.githubusercontent.com/Gehnove/proliferate-pt-br/main/versao.txt
 if errorlevel 1 goto limpa
 for /f "usebackq delims=" %%V in ("%T%\versao.txt") do if not defined NOVAV set "NOVAV=%%V"
-"%S32%\findstr.exe" /r /b "[0-9][0-9]/[0-9][0-9]/[0-9][0-9][0-9][0-9]" "%T%\versao.txt" >nul
-if errorlevel 1 goto limpa
 if not defined NOVAV goto limpa
+if not "%NOVAV:~2,1%%NOVAV:~5,1%"=="//" goto limpa
 if "%NOVAV%"=="%AQUIV%" goto limpa
 echo Baixando a traducao nova...
 "%S32%\curl.exe" -L --fail --silent --show-error --max-time 120 -o "%T%\t.zip" https://github.com/Gehnove/proliferate-pt-br/archive/refs/heads/main.zip
